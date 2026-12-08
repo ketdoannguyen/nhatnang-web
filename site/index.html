@@ -47,13 +47,37 @@
   <div class="arc" id="arc" aria-label="Các bài có sẵn: kéo để lướt, bấm để xem nhanh"></div>
 </section>
 
-<div class="hint"><div class="wrap">
-  <div class="arc-nav"><button type="button" data-d="-1" aria-label="Bài trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-d="1" aria-label="Bài sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
-  <p class="hint-a">Kéo để lướt các bài, bấm vào một bài để xem nhanh.</p>
-  <p class="hint-b"><b>Bài nào cũng có sẵn để mua.</b> Muốn sửa hoặc thêm theo ý thầy cô, Nhặt Nắng hỗ trợ.</p>
-</div></div>
+<div class="arcbar">
+  <div class="arcbar-pill">
+    <button type="button" class="arc-btn" data-d="-1" aria-label="Bài trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <span class="arcbar-txt"><b id="arc-count">1 / 14</b><span>Kéo để lướt, bấm một bài để xem nhanh</span></span>
+    <button type="button" class="arc-btn" data-d="1" aria-label="Bài sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <p class="arcbar-note"><svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="#F7861C" stroke-width="2.6" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3"/></g><circle cx="16" cy="16" r="6.5" fill="#FFC42E"/></svg><span><b>Bài nào cũng có sẵn để mua.</b> Muốn sửa hoặc thêm theo ý thầy cô, Nhặt Nắng hỗ trợ.</span></p>
+</div>
 
-<div class="mq" aria-hidden="true"><div><span>Dự giờ</span><i></i><span>Hội giảng</span><i></i><span>Thao giảng</span><i></i><span>Thi giáo viên giỏi</span><i></i><span>Dự giờ</span><i></i><span>Hội giảng</span><i></i><span>Thao giảng</span><i></i><span>Thi giáo viên giỏi</span><i></i></div></div>
+<div class="ribbons" aria-hidden="true">
+  <div class="rib rib-b"><div class="rib-t"><span>Giáo án Word</span><i></i><span>Bài giảng điện tử</span><i></i><span>Video AI</span><i></i><span>Phiếu học tập</span><i></i><span>Trò chơi trong tiết</span><i></i><span>Sửa theo ý thầy cô</span><i></i><span>Giáo án Word</span><i></i><span>Bài giảng điện tử</span><i></i><span>Video AI</span><i></i><span>Phiếu học tập</span><i></i><span>Trò chơi trong tiết</span><i></i><span>Sửa theo ý thầy cô</span><i></i></div></div>
+  <div class="rib rib-a"><div class="rib-t"><span>Dự giờ</span><i></i><span>Hội giảng</span><i></i><span>Thao giảng</span><i></i><span>Thi giáo viên giỏi</span><i></i><span>Chuyên đề</span><i></i><span>Nghiên cứu bài học</span><i></i><span>Dự giờ</span><i></i><span>Hội giảng</span><i></i><span>Thao giảng</span><i></i><span>Thi giáo viên giỏi</span><i></i><span>Chuyên đề</span><i></i><span>Nghiên cứu bài học</span><i></i></div></div>
+</div>
+
+<section class="reel-sec" id="gioithieu" hidden><div class="wrap reel-grid">
+  <div class="reel-copy rv">
+    <h2>30 giây xem Nhặt&nbsp;Nắng làm gì</h2>
+    <p class="sub">Ghép từ chính các bài đang có sẵn trên trang: slide dựng riêng cho từng bài, video AI có nhân vật riêng, giáo án đúng mẫu.</p>
+    <ul class="reel-pts">
+      <li><b>Slide theo câu chuyện của bài</b><span>Mỗi bài một thế giới riêng, chữ to, hiệu ứng và trò chơi có sẵn.</span></li>
+      <li><b>Video AI nhân vật riêng</b><span>Dùng để khởi động hoặc chốt kiến thức, có lời thoại và phụ đề.</span></li>
+      <li><b>Giáo án Word khớp từng slide</b><span>Chuẩn Công văn 5512, có thêm bản 2 cột khi trường cần.</span></li>
+    </ul>
+    <div class="cta"><a class="btn b-navy" href="#kho">Xem các bài có sẵn</a><a class="btn b-sun" href="https://zalo.me/0773314025" target="_blank" rel="noopener" data-zalo="">Nhắn Zalo đặt bài</a></div>
+  </div>
+  <div class="reel-frame rv" style="--d:.1s">
+    <video id="showreel" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback"></video>
+    <button class="reel-play" type="button" aria-label="Phát video giới thiệu"><i></i></button>
+    <span class="reel-tag">Video giới thiệu 30 giây</span>
+  </div>
+</div></section>
 
 <section class="sec"><div class="wrap">
   <h2 class="rv">Ba việc Nhặt Nắng làm cho một tiết dạy</h2>

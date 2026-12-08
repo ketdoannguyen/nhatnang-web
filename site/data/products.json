@@ -1135,5 +1135,10 @@
    ],
    "added": "2026-12-08"
   }
- ]
+ ],
+ "showreel": {
+  "src": "p/_site/showreel.mp4",
+  "poster": "p/_site/showreel.webp",
+  "seconds": 30
+ }
 }

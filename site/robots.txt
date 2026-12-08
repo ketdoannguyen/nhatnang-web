@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://nhatnang.ketdoannguyen.io.vn/sitemap.xml

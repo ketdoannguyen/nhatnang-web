@@ -382,6 +382,11 @@ def build(cfg_path):
     db["updated"] = datetime.date.today().isoformat()
     DATA.parent.mkdir(parents=True, exist_ok=True)
     DATA.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
+    try:                                    # trang riêng cho từng bài (link chia sẻ có ảnh bìa, mã QR, sitemap)
+        import make_pages
+        make_pages.main()
+    except Exception as e:
+        print(f"  (không tạo được trang riêng cho bài: {e})", flush=True)
     size = sum(f.stat().st_size for f in out.rglob("*") if f.is_file()) / 1e6
     print(f"✓ {entry['id']}: " + ", ".join(f"{p['type']} {p.get('shown', p.get('seconds'))}/{p.get('total')}" for p in parts)
           + f" · hero {'có nhân vật' if hero.get('char') else 'không nhân vật'}, {len(hero['props'])} đạo cụ · {size:.1f} MB", flush=True)

@@ -14,6 +14,7 @@ const CONFIG = {
   // Ảnh xem thử, trailer (thư mục p/) nằm trên Cloudflare R2. Khi chạy ở tên miền thật thì lấy từ R2,
   // còn khi mở thử trên máy hoặc bản xem trước thì lấy từ thư mục p/ đi kèm.
   mediaBase: 'https://media-nhatnang.ketdoannguyen.io.vn/',
+  siteUrl: 'https://nhatnang.ketdoannguyen.io.vn',   // link chia sẻ từng bài: <siteUrl>/bai/<id>/
   mediaHosts: /(^|\.)ketdoannguyen\.io\.vn$|\.pages\.dev$/
 };
 const media = o => {                                  // đổi mọi đường dẫn "p/..." trong dữ liệu sang địa chỉ R2
@@ -95,6 +96,7 @@ const tagline = p => [p.grade || p.level, p.subject].filter(Boolean).join(' · '
 const catLabel = id => (DB.categories.find(c => c.id === id) || {}).label || '';
 const themeVars = p => `--accent:${esc(p.theme?.accent || '#EF3F6B')};--soft:${esc(p.theme?.soft || '#FFF6E3')}`;
 const byId = id => DB.products.find(p => p.id === id);
+const shareUrl = p => `${CONFIG.siteUrl}/bai/${p.id}/`;
 
 /* ---------- thẻ sản phẩm ---------- */
 function stage(p, cls = 'pc-stage') {
@@ -174,18 +176,28 @@ function drawHero() {
   let last = 0, sy = scrollY, geo = {};
   const measure = () => { const w = cards[0].offsetWidth, gap = w + Math.max(16, w * .08); geo = { w, gap, span: gap * n, vw: arc.offsetWidth }; };
   const xOf = i => ((i * geo.gap + ARC.off) % geo.span + geo.span) % geo.span - geo.span / 2;
-  const place = ARC.place = () => {
+  const prev = cards.map(() => ({ t: '', v: '', z: '' })), counter = $('#arc-count');
+  let near = -1;
+  const place = ARC.place = () => {                   // chỉ ghi lại thuộc tính nào thật sự đổi để trình duyệt đỡ phải vẽ lại
     const small = geo.vw < 700;
+    let best = 1e9, bi = 0;
     cards.forEach((c, i) => {
-      const x = xOf(i), u = x / (geo.vw / 2);
-      c.style.transform = `translate(${x.toFixed(1)}px,${(u * u * (small ? 26 : 70)).toFixed(1)}px) rotate(${(u * (small ? 4.5 : 8)).toFixed(2)}deg)`;
-      c.style.visibility = Math.abs(x) > geo.vw / 2 + geo.w ? 'hidden' : 'visible';
-      c.style.zIndex = String(100 - Math.round(Math.abs(u) * 10));
+      const x = xOf(i), u = x / (geo.vw / 2), o = prev[i];
+      const t = `translate3d(${x.toFixed(1)}px,${(u * u * (small ? 26 : 64)).toFixed(1)}px,0) rotate(${(u * (small ? 4.5 : 7)).toFixed(2)}deg)`;
+      const v = Math.abs(x) > geo.vw / 2 + geo.w ? 'hidden' : 'visible', z = String(100 - Math.round(Math.abs(u) * 10));
+      if (t !== o.t) { c.style.transform = t; o.t = t; }
+      if (v !== o.v) { c.style.visibility = v; o.v = v; }
+      if (z !== o.z) { c.style.zIndex = z; o.z = z; }
+      if (Math.abs(x) < best) { best = Math.abs(x); bi = i; }
     });
+    if (counter && bi !== near) { near = bi; counter.textContent = `${(bi % P.length) + 1} / ${P.length}`; }
   };
   ARC.center = i => { const x = xOf(i); ARC.target = ARC.off - x; };
   ARC.step = d => { ARC.target = (ARC.target ?? ARC.off) - d * geo.gap; };
+  let onScreen = true, running = false;
+  new IntersectionObserver(es => { onScreen = es[0].isIntersecting; if (onScreen && !running && !reduce) { running = true; last = 0; requestAnimationFrame(tick); } }).observe(arc);
   const tick = t => {
+    if (!onScreen || document.hidden) { running = false; return; }   // hàng bài khuất màn hình thì dừng hẳn, đỡ tốn máy
     const dt = Math.min(50, t - (last || t)); last = t;
     const dy = scrollY - sy; sy = scrollY;
     if (ARC.target != null) {                         // đang trượt tới một thẻ được chọn
@@ -196,9 +208,10 @@ function drawHero() {
       ARC.off -= dt * .03 * ARC.speed + dy * .2;
       if (Math.abs(ARC.vel) > .01) { ARC.off += ARC.vel * dt; ARC.vel *= .94; }
     }
-    if (arc.getBoundingClientRect().bottom > 0) place();
+    place();
     requestAnimationFrame(tick);
   };
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && onScreen && !running && !reduce) { running = true; last = 0; requestAnimationFrame(tick); } });
   measure(); place();
   addEventListener('resize', () => { measure(); place(); });
   /* kéo để xem, bấm để mở xem nhanh */
@@ -222,9 +235,23 @@ function drawHero() {
   };
   arc.addEventListener('pointerup', up); arc.addEventListener('pointercancel', up);
   arc.addEventListener('keydown', e => { const c = e.target.closest('.ac'); if (c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openQuick(c.dataset.id, cards.indexOf(c)); } });
-  $$('.arc-nav button').forEach(b => b.addEventListener('click', () => { ARC.step(+b.dataset.d); if (reduce) { ARC.off = ARC.target; ARC.target = null; place(); } }));
+  $$('.arc-btn').forEach(b => b.addEventListener('click', () => { ARC.step(+b.dataset.d); if (reduce) { ARC.off = ARC.target; ARC.target = null; place(); } }));
   if (canHover) { arc.addEventListener('pointerenter', () => ARC.want = 0); arc.addEventListener('pointerleave', () => ARC.want = 1); }
-  if (!reduce) requestAnimationFrame(tick);
+  if (!reduce) { running = true; requestAnimationFrame(tick); }
+}
+
+/* ---------- video giới thiệu 30 giây (ghép từ các bài, tools/make_showreel.py) ---------- */
+function drawReel() {
+  const r = DB.showreel, sec = $('#gioithieu');
+  if (!r || !sec) return;
+  const v = $('#showreel'), btn = $('.reel-play');
+  v.poster = r.poster; v.src = r.src; sec.hidden = false; watch(sec);
+  const play = () => v.play().then(() => sec.classList.add('playing')).catch(() => sec.classList.remove('playing'));
+  btn.addEventListener('click', () => { if (v.paused) { play(); track('showreel_play', {}); } else { v.pause(); sec.classList.remove('playing'); } });
+  v.addEventListener('click', () => { v.pause(); sec.classList.remove('playing'); });
+  if (!reduce) new IntersectionObserver(es => es.forEach(e => {   // tự chạy (không tiếng) khi lướt tới, dừng khi lướt qua
+    if (e.isIntersecting) play(); else { v.pause(); sec.classList.remove('playing'); }
+  }), { threshold: .45 }).observe(v);
 }
 
 /* ---------- hộp xem nhanh ---------- */
@@ -282,6 +309,16 @@ function productHTML(p) {
       ${p.extras?.length ? `<p class="extra">Kèm theo: ${p.extras.map(esc).join('; ')}.</p>` : ''}
       <p class="custom">${NOTE}</p></div>
     <div class="box rv" style="--d:.1s"><h2>Điểm nổi bật</h2><ul class="ticks">${(p.highlights || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+    <div class="box share rv" style="--d:.15s">
+      <img class="qr" src="bai/${esc(p.id)}/qr.svg" alt="Mã QR mở bài ${esc(p.title)}" width="132" height="132" loading="lazy">
+      <div><h2>Gửi bài này cho đồng nghiệp</h2>
+        <p>Quét mã để mở bài trên điện thoại, hoặc gửi link vào nhóm Zalo của tổ. Link có sẵn ảnh bìa và tên bài.</p>
+        <div class="share-btns">
+          <button class="btn b-zalo" type="button" data-share="zalo" data-id="${esc(p.id)}">Gửi bài này qua Zalo</button>
+          <button class="btn b-line" type="button" data-share="copy" data-id="${esc(p.id)}">Sao chép link</button>
+          <a class="btn b-line" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl(p))}" target="_blank" rel="noopener" data-share="fb" data-id="${esc(p.id)}">Facebook</a>
+        </div></div>
+    </div>
   </div>
   ${parts.map((x, i) => `<section class="part" id="part-${i + 1}" data-type="${esc(x.type)}"><div class="wrap">
     <header class="part-h rv"><h2>${esc(x.label)}</h2><p>${esc(PARTS[x.type].head(x))}</p></header>
@@ -384,16 +421,30 @@ function tilt(root) {                     // thẻ sản phẩm nghiêng nhẹ t
   if (!canHover || reduce) return;
   $$('.pc:not(.new):not([data-tilt])', root).forEach(c => {
     c.dataset.tilt = 1;
-    c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--rx', ((.5 - (e.clientY - r.top) / r.height) * 5).toFixed(2) + 'deg'); c.style.setProperty('--ry', (((e.clientX - r.left) / r.width - .5) * 6).toFixed(2) + 'deg'); });
+    let ev = null;
+    c.addEventListener('pointermove', e => {
+      if (!ev) requestAnimationFrame(() => { const r = c.getBoundingClientRect(); c.style.setProperty('--rx', ((.5 - (ev.clientY - r.top) / r.height) * 5).toFixed(2) + 'deg'); c.style.setProperty('--ry', (((ev.clientX - r.left) / r.width - .5) * 6).toFixed(2) + 'deg'); ev = null; });
+      ev = e;
+    });
     c.addEventListener('pointerleave', () => { c.style.setProperty('--rx', '0deg'); c.style.setProperty('--ry', '0deg'); });
   });
 }
-function onScroll() {
-  $('#nav').classList.toggle('solid', scrollY > 24 || !!view);
-  $('#fab').classList.toggle('on', scrollY > 520);
-  const max = document.documentElement.scrollHeight - innerHeight;
-  $('#bar-top').style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
-  if (!view && !reduce && scrollY < innerHeight) document.documentElement.style.setProperty('--sy', scrollY.toFixed(0));
+let scrolling = false, PAR = null;
+function onScroll() {                      // gom mọi việc khi cuộn vào một khung hình
+  if (scrolling) return;
+  scrolling = true;
+  requestAnimationFrame(() => {
+    scrolling = false;
+    const y = scrollY;
+    $('#nav').classList.toggle('solid', y > 24 || !!view);
+    $('#fab').classList.toggle('on', y > 520);
+    const max = document.documentElement.scrollHeight - innerHeight;
+    $('#bar-top').style.transform = `scaleX(${max > 0 ? Math.min(1, y / max) : 0})`;
+    if (!view && !reduce && y < innerHeight) {
+      PAR = PAR || [['.sun', .14], ['.rays', .14], ['.hero-cast', -.05], ['.hero-copy', .06]].map(([s, k]) => [$(s), k]).filter(a => a[0]);
+      PAR.forEach(([el, k]) => { el.style.translate = `0 ${(y * k).toFixed(1)}px`; });
+    }
+  });
 }
 
 /* ---------- liên hệ: Zalo, form, ghi nhận ---------- */
@@ -407,6 +458,22 @@ function toast(html) { const t = $('#toast'); t.innerHTML = html; t.classList.ad
 
 document.addEventListener('click', async e => {
   if (e.target.closest('[data-close]') || e.target.id === 'quick') closeQuick();
+  const sh = e.target.closest('[data-share]');
+  if (sh) {
+    const p = byId(sh.dataset.id), how = sh.dataset.share;
+    if (!p) return;
+    track('share_' + how, { code: p.code });
+    if (how === 'fb') return;
+    const url = shareUrl(p), text = `${p.title} (${tagline(p)}) – bài có sẵn của Nhặt Nắng`;
+    if (how === 'zalo' && navigator.share && matchMedia('(pointer:coarse)').matches) {   // điện thoại: mở bảng chia sẻ, chọn Zalo
+      try { await navigator.share({ title: p.title, text, url }); } catch (err) { /* người dùng đóng bảng chia sẻ */ }
+      return;
+    }
+    const ok = await copy(url);
+    toast(ok ? (how === 'zalo' ? 'Đã sao chép link bài. Mở Zalo, dán vào nhóm tổ để gửi (link có ảnh bìa).' : 'Đã sao chép link bài.') : `Link bài: <b>${esc(url)}</b>`);
+    if (how === 'zalo' && ok) window.open('https://chat.zalo.me/', '_blank', 'noopener');
+    return;
+  }
   const z = e.target.closest('[data-zalo]');
   if (z) {
     const code = z.dataset.zalo, p = DB.products.find(x => x.code === code);
@@ -465,11 +532,11 @@ async function start() {
     $('#grid').innerHTML = '<p class="empty">Chưa tải được danh sách sản phẩm. Thầy cô nhắn Zalo ' + CONFIG.zaloLabel + ' để xem bài nhé.</p>';
     return;
   }
-  if (CONFIG.mediaHosts.test(location.hostname)) media(DB.products);
+  if (CONFIG.mediaHosts.test(location.hostname)) { media(DB.products); if (DB.showreel) media(DB.showreel); }
   DB.products.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
   DB.products.forEach(p => p._hay = hay(p));
   $('#sp').innerHTML = '<option value="">Chưa chọn</option>' + DB.products.map(p => `<option value="${esc(p.code)}">${esc(p.title)}</option>`).join('');
-  drawHero(); drawStats(); drawFinder(); drawCatalog();
+  drawHero(); drawStats(); drawFinder(); drawCatalog(); drawReel();
   addEventListener('hashchange', route); route();
 }
 start();
