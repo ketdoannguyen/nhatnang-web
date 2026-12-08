@@ -1,0 +1,65 @@
+{
+ "id": "ngu-van-6-on-tap-cuoi-hoc-ki-1",
+ "code": "NV6-ONTAPHK1",
+ "category": "bai-day",
+ "order": 5,
+ "title": "Ôn tập cuối học kì I",
+ "concept": "Chiếc hộp kí ức",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 6",
+ "book": "",
+ "lesson": "Ôn tập",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Thao giảng"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết ôn tập mở bằng chiếc hộp giấy Học kì I, lớp 6. Video hơn 1 phút rưỡi theo một bạn nhỏ mở hộp, mỗi đồ vật gợi lại một văn bản đã học.",
+ "highlights": [
+  "Video hoạt hình 1 phút 35 giây, người kể xưng mình",
+  "Học sinh xem, ghi từ khoá rồi trao đổi cặp",
+  "Giáo án 2 cột, có dự kiến khó khăn và biện pháp hỗ trợ"
+ ],
+ "extras": [],
+ "theme": {
+  "accent": "#D97706",
+  "soft": "#FDECCF"
+ },
+ "hero": {
+  "bg_video": "D:/GenVideoAI/ThaoDinh/v1.mp4",
+  "bg_at": 76,
+  "bg_pos": "60% 40%",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/on-tap-hk1.png",
+  "char_key": true
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/ThaoDinh/v1.mp4",
+   "seconds": 30,
+   "poster_at": 11,
+   "inside": [
+    "Video đầy đủ 1 phút 35 giây, 1080p",
+    "Không dấu chìm"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/ThaoDinh/KHBD Ngữ văn 6 - Ôn tập cuối học kì I.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án 2 cột: hoạt động của GV và HS, dự kiến sản phẩm",
+    "File .docx chỉnh sửa được"
+   ],
+   "redact": [
+    [
+     "THCS Kim Đồng",
+     "……………………………………"
+    ]
+   ],
+   "must_not_contain": [
+    "Kim Đồng"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "gdcd-9-quan-li-thoi-gian-hieu-qua",
+ "code": "GDCD9-THOIGIAN",
+ "category": "video",
+ "order": 11,
+ "title": "Quản lí thời gian hiệu quả",
+ "concept": "24 giờ như nhau",
+ "subject": "GDCD",
+ "grade": "Lớp 9",
+ "book": "",
+ "lesson": "Bài 6, tiết 1",
+ "duration": "Video 3 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "status": "Có sẵn",
+ "summary": "Video 3 phút kể một ngày của hai bạn cùng lớp, cùng 24 giờ như nhau: đến mười giờ rưỡi tối, một bạn đã xong việc, một bạn mới bắt đầu. Cuối video hai bạn nói ra cách mình dùng thời gian.",
+ "highlights": [
+  "Hoạt hình có lời thoại và phụ đề, mốc giờ hiện trên hình",
+  "Hai nhân vật đối lập để học sinh so sánh",
+  "Dùng để đặt vấn đề cho cả tiết học"
+ ],
+ "extras": [],
+ "theme": {
+  "accent": "#2563EB",
+  "soft": "#E3ECFF"
+ },
+ "hero": {
+  "bg_video": "D:/GenVideoAI/GDCD9_24_Gio_Nhu_Nhau_FINAL.mp4",
+  "bg_at": 144,
+  "bg_crop": [
+   0,
+   0,
+   0,
+   0.18
+  ],
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/gdcd9-24-gio.png",
+  "char_key": true
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/GDCD9_24_Gio_Nhu_Nhau_FINAL.mp4",
+   "seconds": 30,
+   "poster_at": 21,
+   "inside": [
+    "Video đầy đủ 3 phút, 1080p",
+    "Không dấu chìm"
+   ]
+  }
+ ]
+}

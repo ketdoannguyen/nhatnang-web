@@ -1,0 +1,67 @@
+{
+ "id": "ngu-van-8-cau-hoi-tu-tu",
+ "code": "NV8-CAUHOITUTU",
+ "category": "video",
+ "order": 9,
+ "title": "Câu hỏi tu từ",
+ "concept": "Chuyện bên bếp lửa vùng cao",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 8",
+ "book": "",
+ "lesson": "Thực hành tiếng Việt",
+ "duration": "2 video, mỗi video gần 1 phút",
+ "kinds": [
+  "Chuyên đề"
+ ],
+ "status": "Có sẵn",
+ "summary": "Hai video hoạt hình kể chuyện đôi bạn vùng cao: từ lời rủ đá cầu trên sân phơi ngô đến buổi trò chuyện bên bếp lửa. Câu hỏi tu từ hiện ra ngay trong lời thoại, rồi được gọi tên và nêu tác dụng.",
+ "highlights": [
+  "Video 1 đặt tình huống, video 2 gọi tên và chốt tác dụng",
+  "Lời thoại có phụ đề, câu cần chú ý được đánh số",
+  "Bối cảnh bản làng vùng cao gần gũi"
+ ],
+ "extras": [],
+ "theme": {
+  "accent": "#C2410C",
+  "soft": "#FFE9D6"
+ },
+ "hero": {
+  "bg_video": "D:/GenVideoAI/LienNong/lien-nong-v1_FINAL.mp4",
+  "bg_at": 44,
+  "bg_crop": [
+   0,
+   0,
+   0,
+   0.16
+  ],
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/cau-hoi-tu-tu.png",
+  "char_key": true
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/LienNong/lien-nong-v1_FINAL.mp4",
+   "label": "Video 1: Tình huống trên sân phơi ngô",
+   "tab": "Video 1",
+   "seconds": 27,
+   "poster_at": 24,
+   "inside": [
+    "Video đầy đủ 55 giây, 1080p",
+    "Không dấu chìm"
+   ]
+  },
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/LienNong/lien-nong-v2_FINAL.mp4",
+   "label": "Video 2: Gọi tên câu hỏi tu từ",
+   "tab": "Video 2",
+   "seconds": 29,
+   "poster_at": 26,
+   "cover": false,
+   "inside": [
+    "Video đầy đủ 59 giây, 1080p",
+    "Không dấu chìm"
+   ]
+  }
+ ]
+}

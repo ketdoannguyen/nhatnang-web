@@ -1,0 +1,60 @@
+{
+ "id": "ngu-van-6-co-to",
+ "code": "NV6-COTO",
+ "category": "bai-day",
+ "order": 3,
+ "title": "Cô Tô",
+ "concept": "Hải trình Cô Tô",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 6",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 5, tiết 1",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "status": "Có sẵn",
+ "summary": "Cả lớp lên tàu ra đảo theo một hải trình sáu điểm dừng: từ bến cảng, qua ba trạm khám phá thể loại du kí và văn bản, đến trò chơi Cập bến Cô Tô và trang du kí của riêng em.",
+ "highlights": [
+  "Ba phiếu học tập: Hải đồ thể loại, Nhật kí hải trình, Trang du kí của em",
+  "Trò chơi Cập bến Cô Tô với 7 câu hỏi",
+  "Hải đồ đi xuyên suốt, quay về được từ mọi slide",
+  "Giáo án có bản chuẩn Công văn 5512 và bản 2 cột"
+ ],
+ "extras": [
+  "3 phiếu học tập (PDF)",
+  "Thẻ ảnh và thẻ trả lời (A4)",
+  "Kịch bản dẫn dắt và bảng bấm nhanh (Word)",
+  "Phông chữ kèm theo"
+ ],
+ "theme": {
+  "accent": "#0E8FB8",
+  "soft": "#DFF4FB"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/CoTo_NgaLa/Ngu van 6_Co To tiet 1_Du gio_v1.pptx"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/CoTo_NgaLa/Ngu van 6_Co To tiet 1_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Trạm 2 Nghe sóng Cô Tô và Trạm 3 Nhật kí hải trình",
+    "Trò chơi Cập bến Cô Tô 7 câu",
+    "Vận dụng Trang du kí của em và dặn dò",
+    "Hiệu ứng, âm thanh, nút quay về hải đồ"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/CoTo_NgaLa/KHBD Ngu van 6 - Co To tiet 1 - Chuan CV 5512.docx",
+   "shown": 3,
+   "inside": [
+    "Bản chuẩn Công văn 5512 và bản 2 cột",
+    "Có dự kiến khó khăn và biện pháp hỗ trợ",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ]
+}

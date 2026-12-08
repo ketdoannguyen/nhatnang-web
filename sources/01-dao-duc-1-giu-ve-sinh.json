@@ -1,0 +1,91 @@
+{
+ "id": "dao-duc-1-giu-ve-sinh-truong-lop",
+ "code": "DD1-B14",
+ "category": "bai-day",
+ "order": 1,
+ "title": "Giữ vệ sinh trường, lớp",
+ "concept": "Su và Biệt đội Lớp Sạch",
+ "subject": "Đạo đức",
+ "grade": "Lớp 1",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 14",
+ "duration": "1 tiết, 35 phút",
+ "kinds": [
+  "Hội giảng",
+  "Thao giảng"
+ ],
+ "status": "Có sẵn",
+ "summary": "Cả tiết học là một nhiệm vụ: cùng bạn Su biến lớp học bừa bộn thành lớp sạch qua ba thử thách. Lớp học trên slide sạch dần theo từng hoạt động.",
+ "highlights": [
+  "Ba thử thách: Tìm việc tốt, Bé dọn lớp, Biệt đội ra quân",
+  "Thư giãn giữa giờ và trò chơi thẻ mặt cười, mặt mếu",
+  "Video AI 1 phút mở bài, bạn Su đi xuyên suốt tiết học",
+  "Tích hợp bảo vệ môi trường và giáo dục địa phương"
+ ],
+ "extras": [
+  "Thẻ mặt cười, mặt mếu để in (PDF A4)",
+  "Âm thanh và nhạc nền chèn sẵn trong slide",
+  "Phông chữ kèm theo"
+ ],
+ "theme": {
+  "accent": "#E8457F",
+  "soft": "#FFE3EE"
+ },
+ "hero": {
+  "pptx": "D:/GiaoAn/KieuNguyen-DaoDuc1/PPT/Dao duc 1_Bai 14_Giu ve sinh truong lop_v1.pptx",
+  "bg_pos": "30% 60%",
+  "props_in_pptx": [
+   "image-1-6.png",
+   "image-15-10.png",
+   "image-16-9.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GiaoAn/KieuNguyen/Su_Biet_Doi_Lop_Sach_FINAL.mp4",
+   "seconds": 30,
+   "poster_at": 3,
+   "inside": [
+    "Video hoạt hình 1 phút, có lời thoại và nhạc",
+    "Chèn sẵn vào slide khởi động"
+   ]
+  },
+  {
+   "type": "slide",
+   "pdf": "D:/GiaoAn/KieuNguyen-DaoDuc1/PPT/Dao duc 1_Bai 14_Giu ve sinh truong lop_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Thử thách 2 Bé dọn lớp với 5 tranh tình huống",
+    "Thư giãn Bé làm trực nhật",
+    "Thử thách 3 Biệt đội ra quân, thông điệp và dặn dò",
+    "Hiệu ứng, âm thanh, đồng hồ đếm giờ"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GiaoAn/KieuNguyen-DaoDuc1/Word/KHBD Dao duc 1 - Bai 14 Giu ve sinh truong lop - ban dep.docx",
+   "shown": 3,
+   "redact": [
+    [
+     "Đạo đức – Lớp 1/6; 1/7; 1/8; 1/9",
+     "Đạo đức – Lớp 1"
+    ],
+    [
+     "ở Đồng Tháp",
+     "ở địa phương"
+    ]
+   ],
+   "must_not_contain": [
+    "1/6",
+    "Đồng Tháp",
+    "/2026"
+   ],
+   "inside": [
+    "Đủ các hoạt động: Khởi động, Khám phá, Thư giãn, Vận dụng, Nối tiếp",
+    "Có phân phối thời gian từng hoạt động",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ]
+}

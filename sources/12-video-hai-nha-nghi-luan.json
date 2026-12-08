@@ -1,0 +1,52 @@
+{
+ "id": "video-hai-nha-nghi-luan",
+ "code": "VD-NGHILUAN",
+ "category": "video",
+ "order": 12,
+ "title": "Cuộc trò chuyện của hai nhà nghị luận",
+ "concept": "Nghị luận xã hội gặp nghị luận văn học",
+ "subject": "Ngữ văn",
+ "grade": "",
+ "level": "THCS",
+ "book": "",
+ "lesson": "",
+ "duration": "Video 42 giây",
+ "kinds": [],
+ "status": "Có sẵn",
+ "summary": "Hai bạn học sinh trò chuyện để phân biệt nghị luận xã hội và nghị luận văn học qua lí lẽ và bằng chứng. Cuối video có bảng so sánh để giáo viên chốt kiến thức.",
+ "highlights": [
+  "Hoạt hình, hai nhân vật học sinh có lời thoại",
+  "Chữ và bảng so sánh hiện ngay trên hình",
+  "Dùng để khởi động hoặc chốt kiến thức"
+ ],
+ "extras": [],
+ "theme": {
+  "accent": "#2468E8",
+  "soft": "#E6ECFF"
+ },
+ "hero": {
+  "bg_video": "D:/GiaoAn/KieuNguyen/hai-nha-nghi-luan.mp4",
+  "bg_at": 25,
+  "bg_crop": [
+   0.04,
+   0.15,
+   0,
+   0.2
+  ],
+  "bg_pos": "60% 30%",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/hai-nha-nghi-luan.png",
+  "char_key": true
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GiaoAn/KieuNguyen/hai-nha-nghi-luan.mp4",
+   "seconds": 30,
+   "poster_at": 1.5,
+   "inside": [
+    "Video đầy đủ 42 giây, 1080p",
+    "Không dấu chìm"
+   ]
+  }
+ ]
+}

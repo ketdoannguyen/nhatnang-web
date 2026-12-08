@@ -1,0 +1,59 @@
+/**
+ * Nhặt Nắng — lưu thông tin khách và lượt bấm từ trang web vào Google Sheet.
+ *
+ * Cách cài (làm một lần, khoảng 3 phút):
+ * 1. Mở Google Sheet "Nhặt Nắng - Khách hỏi mua" → Tiện ích mở rộng → Apps Script.
+ * 2. Xoá hết mã có sẵn, dán toàn bộ tệp này vào, bấm Lưu.
+ * 3. Bấm Triển khai → Triển khai mới → Loại: Ứng dụng web.
+ *    - Thực thi với tư cách: Tôi
+ *    - Người có quyền truy cập: Bất kỳ ai
+ *    Bấm Triển khai, cấp quyền, rồi sao chép "URL ứng dụng web" (dạng https://script.google.com/macros/s/…/exec).
+ * 4. Gửi URL đó cho Claude (hoặc dán vào CONFIG.leadEndpoint trong site/assets/js/app.js).
+ *
+ * Trang web gửi 2 loại dữ liệu:
+ *  - event = "lead": khách điền form → ghi vào trang "Khách hỏi mua" và gửi email báo cho chủ Sheet.
+ *  - các event khác (view_product, quick_view, zalo_click, trailer_play) → ghi vào trang "Lượt xem".
+ */
+const NOTIFY_EMAIL = '';          // để trống = gửi về email của chủ Sheet
+const LEADS = 'Khách hỏi mua';
+const EVENTS = 'Lượt xem';
+const LEAD_HEAD = ['Thời gian', 'Tên', 'Zalo', 'Mã bài', 'Tên bài', 'Nhu cầu', 'Ngày dạy', 'Ghi chú', 'Đồng ý liên hệ', 'Trang', 'Trạng thái'];
+const EVENT_HEAD = ['Thời gian', 'Sự kiện', 'Mã bài', 'Trang'];
+
+function sheet_(name, head) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sh = ss.getSheetByName(name);
+  if (!sh) {
+    sh = ss.insertSheet(name);
+    sh.appendRow(head);
+    sh.getRange(1, 1, 1, head.length).setFontWeight('bold').setBackground('#FFC42E');
+    sh.setFrozenRows(1);
+  }
+  return sh;
+}
+const clean_ = v => String(v == null ? '' : v).slice(0, 500).replace(/^[=+\-@]/, "'$&");   // chặn công thức chèn vào ô
+
+function doPost(e) {
+  const lock = LockService.getScriptLock();
+  lock.tryLock(10000);
+  try {
+    const d = JSON.parse(e.postData.contents || '{}');
+    const at = new Date();
+    if (d.event === 'lead') {
+      if (!d.ten || !d.zalo) return out_({ ok: false });
+      sheet_(LEADS, LEAD_HEAD).appendRow([at, d.ten, d.zalo, d.code, d.bai, d.nhucau, d.ngayday, d.ghichu, d.dongy, d.page, 'Mới'].map((v, i) => i ? clean_(v) : v));
+      const to = NOTIFY_EMAIL || Session.getEffectiveUser().getEmail();
+      if (to) MailApp.sendEmail(to, `Nhặt Nắng: khách mới ${clean_(d.ten)} (${clean_(d.zalo)})`,
+        `Tên: ${d.ten}\nZalo: ${d.zalo}\nBài: ${d.bai || 'chưa chọn'} ${d.code ? '(' + d.code + ')' : ''}\nNhu cầu: ${d.nhucau}\nNgày dạy: ${d.ngayday || ''}\nGhi chú: ${d.ghichu || ''}`);
+    } else if (d.event) {
+      sheet_(EVENTS, EVENT_HEAD).appendRow([at, clean_(d.event), clean_(d.code), clean_(d.page)]);
+    }
+    return out_({ ok: true });
+  } catch (err) {
+    return out_({ ok: false });
+  } finally {
+    lock.releaseLock();
+  }
+}
+function doGet() { return out_({ ok: true, app: 'Nhặt Nắng' }); }
+function out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }

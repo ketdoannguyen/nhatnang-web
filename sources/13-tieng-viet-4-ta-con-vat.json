@@ -1,0 +1,66 @@
+{
+ "id": "tieng-viet-4-viet-doan-van-mieu-ta-con-vat",
+ "code": "TV4-CONVAT",
+ "category": "bai-day",
+ "order": 13,
+ "title": "Luyện viết đoạn văn miêu tả con vật",
+ "concept": "Thám tử thế giới loài vật",
+ "subject": "Tiếng Việt",
+ "grade": "Lớp 4",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 27, Viết",
+ "duration": "1 tiết, 35 phút",
+ "kinds": [],
+ "status": "Có sẵn",
+ "summary": "Chú Ong dẫn cả lớp chơi Thám tử thế giới loài vật qua ba câu đố, rồi cùng khám phá cách tả ngoại hình, hoạt động của con vật và soi lại bằng tranh do AI vẽ.",
+ "highlights": [
+  "Năm clip Chú Ong, mỗi clip 8 giây, chèn sẵn theo từng câu đố",
+  "Hoạt động Họa sĩ AI: đoán tranh và soi chi tiết AI vẽ đúng, sai",
+  "Nghĩ, bắt cặp, chia sẻ và đánh giá Hai sao, một điều ước"
+ ],
+ "extras": [
+  "Kế hoạch bài giảng (Word)"
+ ],
+ "theme": {
+  "accent": "#F59E0B",
+  "soft": "#FEF3C7"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/chu-ong/Slide Tiếng Việt 4 - Luyện viết đoạn văn miêu tả con vật.pptx"
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/_web_nhatnang/tmp/chu-ong.mp4",
+   "label": "Video: Chú Ong thám hiểm",
+   "seconds": 22,
+   "poster_at": 3,
+   "cover": false,
+   "inside": [
+    "Bản ghép 45 giây và 5 clip rời để chèn slide",
+    "Không dấu chìm"
+   ]
+  },
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/chu-ong/Slide Tiếng Việt 4 - Luyện viết đoạn văn miêu tả con vật.pptx",
+   "shown": 8,
+   "inside": [
+    "Khám phá ba đoạn văn mẫu và tranh đối chiếu",
+    "Luyện viết, đọc bài và Họa sĩ AI",
+    "Bình chọn, tổng kết, nhiệm vụ về nhà",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/chu-ong/Kế hoạch bài giảng - Luyện viết đoạn văn miêu tả con vật.docx",
+   "label": "Kế hoạch bài giảng",
+   "shown": 2,
+   "inside": [
+    "Bảng hoạt động, thời gian, phương pháp và công nghệ",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ]
+}

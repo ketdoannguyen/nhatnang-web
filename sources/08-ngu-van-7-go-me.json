@@ -1,0 +1,70 @@
+{
+ "id": "ngu-van-7-go-me",
+ "code": "NV7-GOME",
+ "category": "bai-day",
+ "order": 8,
+ "title": "Gò Me",
+ "concept": "Tiếng hò gọi về",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 7",
+ "book": "Kết nối tri thức",
+ "lesson": "Tiết 1",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Thao giảng"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết 1, Cảnh sắc quê hương trong nỗi nhớ, đi qua bốn trạm: Tiếng hò gọi về, Đọc và cảm nhận cảnh sắc, Chữ hay ảnh?, Âm thanh quê em. Video mở đầu đưa học sinh về vùng Gò Công bằng một tiếng hò.",
+ "highlights": [
+  "Video AI Tiếng hò gọi về mở đầu tiết học",
+  "Bốn trạm với thời lượng 6, 29, 6 và 4 phút",
+  "Giáo án 2 cột, có dự kiến khó khăn và biện pháp hỗ trợ"
+ ],
+ "extras": [],
+ "theme": {
+  "accent": "#B7791F",
+  "soft": "#FBF0D9"
+ },
+ "hero": {
+  "bg_video": "D:/GenVideoAI/_web_nhatnang/tmp/go-me.mp4",
+  "bg_at": 20,
+  "bg_crop": [
+   0,
+   0,
+   0,
+   0.16
+  ]
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/_web_nhatnang/tmp/go-me.mp4",
+   "label": "Video: Tiếng hò gọi về",
+   "seconds": 30,
+   "poster_at": 20,
+   "inside": [
+    "Video đầy đủ, 1080p",
+    "Không dấu chìm"
+   ]
+  },
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/YenNhi-MayNho/Ngu van 7 - Go Me - Tiet 1 (ban nhap - xem nhanh).pdf",
+   "shown": 8,
+   "inside": [
+    "Trạm 2 Đọc và cảm nhận cảnh sắc",
+    "Trạm 3 Chữ hay ảnh? và Trạm 4 Âm thanh quê em",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/YenNhi-MayNho/KHBD Ngu van 7 - Go Me - Tiet 1.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án 2 cột: hoạt động của GV và HS, dự kiến sản phẩm",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ]
+}

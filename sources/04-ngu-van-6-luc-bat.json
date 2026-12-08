@@ -1,0 +1,61 @@
+{
+ "id": "ngu-van-6-cam-xuc-ve-bai-tho-luc-bat",
+ "code": "NV6-LUCBAT",
+ "category": "bai-day",
+ "order": 4,
+ "title": "Viết đoạn văn ghi lại cảm xúc về một bài thơ lục bát",
+ "concept": "Cây tre, cảm xúc của An",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 6",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 4, Viết, tiết 2",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [],
+ "status": "Có sẵn",
+ "summary": "Video gần 2 phút kể chuyện bạn An ngồi bên bụi tre, được ông gợi từng bước để ghi lại cảm xúc về một bài ca dao lục bát. Bộ slide đi tiếp theo đúng các bước ấy.",
+ "highlights": [
+  "Video hoạt hình gần 2 phút, có lời thoại và phụ đề",
+  "Các bước viết hiện ngay trên hình, bắt đầu từ bước tìm ý",
+  "Slide khớp với video để dừng hình và hỏi đáp"
+ ],
+ "extras": [],
+ "theme": {
+  "accent": "#3E9B4F",
+  "soft": "#E4F5E1"
+ },
+ "hero": {
+  "bg_video": "D:/GenVideoAI/cay-tre-cam-xuc-cua-an-v1.mp4",
+  "bg_at": 95,
+  "bg_crop": [
+   0,
+   0,
+   0,
+   0.16
+  ],
+  "bg_pos": "70% 40%",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/cay-tre.png",
+  "char_key": true
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/cay-tre-cam-xuc-cua-an-v1.mp4",
+   "seconds": 30,
+   "poster_at": 14,
+   "inside": [
+    "Video đầy đủ gần 2 phút, 1080p",
+    "Không dấu chìm"
+   ]
+  },
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/AnhThu-MayNho/NguVan6 - Cam xuc tho luc bat - Tiet 2 - v1 (xem nhanh).pdf",
+   "shown": 8,
+   "inside": [
+    "Toàn bộ 33 slide của tiết viết",
+    "Hiệu ứng và âm thanh chèn sẵn",
+    "File .pptx chỉnh sửa được"
+   ]
+  }
+ ]
+}

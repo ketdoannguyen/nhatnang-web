@@ -1,0 +1,72 @@
+{
+ "id": "ngu-van-7-noi-nghe-thien-nguyen",
+ "code": "NV7-THIENNGUYEN",
+ "category": "bai-day",
+ "order": 7,
+ "title": "Trình bày ý kiến về hoạt động thiện nguyện",
+ "concept": "Hành trình sẻ chia",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 7",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 4, Nói và nghe",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Thi giáo viên giỏi"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết nói và nghe đi qua bốn trạm của Hành trình sẻ chia. Phần luyện tập là một trường quay talk show: bốn nhóm lần lượt lên sóng nói về bếp ăn 0 đồng, giúp đỡ trẻ em vùng cao, hiến máu tình nguyện và quyên góp ủng hộ vùng thiên tai.",
+ "highlights": [
+  "Mở đầu bằng video Hành trình của trái tim đỏ",
+  "Trường quay talk show có bốc thăm micro, ghế nóng và vòng chấm chéo",
+  "Nhiệm vụ năng lực số: Bắt lỗi trợ lí AI",
+  "Trò chơi Nghiêng đầu chọn đáp án và Cây yêu thương"
+ ],
+ "extras": [
+  "Phiếu chấm chéo và thẻ Khen, Hỏi, Phản biện (PDF)",
+  "Kịch bản dẫn dắt tiết dạy (Word)",
+  "Phông chữ kèm theo"
+ ],
+ "theme": {
+  "accent": "#E0242B",
+  "soft": "#FFE3E3"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/VienKhanh-ThienNguyen/PPT/Ngu van 7 - Noi va nghe thien nguyen - GVG_v2.pptx"
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GiaoAn/KieuNguyen/Trai_tim_do_FINAL.mp4",
+   "label": "Video: Hành trình của trái tim đỏ",
+   "seconds": 30,
+   "poster_at": 2,
+   "cover": false,
+   "inside": [
+    "Video đầy đủ 1 phút, 1080p",
+    "Không dấu chìm"
+   ]
+  },
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/VienKhanh-ThienNguyen/PPT/Ngu van 7 - Noi va nghe thien nguyen - GVG_v2 xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Trạm 3 Trường quay talk show với bốn khách mời",
+    "Bắt lỗi trợ lí AI và Bảng vàng talk show",
+    "Trạm 4 Lan tỏa yêu thương, trò chơi 6 câu",
+    "Hiệu ứng, âm thanh, nút quay về bản đồ"
+   ]
+  },
+  {
+   "type": "pdf",
+   "pdf": "D:/GenVideoAI/VienKhanh-ThienNguyen/PPT/Y tuong slide va video - Noi va nghe thien nguyen - Ngu van 7_v2.pdf",
+   "label": "Bản ý tưởng tiết dạy",
+   "tab": "Ý tưởng",
+   "shown": 2,
+   "inside": [
+    "Ý tưởng xuyên suốt của slide và video",
+    "Gửi thầy cô duyệt trước khi dựng bài"
+   ]
+  }
+ ]
+}

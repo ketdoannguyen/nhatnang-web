@@ -1,0 +1,91 @@
+{
+ "id": "tnxh-2-cung-tham-gia-giao-thong",
+ "code": "TNXH2-B14",
+ "category": "bai-day",
+ "order": 2,
+ "title": "Cùng tham gia giao thông",
+ "concept": "Ba chặng đường của Minh",
+ "subject": "Tự nhiên và Xã hội",
+ "grade": "Lớp 2",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 14, tiết 2",
+ "duration": "1 tiết, 35 phút",
+ "kinds": [
+  "Hội giảng",
+  "Thao giảng"
+ ],
+ "status": "Có sẵn",
+ "summary": "Học sinh đi cùng bạn Minh qua ba chặng đường: ở quán ăn, qua đường tàu, bố chở đi học. Mỗi chặng tìm ra một lời nhắc an toàn bỏ vào Túi lời nhắc.",
+ "highlights": [
+  "Khởi động bằng trò chơi Đèn tín hiệu: đèn xanh hay đèn đỏ",
+  "Bản đồ hành trình 3 chặng, mỗi chặng một tình huống dừng hình từ video",
+  "Thư giãn Hành khách nhí và trò chơi Rào hạ",
+  "Vận dụng: làm thiệp Lời nhắc yêu thương gửi người thân"
+ ],
+ "extras": [
+  "Phiếu thiệp và thẻ lời nhắc để in (PDF)",
+  "Âm thanh và nhạc nền chèn sẵn trong slide",
+  "Phông chữ kèm theo"
+ ],
+ "theme": {
+  "accent": "#F26A1B",
+  "soft": "#FFEAD6"
+ },
+ "hero": {
+  "pptx": "D:/GiaoAn/KieuNguyen-TNXH2/02_PPT/TNXH 2 - Bai 14 Cung tham gia giao thong tiet 2.pptx",
+  "bg_pos": "40% 70%",
+  "props_in_pptx": [
+   "image-11-5.png",
+   "image-25-9.png",
+   "image-14-7.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GiaoAn/KieuNguyen/Ba_Chang_Duong_Cua_Minh_FINAL.mp4",
+   "seconds": 30,
+   "poster_at": 3,
+   "inside": [
+    "Video hoạt hình 1 phút, có lời thoại và nhạc",
+    "Ba cảnh dừng hình dùng lại trong slide"
+   ]
+  },
+  {
+   "type": "slide",
+   "pdf": "D:/GiaoAn/KieuNguyen-TNXH2/02_PPT/Xem nhanh - TNXH 2 Bai 14 tiet 2.pdf",
+   "shown": 8,
+   "inside": [
+    "Ba chặng khám phá với tình huống dừng hình",
+    "Thư giãn Hành khách nhí, trò chơi Rào hạ",
+    "Vận dụng làm thiệp và Mảnh ghép lời nhắc",
+    "Hiệu ứng, âm thanh, nút quay về bản đồ"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GiaoAn/KieuNguyen-TNXH2/01_KHBD_Word/KHBD TNXH 2 - Bai 14 Cung tham gia giao thong tiet 2.docx",
+   "shown": 3,
+   "redact": [
+    [
+     "Lớp: 2/6; 2/7; 2/8; 2/9",
+     "Lớp: 2"
+    ],
+    [
+     "Ở Đồng Tháp có",
+     "Ở địa phương em có"
+    ]
+   ],
+   "must_not_contain": [
+    "2/6",
+    "Đồng Tháp",
+    "/2026"
+   ],
+   "inside": [
+    "Đủ các hoạt động theo khung kế hoạch bài dạy của trường",
+    "Có phân phối thời gian từng hoạt động",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ]
+}

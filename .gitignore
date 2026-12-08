@@ -1,0 +1,13 @@
+# Ảnh xem thử và trailer nằm trên Cloudflare R2 (bucket nhatnang-media), không đưa lên GitHub
+site/p/
+# Tệp tạm, tư liệu gốc, ảnh sinh, gói nén
+tmp/
+gen/
+ref/
+deploy/
+vps/
+*.zip
+*.mp4
+*.pptx
+*.docx
+__pycache__/

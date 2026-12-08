@@ -1,0 +1,47 @@
+{
+ "id": "ngu-van-9-ro-me-o-va-giu-li-et",
+ "code": "NV9-ROMEO",
+ "category": "slide",
+ "order": 10,
+ "title": "Rô-mê-ô và Giu-li-ét",
+ "concept": "Bốn trạm trong khu vườn",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 9",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 5, tiết 2",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết 2 của đoạn trích kịch Sếch-xpia: khởi động với Những lời chưa thể gửi đi, khám phá qua bốn trạm trong khu vườn, luyện tập bằng Phỏng vấn sau buổi diễn và vận dụng Từ Vê-rô-na đến hôm nay.",
+ "highlights": [
+  "Bốn trạm thảo luận nhóm, có phiếu học tập và bảng kiểm",
+  "Hoạt động Phỏng vấn sau buổi diễn",
+  "Thời lượng ghi rõ trên từng hoạt động: 5, 23, 8 và 6 phút"
+ ],
+ "extras": [
+  "Phiếu học tập và bảng kiểm nhận xét nhóm (PDF)",
+  "Phông chữ kèm theo"
+ ],
+ "theme": {
+  "accent": "#8E3B8C",
+  "soft": "#F4E4F5"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/RomeoGiulietta/NguVan9_RomeoGiulietta_Tiet2_v2.pptx"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/RomeoGiulietta/NguVan9_RomeoGiulietta_Tiet2_v2_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Bốn trạm trong khu vườn",
+    "Phỏng vấn sau buổi diễn và Từ Vê-rô-na đến hôm nay",
+    "Hiệu ứng, âm thanh, đồng hồ đếm giờ",
+    "File .pptx chỉnh sửa được"
+   ]
+  }
+ ]
+}
