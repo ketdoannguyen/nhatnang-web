@@ -450,7 +450,8 @@ function onScroll() {                      // gom mọi việc khi cuộn vào m
 /* ---------- liên hệ: Zalo, form, ghi nhận ---------- */
 function track(event, data) {            // chỉ gửi khi đã cấu hình nơi lưu (Google Sheet)
   if (!CONFIG.leadEndpoint) return;
-  try { navigator.sendBeacon(CONFIG.leadEndpoint, JSON.stringify({ event, at: new Date().toISOString(), page: location.hash, ...data })); } catch (e) { /* bỏ qua */ }
+  // không dùng sendBeacon: Apps Script bỏ qua yêu cầu beacon (đã thử 08/12/2026), fetch keepalive thì ghi được
+  try { fetch(CONFIG.leadEndpoint, { method: 'POST', mode: 'no-cors', keepalive: true, credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ event, at: new Date().toISOString(), page: location.hash, ...data }) }).catch(() => {}); } catch (e) { /* bỏ qua */ }
 }
 const copy = async s => { try { await navigator.clipboard.writeText(s); return true; } catch (e) { return false; } };
 let toastT;
@@ -511,7 +512,7 @@ function bindForm() {
     const p = DB.products.find(x => x.code === d.sp);
     const payload = { event: 'lead', at: new Date().toISOString(), page: location.hash, ten: d.ten.trim(), zalo: d.zalo.trim(), code: d.sp, bai: p ? p.title : '', nhucau: d.nc, ngayday: d.ngay, ghichu: d.gc.trim(), dongy: 'Có' };
     if (CONFIG.leadEndpoint) {
-      try { await fetch(CONFIG.leadEndpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) }); f.reset(); return say('Đã gửi. Nhặt Nắng sẽ nhắn Zalo cho thầy cô sớm.'); } catch (err) { /* rơi xuống cách dán tin nhắn */ }
+      try { await fetch(CONFIG.leadEndpoint, { method: 'POST', mode: 'no-cors', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) }); f.reset(); return say('Đã gửi. Nhặt Nắng sẽ nhắn Zalo cho thầy cô sớm.'); } catch (err) { /* rơi xuống cách dán tin nhắn */ }
     }
     const msg = `Nhặt Nắng ơi, tôi là ${payload.ten} (Zalo ${payload.zalo}).\nBài quan tâm: ${p ? `${p.title} (mã ${p.code})` : 'chưa chọn'}\nNhu cầu: ${payload.nhucau}\nNgày dạy: ${payload.ngayday || 'chưa có'}\nGhi chú: ${payload.ghichu || 'không'}`;
     const ok = await copy(msg);
