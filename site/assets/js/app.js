@@ -15,7 +15,9 @@ const CONFIG = {
   // còn khi mở thử trên máy hoặc bản xem trước thì lấy từ thư mục p/ đi kèm.
   mediaBase: 'https://media-nhatnang.ketdoannguyen.io.vn/',
   siteUrl: 'https://nhatnang.ketdoannguyen.io.vn',   // link chia sẻ từng bài: <siteUrl>/bai/<id>/
-  mediaHosts: /(^|\.)ketdoannguyen\.io\.vn$|\.pages\.dev$/
+  mediaHosts: /(^|\.)ketdoannguyen\.io\.vn$|\.pages\.dev$/,
+  // Con số ở khối "đã làm" và ô thống kê: Nhặt Nắng tự khai, sửa tại đây khi thay đổi (để '' thì ẩn ô đó)
+  stats: { done: '200+', slides: '4.000+', pages: '1.500+' },
 };
 const media = o => {                                  // đổi mọi đường dẫn "p/..." trong dữ liệu sang địa chỉ R2
   if (typeof o === 'string') return o.startsWith('p/') ? CONFIG.mediaBase + o : o;
@@ -96,6 +98,7 @@ const tagline = p => [p.grade || p.level, p.subject].filter(Boolean).join(' · '
 const catLabel = id => (DB.categories.find(c => c.id === id) || {}).label || '';
 const themeVars = p => `--accent:${esc(p.theme?.accent || '#EF3F6B')};--soft:${esc(p.theme?.soft || '#FFF6E3')}`;
 const byId = id => DB.products.find(p => p.id === id);
+const PAGE_ID = decodeURIComponent((location.pathname.match(/\/bai\/([^/]+)/) || [])[1] || '');   // đang ở trang riêng của một bài
 const shareUrl = p => `${CONFIG.siteUrl}/bai/${p.id}/`;
 
 /* ---------- thẻ sản phẩm ---------- */
@@ -109,7 +112,7 @@ function stage(p, cls = 'pc-stage') {
     </div>`;
 }
 function card(p, i = 0) {
-  return `<a class="pc rv" href="#sp-${esc(p.id)}" style="${themeVars(p)};--d:${(i % 3) * .08}s">
+  return `<a class="pc rv" href="bai/${esc(p.id)}/" data-sp="${esc(p.id)}" style="${themeVars(p)};--d:${(i % 3) * .08}s">
     ${stage(p)}
     <div class="pc-body">
       <p class="pc-meta">${esc(meta(p))}</p>
@@ -141,23 +144,27 @@ function drawFinder() {
   const all = a => [['', 'Tất cả'], ...a.map(x => [x, x])];
   $('#filters').innerHTML = row('type', 'Gồm', TYPES) + row('level', 'Cấp học', all(levels)) + row('subject', 'Môn', all(subjects)) + row('kind', 'Loại tiết', all(kinds));
 }
+let SHOW = 6;            // số bài hiện lúc đầu; bấm "Xem thêm" thì hiện hết
 let phrase = false;   // ưu tiên khớp nguyên cụm từ; không có bài nào khớp cụm thì khớp từng từ
 function drawCatalog() {
   phrase = !!F.q && DB.products.some(p => p._hay.includes(plain(F.q)));
   let L = DB.products.filter(matches);
   L = F.sort === 'lop' ? [...L].sort((a, b) => gradeNo(a) - gradeNo(b)) : F.sort === 'ten' ? [...L].sort((a, b) => a.title.localeCompare(b.title, 'vi')) : L;
   const active = F.q || F.type || F.level || F.subject || F.kind;
-  $('#count').innerHTML = `<b>${L.length}</b> / ${DB.products.length} sản phẩm` + (active ? ' <button class="clear" type="button" id="clear">Xoá lọc</button>' : '');
-  $('#grid').innerHTML = (L.length ? L.map(card).join('') : '<p class="empty">Chưa có bài phù hợp với lựa chọn này. Thầy cô thử từ khoá khác hoặc đặt làm mới.</p>') +
-    `<a class="pc new rv" href="#lienhe">${I.sun}<b>Đặt làm bài mới</b><span>Chưa có bài thầy cô cần? Nhặt Nắng làm mới theo đúng bài, đúng lớp của thầy cô.</span></a>`;
+  const nF = ['type', 'level', 'subject', 'kind'].filter(k => F[k]).length;
+  $('#count').innerHTML = active ? `<b>${L.length}</b> / ${DB.products.length} bài <button class="clear" type="button" id="clear">Xoá lọc</button>` : `<b>${DB.products.length}</b> bài đang mở xem thử`;
+  $('#ftog').querySelector('span').textContent = nF ? `Bộ lọc (${nF})` : 'Bộ lọc';
+  const shown = active ? L : L.slice(0, SHOW), left = L.length - shown.length;
+  const fresh = `<a class="pc new rv" href="#lienhe">${I.sun}<b>Đặt làm bài mới</b><span>Chưa có bài thầy cô cần? Nhặt Nắng làm mới theo đúng bài, đúng lớp của thầy cô.</span></a>`;
+  $('#grid').innerHTML = (L.length ? shown.map(card).join('') : '<p class="empty">Chưa có bài phù hợp với lựa chọn này. Thầy cô thử từ khoá khác hoặc đặt làm mới.</p>') + (left ? '' : fresh);
+  $('#morerow').innerHTML = left ? `<button class="btn b-navy" type="button" id="more">Xem thêm ${left} bài</button><p>Chưa có bài thầy cô cần? <a href="#lienhe">Đặt làm bài mới</a></p>` : '';
   $$('#filters .chip').forEach(c => c.setAttribute('aria-pressed', String(F[c.dataset.g] === c.dataset.v)));
   watch($('#grid')); tilt($('#grid'));
 }
 function drawStats() {
-  const P = DB.products, sum = t => P.flatMap(p => p.parts).filter(x => x.type === t).reduce((a, x) => a + (+x.total || 0), 0);
-  const vids = P.flatMap(p => p.parts).filter(x => x.type === 'video').length;
-  const S = [[P.length, 'sản phẩm có sẵn'], [sum('slide'), 'slide bài giảng'], [sum('word'), 'trang giáo án'], [vids, 'video AI']].filter(s => s[0]);
-  $('#stats').innerHTML = S.map(([n, l]) => `<div><b data-count="${n}">${n}</b><span>${l}</span></div>`).join('');
+  const st = CONFIG.stats || {};
+  const S = [[st.done, 'bài đã làm cho thầy cô'], [st.slides, 'slide đã thiết kế'], [st.pages, 'trang giáo án đã soạn'], [String(DB.products.length), 'bài mở xem thử tại đây']].filter(x => x[0]);
+  $('#stats').innerHTML = S.map(([n, l]) => { const num = String(n).replace(/\D/g, ''), suf = String(n).replace(/[\d.]/g, ''); return `<div><b data-count="${num}" data-suf="${esc(suf)}">${esc(n)}</b><span>${l}</span></div>`; }).join('');
   $$('#stats [data-count]').forEach(el => cntIO.observe(el));
 }
 
@@ -323,6 +330,12 @@ function productHTML(p) {
   ${parts.map((x, i) => `<section class="part" id="part-${i + 1}" data-type="${esc(x.type)}"><div class="wrap">
     <header class="part-h rv"><h2>${esc(x.label)}</h2><p>${esc(PARTS[x.type].head(x))}</p></header>
     ${PARTS[x.type].body(x, p)}</div></section>`).join('')}
+  <section class="pv-proof"><div class="wrap">
+    <figure class="rv protect"><img src="assets/img/fb5.jpg" alt="Tin nhắn của thầy cô: tiết dự giờ xếp loại giỏi, bài chiếu rất đẹp, lần sau ghé tiếp" loading="lazy" width="480" height="344"></figure>
+    <div class="rv" style="--d:.1s"><b>${esc((CONFIG.stats || {}).done || 'Nhiều')} bài đã theo thầy cô lên lớp</b>
+      <p>Tiết dự giờ xếp loại giỏi, hội đồng khen bài giảng sáng tạo và ấn tượng: đó là lời thầy cô nhắn lại sau tiết dạy.</p>
+      <a href="#camnhan">Đọc thêm lời nhắn của thầy cô</a></div>
+  </div></section>
   <section class="end"><div class="wrap"><div class="rv"><h2>Thầy cô muốn dùng bài này?</h2>
     <p>Nhắn Zalo kèm mã <b>${esc(p.code)}</b>. Nhặt Nắng gửi báo giá, bàn giao file gốc, và sửa hoặc thêm theo ý thầy cô.</p>
     <div class="cta"><a class="btn b-sun" href="${ZALO}" target="_blank" rel="noopener" data-zalo="${esc(p.code)}">Nhắn Zalo ${CONFIG.zaloLabel}</a><button class="btn b-ghost" type="button" data-to="lienhe">Để lại thông tin</button></div></div>
@@ -377,7 +390,7 @@ let bound = [], view = '';
 const swap = fn => (!reduce && document.startViewTransition) ? document.startViewTransition(fn) : fn();
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
-  const p = h.startsWith('sp-') && byId(h.slice(3));
+  const p = (h.startsWith('sp-') && byId(h.slice(3))) || byId(PAGE_ID);
   closeQuick();
   if (p) {
     if (view === p.id) return;
@@ -387,7 +400,7 @@ function route() {
       const root = $('#product'); root.hidden = false; root.innerHTML = productHTML(p);
       document.body.classList.add('pv-on'); $('#nav').classList.add('solid');
       $('#bartitle').textContent = p.title; $('#barbtn').dataset.zalo = p.code; $('#sp').value = p.code;
-      document.title = p.title + ' | Nhặt Nắng'; view = p.id;
+      if (!PAGE_ID) document.title = p.title + ' | Nhặt Nắng'; view = p.id;
       scrollTo({ top: 0, behavior: 'instant' });
       bindProduct(p, root); watch(root);
     });
@@ -412,9 +425,9 @@ const rvIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecti
 const watch = root => $$('.rv:not(.in)', root).forEach(el => rvIO.observe(el));
 const cntIO = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return; cntIO.unobserve(e.target);
-  const el = e.target, to = +el.dataset.count, t0 = performance.now();
+  const el = e.target, to = +el.dataset.count, suf = el.dataset.suf || '', t0 = performance.now();
   if (reduce) return;
-  const step = t => { const k = Math.min(1, (t - t0) / 1300); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+  const step = t => { const k = Math.min(1, (t - t0) / 1300); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))).toLocaleString('vi-VN') + suf; if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }), { threshold: .6 });
 function tilt(root) {                     // thẻ sản phẩm nghiêng nhẹ theo con trỏ (chỉ trên máy có chuột)
@@ -451,7 +464,7 @@ function onScroll() {                      // gom mọi việc khi cuộn vào m
 function track(event, data) {            // chỉ gửi khi đã cấu hình nơi lưu (Google Sheet)
   if (!CONFIG.leadEndpoint) return;
   // không dùng sendBeacon: Apps Script bỏ qua yêu cầu beacon (đã thử 08/12/2026), fetch keepalive thì ghi được
-  try { fetch(CONFIG.leadEndpoint, { method: 'POST', mode: 'no-cors', keepalive: true, credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ event, at: new Date().toISOString(), page: location.hash, ...data }) }).catch(() => {}); } catch (e) { /* bỏ qua */ }
+  try { fetch(CONFIG.leadEndpoint, { method: 'POST', mode: 'no-cors', keepalive: true, credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ event, at: new Date().toISOString(), page: PAGE_ID ? location.pathname : location.hash, ...data }) }).catch(() => {}); } catch (e) { /* bỏ qua */ }
 }
 const copy = async s => { try { await navigator.clipboard.writeText(s); return true; } catch (e) { return false; } };
 let toastT;
@@ -459,6 +472,16 @@ function toast(html) { const t = $('#toast'); t.innerHTML = html; t.classList.ad
 
 document.addEventListener('click', async e => {
   if (e.target.closest('[data-close]') || e.target.id === 'quick') closeQuick();
+  const tog = e.target.closest('#navtog'), nav = $('#nav');
+  if (tog || nav.classList.contains('open')) {                // menu điện thoại: bấm nút để mở, bấm chỗ khác hoặc chọn mục thì đóng
+    const open = tog ? !nav.classList.contains('open') : false;
+    nav.classList.toggle('open', open); $('#navtog').setAttribute('aria-expanded', String(open)); $('#navtog').setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+    if (tog) return;
+  }
+  const sp = e.target.closest('a[data-sp]');                   // thẻ bài: ở trang chủ mở ngay trong trang; phím giữa/Ctrl vẫn mở link thật /bai/<id>/
+  if (sp && !PAGE_ID && e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey) { e.preventDefault(); location.hash = '#sp-' + sp.dataset.sp; return; }
+  if (e.target.closest('#ftog')) { const o = $('.finder').classList.toggle('open'); $('#ftog').setAttribute('aria-expanded', String(o)); return; }
+  if (e.target.closest('#more')) { SHOW = Infinity; drawCatalog(); return; }
   const sh = e.target.closest('[data-share]');
   if (sh) {
     const p = byId(sh.dataset.id), how = sh.dataset.share;
@@ -487,8 +510,11 @@ document.addEventListener('click', async e => {
   }
   const to = e.target.closest('[data-to]');
   if (to) { const el = document.getElementById(to.dataset.to); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
-  const a = e.target.closest('a[href="#lienhe"]');          // form liên hệ dùng chung cho mọi trang, không đổi địa chỉ
-  if (a) { e.preventDefault(); $('#lienhe').scrollIntoView({ behavior: 'smooth' }); return; }
+  const a = e.target.closest('a[href^="#"]');                // form liên hệ và hỏi đáp dùng chung cho mọi trang, không đổi địa chỉ
+  if (a) {
+    const id = a.getAttribute('href').slice(1), el = id && document.getElementById(id);
+    if (el && (id === 'lienhe' || id === 'hoidap' || (PAGE_ID && el.offsetParent))) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth' }); return; }
+  }
   const c = e.target.closest('#filters .chip');
   if (c) { F[c.dataset.g] = c.dataset.v; drawCatalog(); return; }
   if (e.target.id === 'clear') { Object.assign(F, { q: '', type: '', level: '', subject: '', kind: '' }); $('#q').value = ''; drawCatalog(); }
@@ -497,8 +523,8 @@ document.addEventListener('click', async e => {
 
 function bindFinder() {
   let t;
-  $('#q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { F.q = e.target.value.trim(); drawCatalog(); }, 120); });
-  $('#sort').addEventListener('change', e => { F.sort = e.target.value; drawCatalog(); });
+  if ($('#q')) $('#q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { F.q = e.target.value.trim(); drawCatalog(); }, 120); });
+  if ($('#sort')) $('#sort').addEventListener('change', e => { F.sort = e.target.value; drawCatalog(); });
   $('#quick').addEventListener('close', () => { ARC.hold = false; ARC.target = null; ARC.cards.forEach(c => c.classList.remove('picked')); });
 }
 function bindForm() {
@@ -510,7 +536,7 @@ function bindForm() {
     if (!d.ten.trim() || !d.zalo.trim()) return say('Thầy cô điền giúp tên và số Zalo.');
     if (!d.dy) return say('Thầy cô tick ô đồng ý để Nhặt Nắng được phép liên hệ.');
     const p = DB.products.find(x => x.code === d.sp);
-    const payload = { event: 'lead', at: new Date().toISOString(), page: location.hash, ten: d.ten.trim(), zalo: d.zalo.trim(), code: d.sp, bai: p ? p.title : '', nhucau: d.nc, ngayday: d.ngay, ghichu: d.gc.trim(), dongy: 'Có' };
+    const payload = { event: 'lead', at: new Date().toISOString(), page: PAGE_ID ? location.pathname : location.hash, ten: d.ten.trim(), zalo: d.zalo.trim(), code: d.sp, bai: p ? p.title : '', nhucau: d.nc, ngayday: d.ngay, ghichu: d.gc.trim(), dongy: 'Có' };
     if (CONFIG.leadEndpoint) {
       try { await fetch(CONFIG.leadEndpoint, { method: 'POST', mode: 'no-cors', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) }); f.reset(); return say('Đã gửi. Nhặt Nắng sẽ nhắn Zalo cho thầy cô sớm.'); } catch (err) { /* rơi xuống cách dán tin nhắn */ }
     }
@@ -523,6 +549,7 @@ function bindForm() {
 /* ---------- khởi động ---------- */
 async function start() {
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  new IntersectionObserver(es => $('#fab').classList.toggle('off', es[0].isIntersecting), { rootMargin: '0px 0px -12% 0px' }).observe($('#lienhe'));
   watch(document); $$('[data-count]').forEach(el => cntIO.observe(el)); bindForm(); bindFinder();
   requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add('ready')));
   try {
@@ -530,14 +557,15 @@ async function start() {
     if (!r.ok) throw new Error(r.status);
     DB = await r.json();
   } catch (e) {
-    $('#grid').innerHTML = '<p class="empty">Chưa tải được danh sách sản phẩm. Thầy cô nhắn Zalo ' + CONFIG.zaloLabel + ' để xem bài nhé.</p>';
+    if ($('#grid')) $('#grid').innerHTML = '<p class="empty">Chưa tải được danh sách sản phẩm. Thầy cô nhắn Zalo ' + CONFIG.zaloLabel + ' để xem bài nhé.</p>';
     return;
   }
   if (CONFIG.mediaHosts.test(location.hostname)) { media(DB.products); if (DB.showreel) media(DB.showreel); }
   DB.products.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
   DB.products.forEach(p => p._hay = hay(p));
   $('#sp').innerHTML = '<option value="">Chưa chọn</option>' + DB.products.map(p => `<option value="${esc(p.code)}">${esc(p.title)}</option>`).join('');
-  drawHero(); drawStats(); drawFinder(); drawCatalog(); drawReel();
+  if (!PAGE_ID) { drawHero(); drawStats(); drawFinder(); drawCatalog(); drawReel(); }   // trang riêng từng bài không có phần trang chủ
+  if ((CONFIG.stats || {}).done) $$('[data-stat="done"]').forEach(el => { el.textContent = CONFIG.stats.done; });
   addEventListener('hashchange', route); route();
 }
 start();
