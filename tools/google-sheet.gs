@@ -2,8 +2,8 @@
  * Nhặt Nắng — lưu thông tin khách và lượt bấm từ trang web vào Google Sheet.
  *
  * Cách cài (làm một lần, khoảng 3 phút):
- * 1. Mở Google Sheet "Nhặt Nắng - Khách hỏi mua" → Tiện ích mở rộng → Apps Script.
- * 2. Xoá hết mã có sẵn, dán toàn bộ tệp này vào, bấm Lưu.
+ * 1. Vào script.google.com → Dự án mới (hoặc Tiện ích mở rộng → Apps Script trong Sheet).
+ * 2. Xoá hết mã có sẵn, dán toàn bộ tệp này vào, đặt SHEET_ID là mã của Sheet, bấm Lưu.
  * 3. Bấm Triển khai → Triển khai mới → Loại: Ứng dụng web.
  *    - Thực thi với tư cách: Tôi
  *    - Người có quyền truy cập: Bất kỳ ai
@@ -14,6 +14,7 @@
  *  - event = "lead": khách điền form → ghi vào trang "Khách hỏi mua" và gửi email báo cho chủ Sheet.
  *  - các event khác (view_product, quick_view, zalo_click, trailer_play) → ghi vào trang "Lượt xem".
  */
+const SHEET_ID = '1jhbbP_pI2_CGu18s0RQtuUw2Yj2lgaXXFiKbNk8UdCQ';   // Google Sheet "Nhặt Nắng - Khách hỏi mua"
 const NOTIFY_EMAIL = '';          // để trống = gửi về email của chủ Sheet
 const LEADS = 'Khách hỏi mua';
 const EVENTS = 'Lượt xem';
@@ -21,7 +22,7 @@ const LEAD_HEAD = ['Thời gian', 'Tên', 'Zalo', 'Mã bài', 'Tên bài', 'Nhu 
 const EVENT_HEAD = ['Thời gian', 'Sự kiện', 'Mã bài', 'Trang'];
 
 function sheet_(name, head) {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.openById(SHEET_ID);
   let sh = ss.getSheetByName(name);
   if (!sh) {
     sh = ss.insertSheet(name);
@@ -57,3 +58,21 @@ function doPost(e) {
 }
 function doGet() { return out_({ ok: true, app: 'Nhặt Nắng' }); }
 function out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
+
+/** Chạy hàm này một lần trong trình soạn thảo (chọn capQuyen, bấm Chạy) để Google hỏi cấp quyền ghi Sheet và gửi mail.
+ *  Chạy xong, Sheet có thêm một dòng "kiem_tra" ở tab Lượt xem và hộp thư nhận một mail thử. */
+function capQuyen() {
+  sheet_(EVENTS, EVENT_HEAD).appendRow([new Date(), 'kiem_tra', '', 'cap quyen']);
+  const to = NOTIFY_EMAIL || Session.getEffectiveUser().getEmail();
+  MailApp.sendEmail(to, 'Nhặt Nắng: đã nối Google Sheet', 'Form báo giá trên web sẽ lưu vào Sheet "Nhặt Nắng - Khách hỏi mua" và gửi mail báo về đây.');
+}
+
+/** Chạy một lần: đặt giờ Việt Nam cho Sheet và xoá các dòng kiểm tra (kiem_tra...) ở tab Lượt xem. */
+function datGioVN() {
+  const ss = SpreadsheetApp.openById(SHEET_ID);
+  ss.setSpreadsheetTimeZone('Asia/Ho_Chi_Minh');
+  const sh = ss.getSheetByName(EVENTS);
+  if (!sh) return;
+  const vals = sh.getDataRange().getValues();
+  for (let r = vals.length; r >= 2; r--) if (String(vals[r - 1][1]).indexOf('kiem_tra') === 0) sh.deleteRow(r);
+}

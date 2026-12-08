@@ -74,7 +74,21 @@ def qr_svg(url, dst):
     img.save(str(dst))
 
 
+def stamp_assets():
+    """Gắn mã phiên bản (?v=<băm nội dung>) vào link CSS/JS trong index.html: mỗi lần sửa giao diện,
+    trình duyệt tải đúng tệp mới thay vì dùng bản cũ còn lưu trong máy (tránh trang vỡ vì HTML mới + CSS cũ)."""
+    import hashlib
+    import re
+    idx = SITE / "index.html"
+    s = idx.read_text(encoding="utf-8")
+    for rel in ("assets/css/fonts.css", "assets/css/site.css", "assets/js/app.js"):
+        v = hashlib.sha1((SITE / rel).read_bytes()).hexdigest()[:10]
+        s = re.sub(re.escape(rel) + r'(\?v=[0-9a-f]+)?"', f'{rel}?v={v}"', s)
+    idx.write_text(s, encoding="utf-8")
+
+
 def main():
+    stamp_assets()
     db = json.loads((SITE / "data" / "products.json").read_text(encoding="utf-8"))
     urls = [BASE + "/"]
     for p in db["products"]:

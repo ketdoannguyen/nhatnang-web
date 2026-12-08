@@ -10,7 +10,7 @@ const CONFIG = {
   zalo: '0773314025',
   zaloLabel: '0773 314 025',
   dataUrl: 'data/products.json',
-  leadEndpoint: '',           // dán URL Google Apps Script (xem tools/google-sheet.gs) để lưu form và lượt bấm vào Google Sheet
+  leadEndpoint: 'https://script.google.com/macros/s/AKfycbwkSQuCCtBIuNXhmnOt24rxiiv9AG3rhgt5eRiMIOsSA-Km_BKM76AQnA8bQYKvZZ0J/exec',           // Google Apps Script "Nhặt Nắng - Khách hỏi mua" (tools/google-sheet.gs): lưu form và lượt bấm vào Google Sheet
   // Ảnh xem thử, trailer (thư mục p/) nằm trên Cloudflare R2. Khi chạy ở tên miền thật thì lấy từ R2,
   // còn khi mở thử trên máy hoặc bản xem trước thì lấy từ thư mục p/ đi kèm.
   mediaBase: 'https://media-nhatnang.ketdoannguyen.io.vn/',
