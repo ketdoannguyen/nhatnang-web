@@ -371,6 +371,12 @@ def build(cfg_path):
     entry = {k: cfg[k] for k in keep if k in cfg}
     entry.update(level=cfg.get("level") or level_of(cfg.get("grade")), cover=webp(cover, out / "cover.webp", 80), hero=hero, parts=parts,
                  added=cfg.get("added", datetime.date.today().isoformat()))
+    try:                                    # chọn ảnh bìa đẹp nhất: slide > video > giáo án (xem tools/pick_cover.py)
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import pick_cover
+        entry["coverFrom"] = pick_cover.choose(cfg["id"], cfg.get("cover_from"))
+    except Exception as e:
+        print(f"  (không chọn được ảnh bìa tự động: {e})", flush=True)
     db = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {"categories": [], "products": []}
     db["products"] = sorted([p for p in db["products"] if p["id"] != entry["id"]] + [entry], key=lambda p: (p.get("order", 99), p["id"]))
     db["updated"] = datetime.date.today().isoformat()

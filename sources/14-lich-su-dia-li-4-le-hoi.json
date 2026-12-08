@@ -10,7 +10,10 @@
  "book": "Kết nối tri thức",
  "lesson": "Bài 10, tiết 2",
  "duration": "35 phút",
- "kinds": ["Dự giờ", "Thao giảng"],
+ "kinds": [
+  "Dự giờ",
+  "Thao giảng"
+ ],
  "status": "Có sẵn",
  "summary": "Học sinh theo chân chú én nhỏ bay qua các lễ hội vùng Đồng bằng Bắc Bộ: hội Lim, hội Gióng, chùa Hương, Cổ Loa. Mỗi điểm dừng là một nét chính về thời gian, mục đích, trang phục và hoạt động của lễ hội.",
  "highlights": [
@@ -19,10 +22,33 @@
   "Phiếu học tập lập bảng nét văn hoá làng quê Bắc Bộ"
  ],
  "extras": [],
- "theme": {"accent": "#D9480F", "soft": "#FFF0E0"},
- "hero": {"bg_video": "G:/My Drive/GenVideoAI-Final/GenVideoAI-Final-dot2/LeHoi/LeHoi.mp4", "bg_at": 40, "bg_crop": [0, 0, 0, 0.14]},
+ "theme": {
+  "accent": "#D9480F",
+  "soft": "#FFF0E0"
+ },
+ "hero": {
+  "bg_video": "G:/My Drive/GenVideoAI-Final/GenVideoAI-Final-dot2/LeHoi/LeHoi.mp4",
+  "bg_at": 40,
+  "bg_crop": [
+   0,
+   0,
+   0,
+   0.14
+  ]
+ },
  "parts": [
-  {"type": "video", "file": "G:/My Drive/GenVideoAI-Final/GenVideoAI-Final-dot2/LeHoi/LeHoi.mp4", "label": "Video: Én nhỏ đi hội xuân", "seconds": 30, "poster_at": 40},
-  {"type": "word", "docx": "D:/GenVideoAI/LeHoi/KHBD_LSDL4_Bai10_Tiet2_Le_hoi_DBBB new.docx", "shown": 3}
- ]
+  {
+   "type": "video",
+   "file": "G:/My Drive/GenVideoAI-Final/GenVideoAI-Final-dot2/LeHoi/LeHoi.mp4",
+   "label": "Video: Én nhỏ đi hội xuân",
+   "seconds": 30,
+   "poster_at": 40
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/LeHoi/KHBD_LSDL4_Bai10_Tiet2_Le_hoi_DBBB new.docx",
+   "shown": 3
+  }
+ ],
+ "cover_from": "trailer1@26"
 }

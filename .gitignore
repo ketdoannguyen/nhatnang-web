@@ -11,3 +11,6 @@ vps/
 *.pptx
 *.docx
 __pycache__/
+
+# Tệp tạm của wrangler
+.wrangler/

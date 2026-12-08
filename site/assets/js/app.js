@@ -98,11 +98,12 @@ const byId = id => DB.products.find(p => p.id === id);
 
 /* ---------- thẻ sản phẩm ---------- */
 function stage(p, cls = 'pc-stage') {
-  const h = p.hero || {};
-  return `<div class="${cls}">
-      <div class="pc-bg"><i style="background-image:url('${esc(h.bg || p.cover)}');background-position:${esc(h.bgPos || '50% 50%')}"></i></div>
+  // Ảnh bìa giữ nguyên khung 16:9; nhân vật 3D đứng ở dải trống bên phải, chỉ chạm mép ảnh (không che ảnh).
+  const h = p.hero || {}, fig = h.char || (h.props || [])[0];
+  return `<div class="${cls}${fig ? ' has-fig' : ''}">
+      <div class="pc-bg"><i style="background-image:url('${esc(p.cover)}')"></i>${!fig && has(p, 'video') ? '<span class="pc-play"></span>' : ''}</div>
       <div class="tag"><span class="ok">${esc(p.status || 'Có sẵn')}</span><span>${esc(catLabel(p.category))}</span></div>
-      ${h.char ? (h.props || []).slice(0, 3).map((s, k) => `<img class="pc-prop p${k + 1}" src="${esc(s)}" alt="" loading="lazy">`).join('') + `<img class="pc-char" src="${esc(h.char)}" alt="" loading="lazy">` : (has(p, 'video') ? '<span class="pc-play"></span>' : '')}
+      ${fig ? `<img class="pc-char${h.char ? '' : ' prop'}" src="${esc(fig)}" alt="" loading="lazy">` : ''}
     </div>`;
 }
 function card(p, i = 0) {
