@@ -6,15 +6,15 @@
  "concept": "Đồ chơi tuổi thơ",
  "subject": "Tiếng Việt",
  "grade": "Lớp 2",
- "lesson": "Bài 24, tiết đọc và tiết viết",
- "duration": "Đọc 2 tiết, viết 1 tiết",
+ "lesson": "Bài 24, đọc và viết",
+ "duration": "3 tiết (đọc 2, viết 1)",
  "kinds": [
   "Dự giờ"
  ],
- "summary": "Hai kế hoạch bài dạy Tiếng Việt 2 bài Nặn đồ chơi: tiết đọc bài thơ của Nguyễn Ngọc Ký, trò chuyện về trò chơi tuổi thơ; tiết viết nghe – viết chính tả, phân biệt da/gia bằng thẻ đám mây và làm bài tập chính tả.",
+ "summary": "Hai kế hoạch bài dạy Tiếng Việt 2 bài Nặn đồ chơi. Bản thứ nhất gồm phần đọc bài thơ của Nguyễn Ngọc Ký và phần nghe – viết chính tả; bản thứ hai soạn riêng tiết 3 Viết, có trò chơi Đám mây kết bạn để phân biệt da/gia.",
  "highlights": [
-  "Tiết đọc: luyện đọc, trao đổi nhóm đôi về trò chơi",
-  "Tiết viết: nghe – viết, thẻ đám mây da / gia",
+  "Phần đọc: luyện đọc, trao đổi nhóm đôi về trò chơi",
+  "Tiết 3 Viết: nghe – viết ba khổ thơ đầu, trò chơi Đám mây kết bạn",
   "Bảng 2 cột hoạt động của giáo viên và học sinh",
   "Đồ dùng dạy học ghi rõ cho từng bài tập"
  ],
@@ -32,20 +32,22 @@
    "docx": "D:/GenVideoAI/TaiVe/web/word/w-tv2-doc.docx",
    "shown": 3,
    "inside": [
-    "Kế hoạch bài dạy tiết đọc, 2 cột GV | HS",
+    "Kế hoạch bài dạy phần đọc và phần nghe – viết, 2 cột GV | HS",
     "File .docx chỉnh sửa được"
    ],
-   "label": "Giáo án tiết đọc"
+   "label": "Giáo án đọc và viết",
+   "tab": "Đọc và viết"
   },
   {
    "type": "word",
    "docx": "D:/GenVideoAI/TaiVe/web/word/w-tv2-viet.docx",
    "shown": 3,
    "inside": [
-    "Kế hoạch bài dạy tiết viết, 2 cột GV | HS",
+    "Kế hoạch bài dạy riêng cho tiết 3 Viết, 2 cột GV | HS",
     "File .docx chỉnh sửa được"
    ],
-   "label": "Giáo án tiết viết"
+   "label": "Giáo án tiết 3 (Viết)",
+   "tab": "Tiết 3 Viết"
   }
  ],
  "category": "giao-an",

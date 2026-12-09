@@ -1,7 +1,7 @@
 {
  "id": "ngu-van-6-chum-ca-dao-que-huong-tiet-1",
  "code": "NV6-CADAO1",
- "category": "bai-day",
+ "category": "slide",
  "order": 19,
  "title": "Tri thức ngữ văn và Chùm ca dao về quê hương, đất nước (tiết 1)",
  "concept": "Hành trình cánh cò",
@@ -49,17 +49,6 @@
     "Đua vịt về làng 6 câu, vận dụng viết đoạn văn",
     "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
    ]
-  },
-  {
-   "type": "word",
-   "docx": "D:/GenVideoAI/TaiVe/web/word/w-ca-dao-3tiet.docx",
-   "shown": 3,
-   "inside": [
-    "Giáo án trọn văn bản 3 tiết, chuẩn Công văn 5512",
-    "Phiếu giao nhiệm vụ nhóm",
-    "File .docx chỉnh sửa được"
-   ],
-   "label": "Giáo án 3 tiết"
   }
  ],
  "cover_from": "slide1-01"

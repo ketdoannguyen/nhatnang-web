@@ -7,7 +7,7 @@
  "concept": "Hành trình vị giác về xứ Huế",
  "subject": "Ngữ văn",
  "grade": "Lớp 7",
- "lesson": "Bài 5, tiết 1 (tiết 60)",
+ "lesson": "Bài 5, văn bản 2, tiết 1 (tiết 60)",
  "duration": "1 tiết, 45 phút",
  "kinds": [
   "Hội giảng"
@@ -17,7 +17,7 @@
   "Linh vật bé Hến 3D và ảnh thật xứ Huế",
   "Khởi động Đoán tên đặc sản, luyện tập Xứ Huế 3 câu, 15 giây mỗi câu",
   "Giải nghĩa từ ngữ địa phương: cồn Hến, mắm ruốc, khế chua",
-  "Kèm bản ý tưởng tiết dạy"
+  "Kèm bản ý tưởng ban đầu của tiết dạy"
  ],
  "theme": {
   "accent": "#7B4FA0",
@@ -47,8 +47,8 @@
    "tab": "Ý tưởng",
    "shown": 2,
    "inside": [
-    "Ý tưởng slide và video gửi duyệt",
-    "Ảnh minh họa linh vật, bối cảnh"
+    "Bản ý tưởng ban đầu, 8 trang",
+    "Bài giảng trong gói là bản đã chốt, không kèm video"
    ]
   }
  ],

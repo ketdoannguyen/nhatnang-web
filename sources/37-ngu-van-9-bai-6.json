@@ -8,14 +8,12 @@
  "grade": "Lớp 9",
  "lesson": "Bài 6, tiết 73 đến 85",
  "duration": "13 tiết",
- "kinds": [
-  "Giáo án cả bài"
- ],
+ "kinds": [],
  "summary": "Kế hoạch bài dạy trọn Bài 6 về truyện trinh thám: Ba chàng sinh viên, Bài hát đồng sáu xu, Phạm Xuân Ẩn – tên người như cuộc đời, thực hành tiếng Việt, viết truyện kể sáng tạo và nói nghe. Mỗi tiết đủ bốn hoạt động.",
  "highlights": [
   "13 tiết liền mạch từ tiết 73 đến 85",
   "Phân tích không gian, thời gian, chi tiết, cốt truyện trinh thám",
-  "Viết truyện kể sáng tạo 3 tiết, có rubric",
+  "Viết truyện kể sáng tạo 3 tiết, có bảng kiểm",
   "Trình bày theo mẫu kế hoạch bài dạy của tổ chuyên môn"
  ],
  "theme": {
@@ -33,24 +31,8 @@
    "shown": 3,
    "inside": [
     "Đủ 13 tiết của Bài 6",
-    "Phiếu học tập, bảng kiểm, rubric",
+    "Phiếu học tập, bảng kiểm",
     "File .docx chỉnh sửa được"
-   ],
-   "redact": [
-    [
-     "Nguyễn Thị Thu Liễu",
-     "……………………………"
-    ]
-   ],
-   "redact_regex": [
-    [
-     "\\b9A\\d\\b",
-     "9……"
-    ]
-   ],
-   "must_not_contain": [
-    "Thu Liễu",
-    "9A2"
    ]
   }
  ],

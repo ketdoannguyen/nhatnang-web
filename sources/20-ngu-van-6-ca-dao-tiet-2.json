@@ -55,7 +55,9 @@
    "inside": [
     "Giáo án tiết 2 (tiết 45), năm hoạt động",
     "File .docx chỉnh sửa được"
-   ]
+   ],
+   "label": "Giáo án tiết 2",
+   "tab": "Giáo án tiết 2"
   },
   {
    "type": "video",
@@ -65,9 +67,21 @@
    "seconds": 25,
    "poster_at": 8,
    "inside": [
-    "Video đầy đủ 50 giây, 1080p",
+    "Video đầy đủ 50 giây, 720p",
     "Không dấu chìm"
    ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-ca-dao-3tiet.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án trọn văn bản 3 tiết, chuẩn Công văn 5512",
+    "Tiết 2 trong bản này là bản trước khi chỉnh cho tiết dự giờ",
+    "File .docx chỉnh sửa được"
+   ],
+   "label": "Giáo án trọn 3 tiết",
+   "tab": "Giáo án 3 tiết"
   }
  ],
  "cover_from": "slide1-01"

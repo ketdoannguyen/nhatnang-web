@@ -12,5 +12,8 @@ vps/
 *.docx
 __pycache__/
 
+# Thông tin riêng cần xoá khi dựng xem thử (tên giáo viên, trường, lớp)
+private/
+
 # Tệp tạm của wrangler
 .wrangler/

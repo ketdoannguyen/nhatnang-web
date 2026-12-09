@@ -1,6 +1,6 @@
 {
  "id": "ngu-van-7-thien-nguyen-thung-quyen-gop",
- "code": "NV7-THIENNGUYEN-TT",
+ "code": "NV7-THUNGQG",
  "category": "slide",
  "order": 34,
  "title": "Chiếc thùng quyên góp biết nói",
@@ -12,12 +12,12 @@
  "kinds": [
   "Dự giờ"
  ],
- "summary": "Phiên bản thứ hai cho tiết nói và nghe về thiện nguyện: giải mã biểu tượng, gọi tên cảm xúc, chiếc thùng quyên góp biết nói và trò Đồng tình hay phản đối, trước khi học sinh trình bày ý kiến về các hoạt động thiện nguyện quanh ta.",
+ "summary": "Phiên bản thứ hai cho tiết nói và nghe về thiện nguyện: giải mã biểu tượng, gọi tên cảm xúc, xem chuyện chiếc thùng quyên góp biết nói rồi chọn Đồng tình hay phản đối. Phần luyện tập là trường quay talk show, cuối giờ mỗi em dán một thẻ trái tim lên Cây yêu thương.",
  "highlights": [
   "Linh vật trái tim đỏ đi suốt tiết học",
-  "Khung chèn video Chiếc thùng quyên góp biết nói",
-  "Trò chơi Đồng tình hay phản đối",
-  "Phiếu và thẻ cảm xúc trên slide"
+  "Khung chèn video Chiếc thùng quyên góp biết nói (không kèm video)",
+  "Trường quay talk show với thẻ Khen – Hỏi – Phản biện",
+  "Vận dụng: thẻ trái tim trên Cây yêu thương"
  ],
  "theme": {
   "accent": "#D62839",
@@ -25,6 +25,7 @@
  },
  "hero": {
   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-7-thien-nguyen-thung-quyen-gop.pptx",
+  "slide": 2,
   "no_char": true,
   "no_props": true,
   "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c32-trai-tim.png"
@@ -36,8 +37,8 @@
    "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-7-thien-nguyen-thung-quyen-gop_xem nhanh.pdf",
    "shown": 8,
    "inside": [
-    "Trình bày ý kiến theo nhóm, phiếu nhận xét",
-    "Đồng tình hay phản đối, cây yêu thương",
+    "Trường quay talk show, bảng kiểm chấm chéo",
+    "Đồng tình hay phản đối, Cây yêu thương",
     "File .pptx chỉnh sửa được"
    ]
   }

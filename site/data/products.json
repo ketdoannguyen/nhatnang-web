@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "categories": [
   {
    "id": "bai-day",
@@ -245,10 +245,10 @@
    "status": "Có sẵn",
    "summary": "Cả lớp lên tàu ra đảo theo một hải trình sáu điểm dừng: từ bến cảng, qua ba trạm khám phá thể loại du kí và văn bản, đến trò chơi Cập bến Cô Tô và trang du kí của riêng em. Kèm video AI Nhật kí Cô Tô 2 phút.",
    "highlights": [
-    "Video AI Nhật kí Cô Tô: theo chân nhà văn ra đảo, qua cơn bão đến bình minh",
+    "Video AI Nhật kí Cô Tô 2 phút: theo chân nhà văn ra đảo, gặp trận bão",
     "Ba phiếu học tập: Hải đồ thể loại, Nhật kí hải trình, Trang du kí của em",
-    "Trò chơi Cập bến Cô Tô với 7 câu hỏi",
-    "Giáo án chuẩn Công văn 5512, có bản 2 cột"
+    "Trò chơi Cập bến Cô Tô: 4 đội, 7 câu hỏi",
+    "Giáo án chuẩn Công văn 5512, bảng 2 cột hoạt động – sản phẩm"
    ],
    "extras": [
     "3 phiếu học tập (PDF)",
@@ -306,8 +306,8 @@
       "p/ngu-van-6-co-to/word2-03.webp"
      ],
      "inside": [
-      "Bản chuẩn Công văn 5512 và bản 2 cột",
-      "Phiếu học tập và dự kiến sản phẩm",
+      "Chuẩn Công văn 5512, bảng 2 cột hoạt động – sản phẩm",
+      "Ba phiếu học tập trong phần học liệu",
       "File .docx chỉnh sửa được"
      ]
     },
@@ -470,7 +470,7 @@
      "src": "p/ngu-van-6-on-tap-cuoi-hoc-ki-1/trailer1.mp4",
      "poster": "p/ngu-van-6-on-tap-cuoi-hoc-ki-1/poster1.webp",
      "inside": [
-      "Video đầy đủ 1 phút rưỡi, 1080p",
+      "Video đầy đủ 1 phút 35 giây, 1080p",
       "Không dấu chìm"
      ]
     },
@@ -608,7 +608,7 @@
      "src": "p/ngu-van-7-thang-gieng-mo-ve-trang-non-ret-ngot/trailer3.mp4",
      "poster": "p/ngu-van-7-thang-gieng-mo-ve-trang-non-ret-ngot/poster3.webp",
      "inside": [
-      "Video đầy đủ 2 phút 54 giây, 1080p",
+      "Video đầy đủ 2 phút 53 giây, 1080p",
       "Không dấu chìm"
      ]
     },
@@ -741,7 +741,7 @@
      ]
     }
    ],
-   "added": "2026-12-08",
+   "added": "2026-12-09",
    "coverFrom": "slide2-01"
   },
   {
@@ -921,7 +921,7 @@
      "src": "p/ngu-van-8-cau-hoi-tu-tu/trailer3.mp4",
      "poster": "p/ngu-van-8-cau-hoi-tu-tu/poster3.webp",
      "inside": [
-      "Video đầy đủ 55 giây, 1080p",
+      "Video đầy đủ 54 giây, 1080p",
       "Không dấu chìm"
      ]
     },
@@ -1296,7 +1296,7 @@
      "src": "p/lich-su-dia-li-4-le-hoi-dong-bang-bac-bo/trailer1.mp4",
      "poster": "p/lich-su-dia-li-4-le-hoi-dong-bang-bac-bo/poster1.webp",
      "inside": [
-      "Video đầy đủ 2 phút 8 giây, 1080p",
+      "Video đầy đủ 2 phút 7 giây, 720p",
       "Không dấu chìm"
      ]
     },
@@ -1651,7 +1651,7 @@
   {
    "id": "ngu-van-6-chum-ca-dao-que-huong-tiet-1",
    "code": "NV6-CADAO1",
-   "category": "bai-day",
+   "category": "slide",
    "order": 19,
    "title": "Tri thức ngữ văn và Chùm ca dao về quê hương, đất nước (tiết 1)",
    "concept": "Hành trình cánh cò",
@@ -1716,26 +1716,9 @@
       "Đua vịt về làng 6 câu, vận dụng viết đoạn văn",
       "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
      ]
-    },
-    {
-     "type": "word",
-     "label": "Giáo án 3 tiết",
-     "unit": "trang",
-     "total": 44,
-     "shown": 3,
-     "pages": [
-      "p/ngu-van-6-chum-ca-dao-que-huong-tiet-1/word2-01.webp",
-      "p/ngu-van-6-chum-ca-dao-que-huong-tiet-1/word2-02.webp",
-      "p/ngu-van-6-chum-ca-dao-que-huong-tiet-1/word2-03.webp"
-     ],
-     "inside": [
-      "Giáo án trọn văn bản 3 tiết, chuẩn Công văn 5512",
-      "Phiếu giao nhiệm vụ nhóm",
-      "File .docx chỉnh sửa được"
-     ]
     }
    ],
-   "added": "2026-12-08",
+   "added": "2026-12-09",
    "coverFrom": "slide1-01"
   },
   {
@@ -1807,7 +1790,7 @@
     },
     {
      "type": "word",
-     "label": "Giáo án Word",
+     "label": "Giáo án tiết 2",
      "unit": "trang",
      "total": 10,
      "shown": 3,
@@ -1819,7 +1802,8 @@
      "inside": [
       "Giáo án tiết 2 (tiết 45), năm hoạt động",
       "File .docx chỉnh sửa được"
-     ]
+     ],
+     "tab": "Giáo án tiết 2"
     },
     {
      "type": "video",
@@ -1830,12 +1814,30 @@
      "src": "p/ngu-van-6-chum-ca-dao-que-huong-tiet-2/trailer3.mp4",
      "poster": "p/ngu-van-6-chum-ca-dao-que-huong-tiet-2/poster3.webp",
      "inside": [
-      "Video đầy đủ 50 giây, 1080p",
+      "Video đầy đủ 50 giây, 720p",
       "Không dấu chìm"
      ]
+    },
+    {
+     "type": "word",
+     "label": "Giáo án trọn 3 tiết",
+     "unit": "trang",
+     "total": 44,
+     "shown": 3,
+     "pages": [
+      "p/ngu-van-6-chum-ca-dao-que-huong-tiet-2/word4-01.webp",
+      "p/ngu-van-6-chum-ca-dao-que-huong-tiet-2/word4-02.webp",
+      "p/ngu-van-6-chum-ca-dao-que-huong-tiet-2/word4-03.webp"
+     ],
+     "inside": [
+      "Giáo án trọn văn bản 3 tiết, chuẩn Công văn 5512",
+      "Tiết 2 trong bản này là bản trước khi chỉnh cho tiết dự giờ",
+      "File .docx chỉnh sửa được"
+     ],
+     "tab": "Giáo án 3 tiết"
     }
    ],
-   "added": "2026-12-08",
+   "added": "2026-12-09",
    "coverFrom": "slide1-01"
   },
   {
@@ -1929,7 +1931,7 @@
   },
   {
    "id": "ngu-van-6-tu-dong-am-tu-da-nghia-vit-con-vuot-suoi",
-   "code": "NV6-DANGHIA-VUNGCAO",
+   "code": "NV6-DANGHIA2",
    "category": "bai-day",
    "order": 22,
    "title": "Từ đồng âm và từ đa nghĩa – Vịt con vượt suối",
@@ -1983,9 +1985,9 @@
      ],
      "locked": "p/ngu-van-6-tu-dong-am-tu-da-nghia-vit-con-vuot-suoi/slide1-locked.webp",
      "inside": [
+      "Slide của tiết 2 (tiết dự giờ): từ đa nghĩa",
       "Nghĩa gốc và nghĩa chuyển của chân, ăn",
       "Trò chơi Vịt con vượt suối",
-      "Hiệu ứng, âm thanh",
       "File .pptx chỉnh sửa được"
      ]
     },
@@ -2015,7 +2017,7 @@
      "src": "p/ngu-van-6-tu-dong-am-tu-da-nghia-vit-con-vuot-suoi/trailer3.mp4",
      "poster": "p/ngu-van-6-tu-dong-am-tu-da-nghia-vit-con-vuot-suoi/poster3.webp",
      "inside": [
-      "Video đầy đủ 2 phút rưỡi, 1080p",
+      "Video đầy đủ 2 phút 27 giây, 720p",
       "Không dấu chìm"
      ]
     }
@@ -2025,7 +2027,7 @@
   },
   {
    "id": "ngu-van-8-le-xuong-danh-khoa-dinh-dau-tiet-2",
-   "code": "NV8-XUONGDANH-T2",
+   "code": "NV8-XUONGDANH2",
    "category": "bai-day",
    "order": 23,
    "title": "Lễ xướng danh khoa Đinh Dậu (tiết 2)",
@@ -2039,12 +2041,12 @@
     "Dự giờ"
    ],
    "status": "Có sẵn",
-   "summary": "Cả lớp mở một khoa thi: ghép mảnh mở cổng trường thi, vượt ba bài thi về hình ảnh sĩ tử, quan trường và nghệ thuật trào phúng của Trần Tế Xương, rồi cuối giờ xướng danh những sĩ tử xuất sắc lên bảng vàng.",
+   "summary": "Cả lớp mở một khoa thi: ghép mảnh mở cổng trường thi, rồi vượt ba bài thi là điền khuyết về thi luật thơ thất ngôn bát cú, thuyết trình đặc điểm thơ trào phúng và cùng AI giải mã hai câu đề. Cuối giờ hai thư kí xướng danh, ghi tên lên bảng vàng.",
    "highlights": [
-    "Video AI mở màn trường thi Nam năm Đinh Dậu",
-    "Ba bài thi theo nhóm, có thư kí ghi bảng vàng",
-    "Tích hợp thực hành tiếng Việt: sắc thái nghĩa của từ ngữ",
-    "Giáo án chuẩn Công văn 5512"
+    "Mảnh ghép mở cổng trường thi với ảnh tư liệu Nam Định 1897",
+    "Ba bài thi 5 – 7 – 20 phút, hai thư kí ghi bảng vàng",
+    "Bài thi số 3: Em và AI giải mã hai câu đề",
+    "Video AI khai mạc khoa thi (slide ẩn, dùng tuỳ chọn)"
    ],
    "extras": [],
    "theme": {
@@ -2081,9 +2083,9 @@
      ],
      "locked": "p/ngu-van-8-le-xuong-danh-khoa-dinh-dau-tiet-2/slide1-locked.webp",
      "inside": [
-      "Ba bài thi: sĩ tử, quan trường, tiếng cười trào phúng",
+      "Ba bài thi: thi luật, thơ trào phúng, hai câu đề",
       "Lễ xướng danh và bảng vàng cuối tiết",
-      "Âm thanh trống, chiêng, hiệu ứng",
+      "Âm thanh, hiệu ứng",
       "File .pptx chỉnh sửa được"
      ]
     },
@@ -2099,25 +2101,25 @@
       "p/ngu-van-8-le-xuong-danh-khoa-dinh-dau-tiet-2/word2-03.webp"
      ],
      "inside": [
-      "Giáo án đủ ba hoạt động, có bảng đánh giá",
+      "Giáo án tiết 2, đủ các hoạt động của khoa thi",
       "File .docx chỉnh sửa được"
      ]
     },
     {
      "type": "video",
-     "label": "Video: Lễ xướng danh khoa Đinh Dậu",
+     "label": "Video: Khai mạc khoa thi Đinh Dậu",
      "tab": "Video",
      "total": "39 giây",
      "seconds": 19,
      "src": "p/ngu-van-8-le-xuong-danh-khoa-dinh-dau-tiet-2/trailer3.mp4",
      "poster": "p/ngu-van-8-le-xuong-danh-khoa-dinh-dau-tiet-2/poster3.webp",
      "inside": [
-      "Video đầy đủ 40 giây, 1080p",
+      "Video đầy đủ 39 giây, 720p",
       "Không dấu chìm"
      ]
     }
    ],
-   "added": "2026-12-08",
+   "added": "2026-12-09",
    "coverFrom": "slide1-01"
   },
   {
@@ -2130,16 +2132,16 @@
    "subject": "Ngữ văn",
    "grade": "Lớp 9",
    "book": "Kết nối tri thức",
-   "lesson": "Bài 4, Đọc mở rộng",
+   "lesson": "Bài 4, văn bản 3",
    "duration": "1 tiết, 45 phút",
    "kinds": [
     "Hội giảng",
     "Chuyên đề"
    ],
    "status": "Có sẵn",
-   "summary": "Tiết đọc bài thơ Ngày xưa của Vũ Cao: video kể chuyện cô giáo nhớ lời ru Kiều thuở bé, rồi học sinh ghép mảnh ba chuyên đề để thấy Truyện Kiều sống qua ba thế hệ trong mỗi gia đình Việt.",
+   "summary": "Tiết đọc hiểu bài thơ Ngày xưa của Vũ Cao: mở đầu bằng video Chưa hiểu… mà vẫn nhớ về những lời ru nghe từ thuở bé, rồi học sinh ghép mảnh ba chuyên đề để thấy Truyện Kiều được gìn giữ qua ba thế hệ. Phần vận dụng soi lỗi một chatbot AI mô phỏng và viết 3 – 4 câu trả lời câu hỏi của người cháu.",
    "highlights": [
-    "Video AI kể chuyện và ngâm Kiều gần 3 phút",
+    "Video AI Chưa hiểu… mà vẫn nhớ, gần 3 phút",
     "Kĩ thuật mảnh ghép với phiếu 2A, 2B, 2C ba màu",
     "Sơ đồ Ba thế hệ – một mạch Kiều",
     "Giáo án chuẩn Công văn 5512"
@@ -2177,9 +2179,9 @@
      ],
      "locked": "p/ngu-van-9-ngay-xua-vu-cao/slide1-locked.webp",
      "inside": [
-      "Vòng mảnh ghép chuyên gia và vòng ghép nhóm",
-      "Luyện tập, vận dụng viết đoạn",
-      "Hiệu ứng, âm thanh",
+      "Vòng nhóm chuyên gia và vòng nhóm mảnh ghép",
+      "Vận dụng: soi lỗi chatbot AI mô phỏng, viết 3 – 4 câu",
+      "Nhạc nền, hiệu ứng",
       "File .pptx chỉnh sửa được"
      ]
     },
@@ -2201,7 +2203,7 @@
     },
     {
      "type": "video",
-     "label": "Video: Câu chuyện và ngâm Kiều",
+     "label": "Video: Chưa hiểu… mà vẫn nhớ",
      "tab": "Video",
      "total": "2 phút 59 giây",
      "seconds": 30,
@@ -2232,10 +2234,10 @@
     "Dự giờ"
    ],
    "status": "Có sẵn",
-   "summary": "Tiết Tự nhiên và Xã hội dạy song ngữ: học sinh chia sẻ về cây em thích, khám phá rễ và thân qua ba trạm, rồi làm sơ đồ Cây của nhóm em. Slide song ngữ Việt – Anh, có hộ chiếu tiếng Anh cho từng em.",
+   "summary": "Tiết Tự nhiên và Xã hội dạy song ngữ: học sinh chia sẻ về cây em thích, chạy ba trạm khám phá rễ và thân, rồi cắt dán sơ đồ Cây của nhóm em. Slide song ngữ Việt – Anh; phụ lục giáo án có áp phích từ và Hộ chiếu tiếng Anh kèm tem.",
    "highlights": [
     "Slide song ngữ Việt – Anh, trò chuyện theo cặp 30 giây",
-    "Ba trạm khám phá rễ và thân, mỗi trạm một nhiệm vụ",
+    "Ba trạm: Rễ cây, Dáng thân, Cứng hay mềm?",
     "Làm sơ đồ Cây của nhóm em",
     "Giáo án 2 cột GV | HS, 35 phút"
    ],
@@ -2272,9 +2274,9 @@
      ],
      "locked": "p/tnxh-3-mot-so-bo-phan-cua-thuc-vat/slide1-locked.webp",
      "inside": [
-      "Ba trạm: rễ cây, thân cây, cùng nhau làm",
-      "Sơ đồ Cây của nhóm em",
-      "Hiệu ứng, đồng hồ đếm giờ",
+      "Ba trạm: Rễ cây, Dáng thân, Cứng hay mềm?",
+      "Chia sẻ kết quả và học từ khoá tiếng Anh",
+      "Đồng hồ đếm giờ cho từng lượt chạy trạm",
       "File .pptx chỉnh sửa được"
      ]
     },
@@ -2391,7 +2393,7 @@
    "grade": "Lớp 2",
    "book": "",
    "lesson": "Chuyên đề Kể chuyện với AI",
-   "duration": "3 tiết, 35 phút mỗi tiết",
+   "duration": "3 tiết",
    "kinds": [
     "Chuyên đề"
    ],
@@ -2510,7 +2512,7 @@
      "src": "p/atgt-5-bai-1-chuyen-huong-an-toan/trailer1.mp4",
      "poster": "p/atgt-5-bai-1-chuyen-huong-an-toan/poster1.webp",
      "inside": [
-      "Video đầy đủ 1 phút 59 giây, 1080p",
+      "Video đầy đủ 1 phút 59 giây, 720p",
       "Không dấu chìm"
      ]
     },
@@ -2633,7 +2635,7 @@
    "subject": "Ngữ văn",
    "grade": "Lớp 7",
    "book": "Kết nối tri thức",
-   "lesson": "Bài 5, tiết 1 (tiết 60)",
+   "lesson": "Bài 5, văn bản 2, tiết 1 (tiết 60)",
    "duration": "1 tiết, 45 phút",
    "kinds": [
     "Hội giảng"
@@ -2644,7 +2646,7 @@
     "Linh vật bé Hến 3D và ảnh thật xứ Huế",
     "Khởi động Đoán tên đặc sản, luyện tập Xứ Huế 3 câu, 15 giây mỗi câu",
     "Giải nghĩa từ ngữ địa phương: cồn Hến, mắm ruốc, khế chua",
-    "Kèm bản ý tưởng tiết dạy"
+    "Kèm bản ý tưởng ban đầu của tiết dạy"
    ],
    "extras": [],
    "theme": {
@@ -2697,12 +2699,12 @@
       "p/ngu-van-7-chuyen-com-hen/doc2-02.webp"
      ],
      "inside": [
-      "Ý tưởng slide và video gửi duyệt",
-      "Ảnh minh họa linh vật, bối cảnh"
+      "Bản ý tưởng ban đầu, 8 trang",
+      "Bài giảng trong gói là bản đã chốt, không kèm video"
      ]
     }
    ],
-   "added": "2026-12-08",
+   "added": "2026-12-09",
    "coverFrom": "slide1-01"
   },
   {
@@ -2803,11 +2805,11 @@
     "Dự giờ"
    ],
    "status": "Có sẵn",
-   "summary": "Tiết đọc hiểu Cây tre Việt Nam của Thép Mới: hành trình học đi từ khởi động, khám phá phẩm chất của tre, theo tre đi cùng một đời người Việt, đến luyện tập và vận dụng viết về loài cây gắn bó với em.",
+   "summary": "Tiết đọc hiểu Cây tre Việt Nam của Thép Mới: khởi động, đọc và tìm hiểu chung, bốn nhóm trình bày vẻ đẹp và phẩm chất của tre, rồi luyện tập bằng trò Tre già măng mọc và mở triển lãm Tre Việt – Hồn Việt ở phần vận dụng.",
    "highlights": [
-    "Nền tre xanh, ảnh làng quê thật",
     "Sơ đồ Tre đi cùng người Việt một đời",
-    "Nhiệm vụ cá nhân có đồng hồ đếm giờ",
+    "Trò chơi Tre già măng mọc: chọn búp măng, 8 giây suy nghĩ",
+    "Vận dụng: triển lãm Tre Việt – Hồn Việt theo gian nhóm",
     "Giáo án chuẩn Công văn 5512"
    ],
    "extras": [],
@@ -2843,9 +2845,9 @@
      ],
      "locked": "p/ngu-van-6-cay-tre-viet-nam/slide1-locked.webp",
      "inside": [
-      "Khám phá phẩm chất của tre, nghệ thuật nhân hóa",
-      "Luyện tập, vận dụng",
-      "Hiệu ứng, âm thanh",
+      "Bốn nhóm trình bày, chốt nghệ thuật nhân hoá, liệt kê",
+      "Trò chơi Tre già măng mọc, triển lãm Tre Việt – Hồn Việt",
+      "Đồng hồ đếm giờ, hiệu ứng",
       "File .pptx chỉnh sửa được"
      ]
     },
@@ -2888,7 +2890,7 @@
    "summary": "Tiết đầu của Bài 5 Tích trò sân khấu dân gian: khởi động bằng ô chữ Đi tìm từ khoá theo bốn dãy, rồi tìm hiểu tri thức về chèo và đoạn trích Xuý Vân giả dại trên sân khấu đỏ của chiếu chèo.",
    "highlights": [
     "Ô chữ bốn hàng ngang, mỗi hàng tách một slide",
-    "Tri thức về chèo: nhân vật, làn điệu, sân khấu",
+    "Tri thức về chèo: tích trò, vai chín – vai lệch",
     "Câu hỏi Em có muốn xem chèo cổ? dẫn vào đoạn trích",
     "Giáo án chuẩn Công văn 5512"
    ],
@@ -2925,9 +2927,9 @@
      ],
      "locked": "p/ngu-van-10-xuy-van-gia-dai/slide1-locked.webp",
      "inside": [
-      "Tri thức về chèo và tìm hiểu đoạn trích",
-      "Luyện tập, vận dụng",
-      "Âm thanh, hiệu ứng ô chữ",
+      "Đọc văn bản, dừng ở các ô Trong khi đọc",
+      "Vận dụng Nhà sưu tầm chèo, chọn nguồn tin cậy",
+      "Khung chèn video trích đoạn chèo (không kèm video)",
       "File .pptx chỉnh sửa được"
      ]
     },
@@ -2953,7 +2955,7 @@
   },
   {
    "id": "ngu-van-7-thien-nguyen-thung-quyen-gop",
-   "code": "NV7-THIENNGUYEN-TT",
+   "code": "NV7-THUNGQG",
    "category": "slide",
    "order": 34,
    "title": "Chiếc thùng quyên góp biết nói",
@@ -2967,12 +2969,12 @@
     "Dự giờ"
    ],
    "status": "Có sẵn",
-   "summary": "Phiên bản thứ hai cho tiết nói và nghe về thiện nguyện: giải mã biểu tượng, gọi tên cảm xúc, chiếc thùng quyên góp biết nói và trò Đồng tình hay phản đối, trước khi học sinh trình bày ý kiến về các hoạt động thiện nguyện quanh ta.",
+   "summary": "Phiên bản thứ hai cho tiết nói và nghe về thiện nguyện: giải mã biểu tượng, gọi tên cảm xúc, xem chuyện chiếc thùng quyên góp biết nói rồi chọn Đồng tình hay phản đối. Phần luyện tập là trường quay talk show, cuối giờ mỗi em dán một thẻ trái tim lên Cây yêu thương.",
    "highlights": [
     "Linh vật trái tim đỏ đi suốt tiết học",
-    "Khung chèn video Chiếc thùng quyên góp biết nói",
-    "Trò chơi Đồng tình hay phản đối",
-    "Phiếu và thẻ cảm xúc trên slide"
+    "Khung chèn video Chiếc thùng quyên góp biết nói (không kèm video)",
+    "Trường quay talk show với thẻ Khen – Hỏi – Phản biện",
+    "Vận dụng: thẻ trái tim trên Cây yêu thương"
    ],
    "extras": [],
    "theme": {
@@ -3007,13 +3009,13 @@
      ],
      "locked": "p/ngu-van-7-thien-nguyen-thung-quyen-gop/slide1-locked.webp",
      "inside": [
-      "Trình bày ý kiến theo nhóm, phiếu nhận xét",
-      "Đồng tình hay phản đối, cây yêu thương",
+      "Trường quay talk show, bảng kiểm chấm chéo",
+      "Đồng tình hay phản đối, Cây yêu thương",
       "File .pptx chỉnh sửa được"
      ]
     }
    ],
-   "added": "2026-12-08",
+   "added": "2026-12-09",
    "coverFrom": "slide1-01"
   },
   {
@@ -3084,12 +3086,12 @@
       "p/ngu-van-10-bao-kinh-canh-gioi-43/doc2-02.webp"
      ],
      "inside": [
-      "Ý tưởng slide và video gửi duyệt",
-      "Ảnh minh họa bối cảnh, nhân vật"
+      "Bản ý tưởng slide và video, 10 trang",
+      "Gói này gồm giáo án Word và bản ý tưởng"
      ]
     }
    ],
-   "added": "2026-12-08",
+   "added": "2026-12-09",
    "coverFrom": "cover_image"
   },
   {
@@ -3104,15 +3106,13 @@
    "book": "Kết nối tri thức",
    "lesson": "Bài 6, tiết 73 đến 84",
    "duration": "12 tiết",
-   "kinds": [
-    "Giáo án cả bài"
-   ],
+   "kinds": [],
    "status": "Có sẵn",
    "summary": "Kế hoạch bài dạy trọn Bài 6: Đẽo cày giữa đường, Ếch ngồi đáy giếng, Con mối và con kiến, thực hành tiếng Việt, tục ngữ, Con hổ có nghĩa, viết bài nghị luận tán thành và nói nghe. Mỗi tiết đủ bốn hoạt động, có phiếu học tập.",
    "highlights": [
     "12 tiết liền mạch từ tiết 73 đến 84",
     "Mỗi tiết đủ mở đầu, hình thành kiến thức, luyện tập, vận dụng",
-    "Phiếu học tập và rubric cho phần viết, nói và nghe",
+    "Phiếu học tập cho từng văn bản, bảng kiểm cho phần viết",
     "Trình bày theo mẫu kế hoạch bài dạy của tổ chuyên môn"
    ],
    "extras": [],
@@ -3143,7 +3143,7 @@
      ],
      "inside": [
       "Đủ 12 tiết của Bài 6",
-      "Phiếu học tập, bảng kiểm, rubric",
+      "Phiếu học tập, bảng kiểm",
       "File .docx chỉnh sửa được"
      ]
     }
@@ -3163,15 +3163,13 @@
    "book": "Kết nối tri thức",
    "lesson": "Bài 6, tiết 73 đến 85",
    "duration": "13 tiết",
-   "kinds": [
-    "Giáo án cả bài"
-   ],
+   "kinds": [],
    "status": "Có sẵn",
    "summary": "Kế hoạch bài dạy trọn Bài 6 về truyện trinh thám: Ba chàng sinh viên, Bài hát đồng sáu xu, Phạm Xuân Ẩn – tên người như cuộc đời, thực hành tiếng Việt, viết truyện kể sáng tạo và nói nghe. Mỗi tiết đủ bốn hoạt động.",
    "highlights": [
     "13 tiết liền mạch từ tiết 73 đến 85",
     "Phân tích không gian, thời gian, chi tiết, cốt truyện trinh thám",
-    "Viết truyện kể sáng tạo 3 tiết, có rubric",
+    "Viết truyện kể sáng tạo 3 tiết, có bảng kiểm",
     "Trình bày theo mẫu kế hoạch bài dạy của tổ chuyên môn"
    ],
    "extras": [],
@@ -3202,7 +3200,7 @@
      ],
      "inside": [
       "Đủ 13 tiết của Bài 6",
-      "Phiếu học tập, bảng kiểm, rubric",
+      "Phiếu học tập, bảng kiểm",
       "File .docx chỉnh sửa được"
      ]
     }
@@ -3282,8 +3280,7 @@
    "lesson": "Bài 5, tiết 1",
    "duration": "1 tiết, 45 phút",
    "kinds": [
-    "Dự giờ",
-    "Tích hợp tiếng Anh"
+    "Dự giờ"
    ],
    "status": "Có sẵn",
    "summary": "Giáo án Cô Tô tiết 1 có học sinh thuyết trình song ngữ: hai nhóm làm hướng dẫn viên nhí giới thiệu đảo Cô Tô bằng tiếng Việt và tiếng Anh, cả lớp tìm hiểu du kí và văn bản, chơi Vượt sóng về đảo rồi theo chân nhà văn.",
@@ -3321,7 +3318,7 @@
      ],
      "inside": [
       "Giáo án chuẩn Công văn 5512, bảng 2 cột hoạt động",
-      "Phiếu học tập song ngữ",
+      "Phiếu Hồ sơ hướng dẫn viên, La bàn du kí",
       "File .docx chỉnh sửa được"
      ]
     }
@@ -3398,16 +3395,16 @@
    "subject": "Tiếng Việt",
    "grade": "Lớp 2",
    "book": "Kết nối tri thức",
-   "lesson": "Bài 24, tiết đọc và tiết viết",
-   "duration": "Đọc 2 tiết, viết 1 tiết",
+   "lesson": "Bài 24, đọc và viết",
+   "duration": "3 tiết (đọc 2, viết 1)",
    "kinds": [
     "Dự giờ"
    ],
    "status": "Có sẵn",
-   "summary": "Hai kế hoạch bài dạy Tiếng Việt 2 bài Nặn đồ chơi: tiết đọc bài thơ của Nguyễn Ngọc Ký, trò chuyện về trò chơi tuổi thơ; tiết viết nghe – viết chính tả, phân biệt da/gia bằng thẻ đám mây và làm bài tập chính tả.",
+   "summary": "Hai kế hoạch bài dạy Tiếng Việt 2 bài Nặn đồ chơi. Bản thứ nhất gồm phần đọc bài thơ của Nguyễn Ngọc Ký và phần nghe – viết chính tả; bản thứ hai soạn riêng tiết 3 Viết, có trò chơi Đám mây kết bạn để phân biệt da/gia.",
    "highlights": [
-    "Tiết đọc: luyện đọc, trao đổi nhóm đôi về trò chơi",
-    "Tiết viết: nghe – viết, thẻ đám mây da / gia",
+    "Phần đọc: luyện đọc, trao đổi nhóm đôi về trò chơi",
+    "Tiết 3 Viết: nghe – viết ba khổ thơ đầu, trò chơi Đám mây kết bạn",
     "Bảng 2 cột hoạt động của giáo viên và học sinh",
     "Đồ dùng dạy học ghi rõ cho từng bài tập"
    ],
@@ -3428,7 +3425,7 @@
    "parts": [
     {
      "type": "word",
-     "label": "Giáo án tiết đọc",
+     "label": "Giáo án đọc và viết",
      "unit": "trang",
      "total": 18,
      "shown": 3,
@@ -3438,13 +3435,14 @@
       "p/tieng-viet-2-nan-do-choi/word1-03.webp"
      ],
      "inside": [
-      "Kế hoạch bài dạy tiết đọc, 2 cột GV | HS",
+      "Kế hoạch bài dạy phần đọc và phần nghe – viết, 2 cột GV | HS",
       "File .docx chỉnh sửa được"
-     ]
+     ],
+     "tab": "Đọc và viết"
     },
     {
      "type": "word",
-     "label": "Giáo án tiết viết",
+     "label": "Giáo án tiết 3 (Viết)",
      "unit": "trang",
      "total": 8,
      "shown": 3,
@@ -3454,9 +3452,10 @@
       "p/tieng-viet-2-nan-do-choi/word2-03.webp"
      ],
      "inside": [
-      "Kế hoạch bài dạy tiết viết, 2 cột GV | HS",
+      "Kế hoạch bài dạy riêng cho tiết 3 Viết, 2 cột GV | HS",
       "File .docx chỉnh sửa được"
-     ]
+     ],
+     "tab": "Tiết 3 Viết"
     }
    ],
    "added": "2026-12-08",

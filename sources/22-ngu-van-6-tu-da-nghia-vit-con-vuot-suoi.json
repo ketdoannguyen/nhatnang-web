@@ -1,6 +1,6 @@
 {
  "id": "ngu-van-6-tu-dong-am-tu-da-nghia-vit-con-vuot-suoi",
- "code": "NV6-DANGHIA-VUNGCAO",
+ "code": "NV6-DANGHIA2",
  "category": "bai-day",
  "order": 22,
  "title": "Từ đồng âm và từ đa nghĩa – Vịt con vượt suối",
@@ -34,9 +34,9 @@
    "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-tu-dong-am-tu-da-nghia-vit-con-vuot-suoi_xem nhanh.pdf",
    "shown": 8,
    "inside": [
+    "Slide của tiết 2 (tiết dự giờ): từ đa nghĩa",
     "Nghĩa gốc và nghĩa chuyển của chân, ăn",
     "Trò chơi Vịt con vượt suối",
-    "Hiệu ứng, âm thanh",
     "File .pptx chỉnh sửa được"
    ]
   },
@@ -48,15 +48,6 @@
     "Giáo án 2 tiết: từ đồng âm, từ đa nghĩa",
     "Phiếu học tập và dự kiến sản phẩm",
     "File .docx chỉnh sửa được"
-   ],
-   "redact": [
-    [
-     "Nguyễn Thị Hồng Ngọc",
-     "……………………………………"
-    ]
-   ],
-   "must_not_contain": [
-    "Hồng Ngọc"
    ]
   },
   {
@@ -67,7 +58,7 @@
    "seconds": 30,
    "poster_at": 8,
    "inside": [
-    "Video đầy đủ 2 phút rưỡi, 1080p",
+    "Video đầy đủ 2 phút 27 giây, 720p",
     "Không dấu chìm"
    ]
   }

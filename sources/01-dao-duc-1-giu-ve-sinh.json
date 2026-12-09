@@ -66,21 +66,6 @@
    "type": "word",
    "docx": "D:/GiaoAn/KieuNguyen-DaoDuc1/Word/KHBD Dao duc 1 - Bai 14 Giu ve sinh truong lop - ban dep.docx",
    "shown": 3,
-   "redact": [
-    [
-     "Đạo đức – Lớp 1/6; 1/7; 1/8; 1/9",
-     "Đạo đức – Lớp 1"
-    ],
-    [
-     "ở Đồng Tháp",
-     "ở địa phương"
-    ]
-   ],
-   "must_not_contain": [
-    "1/6",
-    "Đồng Tháp",
-    "/2026"
-   ],
    "inside": [
     "Đủ các hoạt động: Khởi động, Khám phá, Thư giãn, Vận dụng, Nối tiếp",
     "Có phân phối thời gian từng hoạt động",

@@ -8,14 +8,12 @@
  "grade": "Lớp 7",
  "lesson": "Bài 6, tiết 73 đến 84",
  "duration": "12 tiết",
- "kinds": [
-  "Giáo án cả bài"
- ],
+ "kinds": [],
  "summary": "Kế hoạch bài dạy trọn Bài 6: Đẽo cày giữa đường, Ếch ngồi đáy giếng, Con mối và con kiến, thực hành tiếng Việt, tục ngữ, Con hổ có nghĩa, viết bài nghị luận tán thành và nói nghe. Mỗi tiết đủ bốn hoạt động, có phiếu học tập.",
  "highlights": [
   "12 tiết liền mạch từ tiết 73 đến 84",
   "Mỗi tiết đủ mở đầu, hình thành kiến thức, luyện tập, vận dụng",
-  "Phiếu học tập và rubric cho phần viết, nói và nghe",
+  "Phiếu học tập cho từng văn bản, bảng kiểm cho phần viết",
   "Trình bày theo mẫu kế hoạch bài dạy của tổ chuyên môn"
  ],
  "theme": {
@@ -33,25 +31,8 @@
    "shown": 3,
    "inside": [
     "Đủ 12 tiết của Bài 6",
-    "Phiếu học tập, bảng kiểm, rubric",
+    "Phiếu học tập, bảng kiểm",
     "File .docx chỉnh sửa được"
-   ],
-   "redact": [
-    [
-     "Nguyễn Thị Thu Liễu",
-     "……………………………"
-    ]
-   ],
-   "redact_regex": [
-    [
-     "\\b7A\\d\\b",
-     "7……"
-    ]
-   ],
-   "must_not_contain": [
-    "Thu Liễu",
-    "7A5",
-    "7A6"
    ]
   }
  ],

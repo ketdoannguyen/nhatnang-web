@@ -175,8 +175,11 @@ def part_word(cfg, part, out, tmp, i):
             raise SystemExit(f"[{cfg['id']}] Trang xem thử Word còn chứa '{bad}'. Thêm vào 'redact' rồi chạy lại.")
     pages = reel(pdf, shown, 1000, out, f"word{i}", tmp, False, 80)
     cfg.setdefault("_cover", Image.open(SITE / pages[0]))
-    return {"type": "word", "label": part.get("label", "Giáo án Word"), "unit": "trang", "total": total, "shown": shown,
-            "pages": pages, "inside": part.get("inside", [])}
+    res = {"type": "word", "label": part.get("label", "Giáo án Word"), "unit": "trang", "total": total, "shown": shown,
+           "pages": pages, "inside": part.get("inside", [])}
+    if part.get("tab"):                     # hai giáo án trong một bài: mỗi giáo án một tên thẻ riêng
+        res["tab"] = part["tab"]
+    return res
 
 
 def part_pdf(cfg, part, out, tmp, i):
@@ -353,6 +356,12 @@ def level_of(grade):
 
 def build(cfg_path):
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
+    # Thông tin riêng cần xoá (tên giáo viên, trường, lớp) KHÔNG ghi trong sources/ vì kho GitHub có thể công khai.
+    # Chúng nằm ở private/<tên tệp>.json (đã loại khỏi git): {"parts": {"2": {"redact": [...], "must_not_contain": [...]}}}
+    priv = ROOT / "private" / Path(cfg_path).name
+    if priv.exists():
+        for k, extra in json.loads(priv.read_text(encoding="utf-8")).get("parts", {}).items():
+            cfg["parts"][int(k) - 1].update(extra)
     out = SITE / "p" / cfg["id"]
     if out.exists():
         shutil.rmtree(out)

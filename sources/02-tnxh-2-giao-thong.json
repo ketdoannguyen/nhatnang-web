@@ -66,21 +66,6 @@
    "type": "word",
    "docx": "D:/GiaoAn/KieuNguyen-TNXH2/01_KHBD_Word/KHBD TNXH 2 - Bai 14 Cung tham gia giao thong tiet 2.docx",
    "shown": 3,
-   "redact": [
-    [
-     "Lớp: 2/6; 2/7; 2/8; 2/9",
-     "Lớp: 2"
-    ],
-    [
-     "Ở Đồng Tháp có",
-     "Ở địa phương em có"
-    ]
-   ],
-   "must_not_contain": [
-    "2/6",
-    "Đồng Tháp",
-    "/2026"
-   ],
    "inside": [
     "Đủ các hoạt động theo khung kế hoạch bài dạy của trường",
     "Có phân phối thời gian từng hoạt động",

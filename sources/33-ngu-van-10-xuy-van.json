@@ -15,7 +15,7 @@
  "summary": "Tiết đầu của Bài 5 Tích trò sân khấu dân gian: khởi động bằng ô chữ Đi tìm từ khoá theo bốn dãy, rồi tìm hiểu tri thức về chèo và đoạn trích Xuý Vân giả dại trên sân khấu đỏ của chiếu chèo.",
  "highlights": [
   "Ô chữ bốn hàng ngang, mỗi hàng tách một slide",
-  "Tri thức về chèo: nhân vật, làn điệu, sân khấu",
+  "Tri thức về chèo: tích trò, vai chín – vai lệch",
   "Câu hỏi Em có muốn xem chèo cổ? dẫn vào đoạn trích",
   "Giáo án chuẩn Công văn 5512"
  ],
@@ -36,9 +36,9 @@
    "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-10-xuy-van-gia-dai_xem nhanh.pdf",
    "shown": 8,
    "inside": [
-    "Tri thức về chèo và tìm hiểu đoạn trích",
-    "Luyện tập, vận dụng",
-    "Âm thanh, hiệu ứng ô chữ",
+    "Đọc văn bản, dừng ở các ô Trong khi đọc",
+    "Vận dụng Nhà sưu tầm chèo, chọn nguồn tin cậy",
+    "Khung chèn video trích đoạn chèo (không kèm video)",
     "File .pptx chỉnh sửa được"
    ]
   },
@@ -49,20 +49,6 @@
    "inside": [
     "Giáo án đủ bốn hoạt động",
     "File .docx chỉnh sửa được"
-   ],
-   "redact": [
-    [
-     "THPT CHỢ GẠO",
-     "……………………………"
-    ],
-    [
-     "Nguyễn Hoàng Phương Chi",
-     "……………………………"
-    ]
-   ],
-   "must_not_contain": [
-    "Chợ Gạo",
-    "Phương Chi"
    ]
   }
  ],

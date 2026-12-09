@@ -42,7 +42,7 @@
    "seconds": 30,
    "poster_at": 2,
    "inside": [
-    "Video đầy đủ 1 phút rưỡi, 1080p",
+    "Video đầy đủ 1 phút 35 giây, 1080p",
     "Không dấu chìm"
    ]
   },
@@ -66,15 +66,6 @@
     "Giáo án 2 cột: hoạt động của GV và HS, dự kiến sản phẩm",
     "Đề ôn tập và đáp án",
     "File .docx chỉnh sửa được"
-   ],
-   "redact": [
-    [
-     "THCS Kim Đồng",
-     "……………………………………"
-    ]
-   ],
-   "must_not_contain": [
-    "THCS Kim Đồng"
    ]
   }
  ]

@@ -7,15 +7,15 @@
  "concept": "Ba thế hệ – một mạch Kiều",
  "subject": "Ngữ văn",
  "grade": "Lớp 9",
- "lesson": "Bài 4, Đọc mở rộng",
+ "lesson": "Bài 4, văn bản 3",
  "duration": "1 tiết, 45 phút",
  "kinds": [
   "Hội giảng",
   "Chuyên đề"
  ],
- "summary": "Tiết đọc bài thơ Ngày xưa của Vũ Cao: video kể chuyện cô giáo nhớ lời ru Kiều thuở bé, rồi học sinh ghép mảnh ba chuyên đề để thấy Truyện Kiều sống qua ba thế hệ trong mỗi gia đình Việt.",
+ "summary": "Tiết đọc hiểu bài thơ Ngày xưa của Vũ Cao: mở đầu bằng video Chưa hiểu… mà vẫn nhớ về những lời ru nghe từ thuở bé, rồi học sinh ghép mảnh ba chuyên đề để thấy Truyện Kiều được gìn giữ qua ba thế hệ. Phần vận dụng soi lỗi một chatbot AI mô phỏng và viết 3 – 4 câu trả lời câu hỏi của người cháu.",
  "highlights": [
-  "Video AI kể chuyện và ngâm Kiều gần 3 phút",
+  "Video AI Chưa hiểu… mà vẫn nhớ, gần 3 phút",
   "Kĩ thuật mảnh ghép với phiếu 2A, 2B, 2C ba màu",
   "Sơ đồ Ba thế hệ – một mạch Kiều",
   "Giáo án chuẩn Công văn 5512"
@@ -37,9 +37,9 @@
    "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-ngay-xua-vu-cao_xem nhanh.pdf",
    "shown": 8,
    "inside": [
-    "Vòng mảnh ghép chuyên gia và vòng ghép nhóm",
-    "Luyện tập, vận dụng viết đoạn",
-    "Hiệu ứng, âm thanh",
+    "Vòng nhóm chuyên gia và vòng nhóm mảnh ghép",
+    "Vận dụng: soi lỗi chatbot AI mô phỏng, viết 3 – 4 câu",
+    "Nhạc nền, hiệu ứng",
     "File .pptx chỉnh sửa được"
    ]
   },
@@ -56,7 +56,7 @@
    "type": "video",
    "file": "D:/GenVideoAI/TaiVe/web/heads/ngay-xua.mp4",
    "duration": 179.38,
-   "label": "Video: Câu chuyện và ngâm Kiều",
+   "label": "Video: Chưa hiểu… mà vẫn nhớ",
    "seconds": 30,
    "poster_at": 8,
    "inside": [

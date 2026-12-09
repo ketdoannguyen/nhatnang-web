@@ -9,7 +9,7 @@
  "subject": "Giáo dục trí tuệ nhân tạo",
  "grade": "Lớp 2",
  "lesson": "Chuyên đề Kể chuyện với AI",
- "duration": "3 tiết, 35 phút mỗi tiết",
+ "duration": "3 tiết",
  "kinds": [
   "Chuyên đề"
  ],
@@ -51,19 +51,6 @@
     "Giáo án 3 tiết, 2 cột GV | HS",
     "Phụ lục lời nhắc mẫu và việc GV cần chuẩn bị",
     "File .docx chỉnh sửa được"
-   ],
-   "redact": [
-    [
-     "TRƯỜNG TH&THCS HOÀNG HOA THÁM",
-     "TRƯỜNG ……………………………"
-    ],
-    [
-     "TH&THCS Hoàng Hoa Thám",
-     "……………………………"
-    ]
-   ],
-   "must_not_contain": [
-    "Hoàng Hoa Thám"
    ]
   }
  ],

@@ -1,6 +1,6 @@
 {
  "id": "ngu-van-8-le-xuong-danh-khoa-dinh-dau-tiet-2",
- "code": "NV8-XUONGDANH-T2",
+ "code": "NV8-XUONGDANH2",
  "category": "bai-day",
  "order": 23,
  "title": "Lễ xướng danh khoa Đinh Dậu (tiết 2)",
@@ -12,12 +12,12 @@
  "kinds": [
   "Dự giờ"
  ],
- "summary": "Cả lớp mở một khoa thi: ghép mảnh mở cổng trường thi, vượt ba bài thi về hình ảnh sĩ tử, quan trường và nghệ thuật trào phúng của Trần Tế Xương, rồi cuối giờ xướng danh những sĩ tử xuất sắc lên bảng vàng.",
+ "summary": "Cả lớp mở một khoa thi: ghép mảnh mở cổng trường thi, rồi vượt ba bài thi là điền khuyết về thi luật thơ thất ngôn bát cú, thuyết trình đặc điểm thơ trào phúng và cùng AI giải mã hai câu đề. Cuối giờ hai thư kí xướng danh, ghi tên lên bảng vàng.",
  "highlights": [
-  "Video AI mở màn trường thi Nam năm Đinh Dậu",
-  "Ba bài thi theo nhóm, có thư kí ghi bảng vàng",
-  "Tích hợp thực hành tiếng Việt: sắc thái nghĩa của từ ngữ",
-  "Giáo án chuẩn Công văn 5512"
+  "Mảnh ghép mở cổng trường thi với ảnh tư liệu Nam Định 1897",
+  "Ba bài thi 5 – 7 – 20 phút, hai thư kí ghi bảng vàng",
+  "Bài thi số 3: Em và AI giải mã hai câu đề",
+  "Video AI khai mạc khoa thi (slide ẩn, dùng tuỳ chọn)"
  ],
  "theme": {
   "accent": "#9F1D20",
@@ -37,9 +37,9 @@
    "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-8-le-xuong-danh-khoa-dinh-dau-tiet-2_xem nhanh.pdf",
    "shown": 8,
    "inside": [
-    "Ba bài thi: sĩ tử, quan trường, tiếng cười trào phúng",
+    "Ba bài thi: thi luật, thơ trào phúng, hai câu đề",
     "Lễ xướng danh và bảng vàng cuối tiết",
-    "Âm thanh trống, chiêng, hiệu ứng",
+    "Âm thanh, hiệu ứng",
     "File .pptx chỉnh sửa được"
    ]
   },
@@ -48,40 +48,19 @@
    "docx": "D:/GenVideoAI/TaiVe/web/word/w-xuong-danh-t2.docx",
    "shown": 3,
    "inside": [
-    "Giáo án đủ ba hoạt động, có bảng đánh giá",
+    "Giáo án tiết 2, đủ các hoạt động của khoa thi",
     "File .docx chỉnh sửa được"
-   ],
-   "redact": [
-    [
-     "TRƯỜNG THCS CHÍNH NGHĨA",
-     "TRƯỜNG THCS ……………………"
-    ],
-    [
-     "Nguyễn Thị Thơm",
-     "……………………"
-    ]
-   ],
-   "redact_regex": [
-    [
-     "\\b8A\\b",
-     "8……"
-    ]
-   ],
-   "must_not_contain": [
-    "Chính Nghĩa",
-    "Thị Thơm",
-    "lớp 8A"
    ]
   },
   {
    "type": "video",
    "file": "D:/GenVideoAI/TaiVe/web/heads/xuong-danh-t2.mp4",
    "duration": 39.59,
-   "label": "Video: Lễ xướng danh khoa Đinh Dậu",
+   "label": "Video: Khai mạc khoa thi Đinh Dậu",
    "seconds": 30,
-   "poster_at": 2,
+   "poster_at": 8,
    "inside": [
-    "Video đầy đủ 40 giây, 1080p",
+    "Video đầy đủ 39 giây, 720p",
     "Không dấu chìm"
    ]
   }
