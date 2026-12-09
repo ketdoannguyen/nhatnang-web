@@ -1,0 +1,54 @@
+{
+ "id": "ngu-van-7-nguoi-thay-dau-tien",
+ "code": "NV7-THAYDAUTIEN",
+ "category": "slide",
+ "order": 15,
+ "title": "Người thầy đầu tiên (tiết 2)",
+ "concept": "Cây phong tri ân",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 7",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 3, tiết 2 (tiết 31)",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Chuyên đề"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết đọc hiểu thứ hai của truyện Ai-ma-tốp trong chuyên đề ứng dụng AI: mở đầu bằng video thảo nguyên do AI tạo, ghép mảnh tìm hiểu An-tư-nai, đóng vai người họa sĩ và thẩm định tranh AI vẽ. Cuối giờ cả lớp dán lá tri ân, lá ước mơ lên cây phong của lớp.",
+ "highlights": [
+  "Kĩ thuật mảnh ghép với Phiếu học tập số 1 về hành trình của An-tư-nai",
+  "Góc AI: đối chiếu ba bức tranh AI vẽ với văn bản",
+  "Trò chơi Cuộc đua của những chú vịt 5 câu, 30 giây mỗi câu",
+  "Hoạt động Lá tri ân – Lá ước mơ trên cây phong của lớp"
+ ],
+ "extras": [
+  "3 phiếu học tập trên slide",
+  "Khung chèn video khởi động và video phỏng vấn do AI tạo"
+ ],
+ "theme": {
+  "accent": "#A0522D",
+  "soft": "#F8EBE3"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg15-thao-nguyen.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c15-thay-duy-sen.png",
+  "props": [
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p15-hai-cay-phong.png",
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p15-an-tu-nai.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/SlideThayCo/ngu-van-7-nguoi-thay-dau-tien_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Nhiệm vụ 2: đóng vai người họa sĩ, Góc AI thẩm định tranh",
+    "Tổng kết điền từ, Cuộc đua của những chú vịt 5 câu",
+    "Vận dụng: câu hỏi của bà viện sĩ, cây phong tri ân",
+    "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "ngu-van-9-cau-rut-gon-rg09",
+ "code": "NV9-RUTGON-RG09",
+ "category": "slide",
+ "order": 29,
+ "title": "Câu rút gọn – Nâng cấp RG-09",
+ "concept": "Nâng cấp robot RG-09",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 9",
+ "lesson": "Bài 5, Thực hành tiếng Việt",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "summary": "Robot RG-09 nói quá gọn nên ai cũng hiểu nhầm. Cả lớp giúp robot nâng cấp qua bốn mức: nhận biết câu rút gọn, lược chủ ngữ hay vị ngữ, luyện tập và vận dụng nói gọn mà vẫn rõ, lễ phép.",
+ "highlights": [
+  "Lộ trình nâng cấp RG-09 với thanh phần trăm",
+  "Mã QR và đồng hồ đếm giờ cho hoạt động nhóm",
+  "Khung chèn video RG-09 nhận nhiệm vụ",
+  "Nói gọn mà vẫn rõ, vẫn lễ phép"
+ ],
+ "theme": {
+  "accent": "#E87511",
+  "soft": "#FFF0E0"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-cau-rut-gon-rg09.pptx",
+  "no_char": true,
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c29-robot-cam.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-cau-rut-gon-rg09.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-cau-rut-gon-rg09_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Luyện tập lược chủ ngữ, vị ngữ",
+    "Vận dụng nói gọn mà vẫn lễ phép",
+    "Mã QR, đồng hồ đếm giờ",
+    "File .pptx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

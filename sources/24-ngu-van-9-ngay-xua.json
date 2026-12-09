@@ -1,0 +1,72 @@
+{
+ "id": "ngu-van-9-ngay-xua-vu-cao",
+ "code": "NV9-NGAYXUA",
+ "category": "bai-day",
+ "order": 24,
+ "title": "Ngày xưa (Vũ Cao)",
+ "concept": "Ba thế hệ – một mạch Kiều",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 9",
+ "lesson": "Bài 4, Đọc mở rộng",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Hội giảng",
+  "Chuyên đề"
+ ],
+ "summary": "Tiết đọc bài thơ Ngày xưa của Vũ Cao: video kể chuyện cô giáo nhớ lời ru Kiều thuở bé, rồi học sinh ghép mảnh ba chuyên đề để thấy Truyện Kiều sống qua ba thế hệ trong mỗi gia đình Việt.",
+ "highlights": [
+  "Video AI kể chuyện và ngâm Kiều gần 3 phút",
+  "Kĩ thuật mảnh ghép với phiếu 2A, 2B, 2C ba màu",
+  "Sơ đồ Ba thế hệ – một mạch Kiều",
+  "Giáo án chuẩn Công văn 5512"
+ ],
+ "theme": {
+  "accent": "#8A5A2B",
+  "soft": "#F8EEDC"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-ngay-xua-vu-cao.pptx",
+  "no_char": true,
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c22-ba-be.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-ngay-xua-vu-cao.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-ngay-xua-vu-cao_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Vòng mảnh ghép chuyên gia và vòng ghép nhóm",
+    "Luyện tập, vận dụng viết đoạn",
+    "Hiệu ứng, âm thanh",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-ngay-xua.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án đủ bốn hoạt động, phiếu học tập 1 đến 4",
+    "File .docx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/TaiVe/web/heads/ngay-xua.mp4",
+   "duration": 179.38,
+   "label": "Video: Câu chuyện và ngâm Kiều",
+   "seconds": 30,
+   "poster_at": 8,
+   "inside": [
+    "Video đầy đủ 2 phút 59 giây, 1080p",
+    "Không dấu chìm"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

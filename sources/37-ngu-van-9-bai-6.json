@@ -1,0 +1,62 @@
+{
+ "id": "ngu-van-9-bai-6-giai-ma-nhung-bi-mat",
+ "code": "NV9-BAI6",
+ "order": 37,
+ "title": "Bài 6. Giải mã những bí mật (trọn bài 13 tiết)",
+ "concept": "Truyện trinh thám",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 9",
+ "lesson": "Bài 6, tiết 73 đến 85",
+ "duration": "13 tiết",
+ "kinds": [
+  "Giáo án cả bài"
+ ],
+ "summary": "Kế hoạch bài dạy trọn Bài 6 về truyện trinh thám: Ba chàng sinh viên, Bài hát đồng sáu xu, Phạm Xuân Ẩn – tên người như cuộc đời, thực hành tiếng Việt, viết truyện kể sáng tạo và nói nghe. Mỗi tiết đủ bốn hoạt động.",
+ "highlights": [
+  "13 tiết liền mạch từ tiết 73 đến 85",
+  "Phân tích không gian, thời gian, chi tiết, cốt truyện trinh thám",
+  "Viết truyện kể sáng tạo 3 tiết, có rubric",
+  "Trình bày theo mẫu kế hoạch bài dạy của tổ chuyên môn"
+ ],
+ "theme": {
+  "accent": "#5B4636",
+  "soft": "#F1EBE4"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-london-xua.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c35-sherlock.png"
+ },
+ "parts": [
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-bai6-van9.docx",
+   "shown": 3,
+   "inside": [
+    "Đủ 13 tiết của Bài 6",
+    "Phiếu học tập, bảng kiểm, rubric",
+    "File .docx chỉnh sửa được"
+   ],
+   "redact": [
+    [
+     "Nguyễn Thị Thu Liễu",
+     "……………………………"
+    ]
+   ],
+   "redact_regex": [
+    [
+     "\\b9A\\d\\b",
+     "9……"
+    ]
+   ],
+   "must_not_contain": [
+    "Thu Liễu",
+    "9A2"
+   ]
+  }
+ ],
+ "category": "giao-an",
+ "cover_image": "D:/GenVideoAI/_web_nhatnang/gen/bia/ngu-van-9-bai-6-giai-ma-nhung-bi-mat.jpg",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

@@ -1,0 +1,74 @@
+{
+ "id": "ngu-van-6-chum-ca-dao-que-huong-tiet-2",
+ "code": "NV6-CADAO2",
+ "category": "bai-day",
+ "order": 20,
+ "title": "Chùm ca dao về quê hương, đất nước (tiết 2)",
+ "concept": "Giúp vịt con về quê",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 6",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 4, tiết 2",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết 2 của chùm ca dao: khởi động nối vần lục bát, giải mã hình thức bài ca dao số 2 và số 3 trên lưới tiếng để phân biệt lục bát và lục bát biến thể, rồi hai nhóm thuyết trình vẻ đẹp Thăng Long và xứ Lạng có bảng kiểm. Luyện tập với trò Giúp vịt con về quê và viết đoạn văn về cảnh đẹp quê hương.",
+ "highlights": [
+  "Lưới tiếng tô màu vần, nhịp, thanh điệu cho bài ca dao số 2, số 3",
+  "Nhóm 2 trình bày Hành trình lên xứ Lạng bốn trạm, có video ngâm ca dao",
+  "Bảng kiểm thuyết trình và bảng kiểm năng lực số – AI",
+  "Trò chơi Giúp vịt con về quê 5 câu"
+ ],
+ "extras": [
+  "Phiếu học tập số 2 và bảng kiểm trên slide",
+  "Video ngâm ca dao gắn sẵn"
+ ],
+ "theme": {
+  "accent": "#14936B",
+  "soft": "#E0F4EC"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg20-xu-lang.jpg",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c20-co-di.png",
+  "props": [
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p20-nui-song.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/SlideThayCo/ngu-van-6-chum-ca-dao-que-huong-tiet-2_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Hai nhóm thuyết trình Thăng Long, xứ Lạng",
+    "So sánh hai vùng đất, Giúp vịt con về quê 5 câu",
+    "Viết đoạn văn, bảng kiểm đoạn văn, củng cố",
+    "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-ca-dao-t2.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án tiết 2 (tiết 45), năm hoạt động",
+    "File .docx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/TaiVe/web/heads/con-co-chang-2.mp4",
+   "duration": 50.17,
+   "label": "Video: Cánh cò chặng 2",
+   "seconds": 25,
+   "poster_at": 8,
+   "inside": [
+    "Video đầy đủ 50 giây, 1080p",
+    "Không dấu chìm"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "ngu-van-8-le-xuong-danh-khoa-dinh-dau",
+ "code": "NV8-XUONGDANH",
+ "category": "slide",
+ "order": 18,
+ "title": "Lễ xướng danh khoa Đinh Dậu (tiết 1)",
+ "concept": "Tiếng cười nơi trường thi",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 8",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 4, tiết 1",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Hội giảng"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết 1 bài thơ trào phúng của Tú Xương: mở đầu bằng cặp ảnh tư liệu năm 1897 và tranh AI để phân biệt nguồn sử liệu, tìm hiểu tác giả, hoàn cảnh, bố cục rồi khám phá hai câu đề và hai câu thực. Cuối giờ học sinh thẩm định một bức tranh AI vẽ về khoa thi Hương.",
+ "highlights": [
+  "Câu hỏi của bài học: vì sao lễ xướng danh trang nghiêm lại thành đối tượng tiếng cười?",
+  "Kĩ thuật khăn trải bàn cho hai câu thực, phân tích đảo ngữ và phép đối",
+  "Cuộc đua của những chú vịt 7 câu, 20 giây mỗi câu",
+  "Vận dụng: thẩm định tranh AI với Phiếu học tập số 3"
+ ],
+ "extras": [
+  "Phiếu học tập trên slide",
+  "Ảnh tư liệu trường thi Nam Định 1897"
+ ],
+ "theme": {
+  "accent": "#8B4A2B",
+  "soft": "#F6EADF"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg18-truong-thi-1897.jpg",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c18-si-tu.png",
+  "props": [
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p18-bang-yet.png",
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p18-quan-truong.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/SlideThayCo/ngu-van-8-le-xuong-danh-khoa-dinh-dau_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Hai câu đề, hai câu thực: hình ảnh, nghệ thuật, ý nghĩa",
+    "Cuộc đua của những chú vịt 7 câu",
+    "Chốt tiết học, thẩm định tranh AI, dặn dò tiết 2",
+    "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01"
+}

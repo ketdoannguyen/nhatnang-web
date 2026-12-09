@@ -1,0 +1,54 @@
+{
+ "id": "ngu-van-8-quang-trung-dai-pha-quan-thanh",
+ "code": "NV8-QUANGTRUNG",
+ "category": "slide",
+ "order": 17,
+ "title": "Quang Trung đại phá quân Thanh (tiết 2)",
+ "concept": "Theo dấu cuộc hành quân thần tốc",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 8",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 1, tiết 2",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết 2 của đoạn trích Hoàng Lê nhất thống chí: năm nhóm theo năm chặng đường từ Phú Xuân đến Thăng Long để dựng lại cuộc hành quân, rồi khắc họa chân dung người anh hùng áo vải. Học sinh làm thám tử tìm 3 chi tiết sai trong bản tin Tết Kỷ Dậu do AI tạo và đua vịt vượt sông Gián.",
+ "highlights": [
+  "Câu hỏi lớn xuyên suốt: lời nói liều hay lời khẳng định có cơ sở?",
+  "Năm nhóm, năm trạm hành quân với Phiếu học tập số 1",
+  "Thám tử văn bản: soi video AI có 3 chi tiết sai cố ý",
+  "Trò chơi Đua vịt vượt sông Gián 5 câu"
+ ],
+ "extras": [
+  "Video khởi động và video bản tin AI gắn sẵn",
+  "Phiếu học tập số 1 trên slide"
+ ],
+ "theme": {
+  "accent": "#C62828",
+  "soft": "#FCE6E4"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg17-xuan-ky-dau.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c17-quang-trung.png",
+  "props": [
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p17-co-hoa-dao.png",
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p17-trong-tran.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/SlideThayCo/ngu-van-8-quang-trung-dai-pha-quan-thanh_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Năm trạm hành quân và đối chiếu phía quân Thanh",
+    "Chân dung người anh hùng, đặc điểm truyện lịch sử",
+    "Thám tử văn bản, Đua vịt vượt sông Gián, viết kết nối với đọc",
+    "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01"
+}

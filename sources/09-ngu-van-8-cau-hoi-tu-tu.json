@@ -1,24 +1,25 @@
 {
  "id": "ngu-van-8-cau-hoi-tu-tu",
  "code": "NV8-CAUHOITUTU",
- "category": "video",
+ "category": "bai-day",
  "order": 9,
  "title": "Câu hỏi tu từ",
  "concept": "Chuyện bên bếp lửa vùng cao",
  "subject": "Ngữ văn",
  "grade": "Lớp 8",
- "book": "",
- "lesson": "Thực hành tiếng Việt",
- "duration": "2 video, mỗi video gần 1 phút",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 5, Thực hành tiếng Việt",
+ "duration": "1 tiết, 45 phút",
  "kinds": [
   "Chuyên đề"
  ],
  "status": "Có sẵn",
- "summary": "Hai video hoạt hình kể chuyện đôi bạn vùng cao: từ lời rủ đá cầu trên sân phơi ngô đến buổi trò chuyện bên bếp lửa. Câu hỏi tu từ hiện ra ngay trong lời thoại, rồi được gọi tên và nêu tác dụng.",
+ "summary": "Tiết thực hành tiếng Việt mở bằng hai video đôi bạn vùng cao: từ lời rủ đá cầu trên sân phơi ngô đến buổi trò chuyện bên bếp lửa. Học sinh phát hiện những câu hỏi không cần trả lời, gọi tên câu hỏi tu từ, chuyển đổi câu và thẩm định câu trả lời của AI.",
  "highlights": [
-  "Video 1 đặt tình huống, video 2 gọi tên và chốt tác dụng",
-  "Lời thoại có phụ đề, câu cần chú ý được đánh số",
-  "Bối cảnh bản làng vùng cao gần gũi"
+  "Hai video hoạt hình, câu cần chú ý được đánh số trên hình",
+  "Phiếu học tập: cần trả lời hay không cần trả lời?",
+  "Vận dụng đặt câu hỏi tu từ bày tỏ cảm xúc, thẩm định câu AI viết",
+  "Giáo án chuẩn Công văn 5512"
  ],
  "extras": [],
  "theme": {
@@ -26,43 +27,58 @@
   "soft": "#FFE9D6"
  },
  "hero": {
-  "bg_video": "D:/GenVideoAI/LienNong/lien-nong-v1_FINAL.mp4",
-  "bg_at": 44,
-  "bg_crop": [
-   0,
-   0,
-   0,
-   0.16
-  ],
+  "bg": "D:/GenVideoAI/_web_nhatnang/tmp/heads/liennong1-bg.png",
   "char": "D:/GenVideoAI/_web_nhatnang/gen/cau-hoi-tu-tu.png",
   "char_key": true
  },
  "parts": [
   {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-8-cau-hoi-tu-tu.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-8-cau-hoi-tu-tu_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Phiếu học tập số 1 và đáp án",
+    "Luyện tập chuyển đổi, giải thích câu hỏi tu từ",
+    "Vận dụng có công cụ AI",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-cau-hoi-tu-tu.docx",
+   "shown": 3,
+   "inside": [
+    "Đủ bốn hoạt động, có phiếu học tập",
+    "File .docx chỉnh sửa được"
+   ]
+  },
+  {
    "type": "video",
-   "file": "D:/GenVideoAI/LienNong/lien-nong-v1_FINAL.mp4",
+   "file": "D:/GenVideoAI/_web_nhatnang/tmp/heads/liennong1.mp4",
+   "duration": 54.9,
    "label": "Video 1: Tình huống trên sân phơi ngô",
-   "tab": "Video 1",
    "seconds": 27,
    "poster_at": 24,
    "inside": [
     "Video đầy đủ 55 giây, 1080p",
     "Không dấu chìm"
-   ]
+   ],
+   "tab": "Video 1"
   },
   {
    "type": "video",
-   "file": "D:/GenVideoAI/LienNong/lien-nong-v2_FINAL.mp4",
+   "file": "D:/GenVideoAI/_web_nhatnang/tmp/heads/liennong2.mp4",
+   "duration": 59.35,
    "label": "Video 2: Gọi tên câu hỏi tu từ",
-   "tab": "Video 2",
    "seconds": 29,
    "poster_at": 26,
-   "cover": false,
    "inside": [
     "Video đầy đủ 59 giây, 1080p",
     "Không dấu chìm"
-   ]
+   ],
+   "tab": "Video 2"
   }
  ],
- "cover_from": "trailer1@18"
+ "cover_from": "slide1-01"
 }

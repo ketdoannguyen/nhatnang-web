@@ -1,0 +1,59 @@
+{
+ "id": "tnxh-3-mot-so-bo-phan-cua-thuc-vat",
+ "code": "TNXH3-THUCVAT",
+ "category": "bai-day",
+ "order": 25,
+ "title": "Một số bộ phận của thực vật (tiết 1)",
+ "concept": "Some Parts of Plants – học song ngữ",
+ "subject": "Tự nhiên và Xã hội",
+ "grade": "Lớp 3",
+ "lesson": "Bài 13, tiết 1",
+ "duration": "1 tiết, 35 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "summary": "Tiết Tự nhiên và Xã hội dạy song ngữ: học sinh chia sẻ về cây em thích, khám phá rễ và thân qua ba trạm, rồi làm sơ đồ Cây của nhóm em. Slide song ngữ Việt – Anh, có hộ chiếu tiếng Anh cho từng em.",
+ "highlights": [
+  "Slide song ngữ Việt – Anh, trò chuyện theo cặp 30 giây",
+  "Ba trạm khám phá rễ và thân, mỗi trạm một nhiệm vụ",
+  "Làm sơ đồ Cây của nhóm em",
+  "Giáo án 2 cột GV | HS, 35 phút"
+ ],
+ "theme": {
+  "accent": "#2E8B57",
+  "soft": "#E6F6EC"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/tnxh-3-mot-so-bo-phan-cua-thuc-vat.pptx",
+  "no_char": true,
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c23-be-kinh-lup.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/tnxh-3-mot-so-bo-phan-cua-thuc-vat.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/tnxh-3-mot-so-bo-phan-cua-thuc-vat_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Ba trạm: rễ cây, thân cây, cùng nhau làm",
+    "Sơ đồ Cây của nhóm em",
+    "Hiệu ứng, đồng hồ đếm giờ",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-tnxh3.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án 2 cột GV | HS, 35 phút",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

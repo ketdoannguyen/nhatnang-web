@@ -29,17 +29,20 @@
   "soft": "#F4E4F5"
  },
  "hero": {
-  "pptx": "D:/GenVideoAI/RomeoGiulietta/NguVan9_RomeoGiulietta_Tiet2_v2.pptx"
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-ro-me-o-va-giu-li-et.pptx",
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/u-romeo.png"
  },
  "parts": [
   {
    "type": "slide",
-   "pdf": "D:/GenVideoAI/RomeoGiulietta/NguVan9_RomeoGiulietta_Tiet2_v2_xem nhanh.pdf",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-ro-me-o-va-giu-li-et.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-9-ro-me-o-va-giu-li-et_xem nhanh.pdf",
    "shown": 8,
    "inside": [
-    "Bốn trạm trong khu vườn",
+    "Bốn trạm trong khu vườn, phiếu và bảng kiểm nhóm",
     "Phỏng vấn sau buổi diễn và Từ Vê-rô-na đến hôm nay",
-    "Hiệu ứng, âm thanh, đồng hồ đếm giờ",
+    "Mã QR nộp sản phẩm lên Padlet",
     "File .pptx chỉnh sửa được"
    ]
   }

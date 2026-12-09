@@ -18,32 +18,33 @@
   "Hoạt động Họa sĩ AI: đoán tranh và soi chi tiết AI vẽ đúng, sai",
   "Nghĩ, bắt cặp, chia sẻ và đánh giá Hai sao, một điều ước"
  ],
- "extras": [
-  "Kế hoạch bài giảng (Word)"
- ],
+ "extras": [],
  "theme": {
   "accent": "#F59E0B",
   "soft": "#FEF3C7"
  },
  "hero": {
-  "pptx": "D:/GenVideoAI/chu-ong/Slide Tiếng Việt 4 - Luyện viết đoạn văn miêu tả con vật.pptx"
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/tieng-viet-4-viet-doan-van-mieu-ta-con-vat.pptx",
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/u-ong-tham-tu.png"
  },
  "parts": [
   {
    "type": "video",
-   "file": "D:/GenVideoAI/_web_nhatnang/tmp/chu-ong.mp4",
+   "file": "D:/GenVideoAI/_web_nhatnang/tmp/heads/chu-ong.mp4",
+   "duration": 45.2,
    "label": "Video: Chú Ong thám hiểm",
    "seconds": 22,
    "poster_at": 3,
-   "cover": false,
    "inside": [
-    "Bản ghép 45 giây và 5 clip rời để chèn slide",
+    "Video đầy đủ 45 giây, 1080p",
     "Không dấu chìm"
    ]
   },
   {
    "type": "slide",
-   "pptx": "D:/GenVideoAI/chu-ong/Slide Tiếng Việt 4 - Luyện viết đoạn văn miêu tả con vật.pptx",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/tieng-viet-4-viet-doan-van-mieu-ta-con-vat.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/tieng-viet-4-viet-doan-van-mieu-ta-con-vat_xem nhanh.pdf",
    "shown": 8,
    "inside": [
     "Khám phá ba đoạn văn mẫu và tranh đối chiếu",
@@ -54,11 +55,10 @@
   },
   {
    "type": "word",
-   "docx": "D:/GenVideoAI/chu-ong/Kế hoạch bài giảng - Luyện viết đoạn văn miêu tả con vật.docx",
-   "label": "Kế hoạch bài giảng",
-   "shown": 2,
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-tv4.docx",
+   "shown": 3,
    "inside": [
-    "Bảng hoạt động, thời gian, phương pháp và công nghệ",
+    "Kế hoạch bài dạy 2 cột GV | HS, có năng lực số",
     "File .docx chỉnh sửa được"
    ]
   }

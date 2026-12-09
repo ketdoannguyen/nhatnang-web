@@ -1,0 +1,70 @@
+{
+ "id": "atgt-5-bai-1-chuyen-huong-an-toan",
+ "code": "ATGT5-B1",
+ "category": "bai-day",
+ "order": 28,
+ "book": "",
+ "title": "Điều khiển xe đạp chuyển hướng an toàn",
+ "concept": "Cùng Bi và Na đến trường",
+ "subject": "An toàn giao thông",
+ "grade": "Lớp 5",
+ "lesson": "Bài 1",
+ "duration": "1 tiết, 35 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "summary": "Bi và Na đạp xe đến trường và gặp ngã ba: video AI cho học sinh thấy lúc rẽ vội nguy hiểm thế nào. Slide dẫn qua bản đồ hành trình bốn chặng: xe đạp còn thiếu gì, các bước chuyển hướng, sắp xếp tranh và kĩ sư nhí thiết kế sơ đồ Bí kíp chuyển hướng.",
+ "highlights": [
+  "Video AI Bi và Na – rẽ đúng nhé! gần 2 phút",
+  "Bản đồ hành trình bốn chặng: khởi động, khám phá, thực hành, vận dụng",
+  "Lớp 6 nhóm, sắp xếp tranh các bước chuyển hướng",
+  "Giáo án 2 cột GV | HS"
+ ],
+ "theme": {
+  "accent": "#0F7FC0",
+  "soft": "#E3F3FC"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/atgt-5-bai-1-chuyen-huong-an-toan.pptx",
+  "no_char": true,
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c28-be-xe-dap.png"
+ },
+ "parts": [
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/TaiVe/web/heads/atgt.mp4",
+   "duration": 119.47,
+   "label": "Video: Bi và Na – rẽ đúng nhé!",
+   "seconds": 30,
+   "poster_at": 8,
+   "inside": [
+    "Video đầy đủ 1 phút 59 giây, 1080p",
+    "Không dấu chìm"
+   ]
+  },
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/atgt-5-bai-1-chuyen-huong-an-toan.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/atgt-5-bai-1-chuyen-huong-an-toan_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Khám phá các bước chuyển hướng, hành vi nguy hiểm",
+    "Thực hành sắp xếp tranh, vận dụng Kĩ sư nhí",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-atgt.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án 2 cột GV | HS, 4 hoạt động",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "extras": []
+}

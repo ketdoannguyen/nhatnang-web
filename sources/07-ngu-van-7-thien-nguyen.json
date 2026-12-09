@@ -31,16 +31,18 @@
   "soft": "#FFE3E3"
  },
  "hero": {
-  "pptx": "D:/GenVideoAI/VienKhanh-ThienNguyen/PPT/Ngu van 7 - Noi va nghe thien nguyen - GVG_v2.pptx"
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-7-noi-nghe-thien-nguyen.pptx",
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/u-thien-nguyen-ban-tinh-nguyen.png"
  },
  "parts": [
   {
    "type": "video",
-   "file": "D:/GiaoAn/KieuNguyen/Trai_tim_do_FINAL.mp4",
+   "file": "D:/GenVideoAI/TaiVe/web/heads/trai-tim-do.mp4",
+   "duration": 60.0,
    "label": "Video: Hành trình của trái tim đỏ",
    "seconds": 30,
    "poster_at": 2,
-   "cover": false,
    "inside": [
     "Video đầy đủ 1 phút, 1080p",
     "Không dấu chìm"
@@ -48,7 +50,8 @@
   },
   {
    "type": "slide",
-   "pdf": "D:/GenVideoAI/VienKhanh-ThienNguyen/PPT/Ngu van 7 - Noi va nghe thien nguyen - GVG_v2 xem nhanh.pdf",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-7-noi-nghe-thien-nguyen.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-7-noi-nghe-thien-nguyen_xem nhanh.pdf",
    "shown": 8,
    "inside": [
     "Trạm 3 Trường quay talk show với bốn khách mời",
@@ -58,8 +61,17 @@
    ]
   },
   {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-thien-nguyen.docx",
+   "shown": 3,
+   "inside": [
+    "Đủ bốn hoạt động, có phiếu chấm chéo",
+    "File .docx chỉnh sửa được"
+   ]
+  },
+  {
    "type": "pdf",
-   "pdf": "D:/GenVideoAI/VienKhanh-ThienNguyen/PPT/Y tuong slide va video - Noi va nghe thien nguyen - Ngu van 7_v2.pdf",
+   "pdf": "D:/GenVideoAI/TaiVe/web/y-tuong/p-thien-nguyen-y-tuong.pdf",
    "label": "Bản ý tưởng tiết dạy",
    "tab": "Ý tưởng",
    "shown": 2,

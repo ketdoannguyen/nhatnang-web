@@ -1,0 +1,73 @@
+{
+ "id": "giao-duc-ai-2-ke-chuyen-voi-ai",
+ "code": "AI2-KECHUYEN",
+ "category": "bai-day",
+ "order": 27,
+ "book": "",
+ "title": "Kể chuyện với AI (chuyên đề 3 tiết)",
+ "concept": "Xưởng truyện cùng AI",
+ "subject": "Giáo dục trí tuệ nhân tạo",
+ "grade": "Lớp 2",
+ "lesson": "Chuyên đề Kể chuyện với AI",
+ "duration": "3 tiết, 35 phút mỗi tiết",
+ "kinds": [
+  "Chuyên đề"
+ ],
+ "summary": "Chuyên đề giáo dục AI cho lớp 2 gồm ba tiết: làm quen với AI kể chuyện, xây dựng cốt truyện cùng AI và sân khấu kể chuyện. Học sinh sưu tầm huy hiệu qua từng chặng của Xưởng truyện, học cách nhắc AI an toàn và đọc duyệt mọi trang AI viết.",
+ "highlights": [
+  "Một bộ slide gộp đủ 3 tiết, có hành trình huy hiệu",
+  "Học sinh học viết lời nhắc ngắn, rõ cho AI",
+  "Nguyên tắc an toàn: không tải ảnh, tên thật của học sinh",
+  "Giáo án 2 cột kèm phụ lục việc GV cần chuẩn bị"
+ ],
+ "theme": {
+  "accent": "#2563EB",
+  "soft": "#E7EFFF"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/giao-duc-ai-2-ke-chuyen-voi-ai.pptx",
+  "no_char": true,
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c27-robot-doc-sach.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/giao-duc-ai-2-ke-chuyen-voi-ai.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/giao-duc-ai-2-ke-chuyen-voi-ai_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "72 slide cho cả 3 tiết",
+    "Xưởng truyện, huy hiệu từng chặng",
+    "Khung chèn video AI viết truyện",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-ke-chuyen-ai.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án 3 tiết, 2 cột GV | HS",
+    "Phụ lục lời nhắc mẫu và việc GV cần chuẩn bị",
+    "File .docx chỉnh sửa được"
+   ],
+   "redact": [
+    [
+     "TRƯỜNG TH&THCS HOÀNG HOA THÁM",
+     "TRƯỜNG ……………………………"
+    ],
+    [
+     "TH&THCS Hoàng Hoa Thám",
+     "……………………………"
+    ]
+   ],
+   "must_not_contain": [
+    "Hoàng Hoa Thám"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "extras": []
+}

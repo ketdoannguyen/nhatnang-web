@@ -156,7 +156,7 @@ def redact_docx(src, dst, pairs, regexes):
 
     walk(d)
     for s in d.sections:
-        for part in (s.header, s.footer, s.first_page_header, s.first_page_footer):
+        for part in (s.header, s.footer, s.first_page_header, s.first_page_footer, s.even_page_header, s.even_page_footer):
             walk(part)
     d.save(str(dst))
 
@@ -377,6 +377,10 @@ def build(cfg_path):
         entry["coverFrom"] = pick_cover.choose(cfg["id"], cfg.get("cover_from"))
     except Exception as e:
         print(f"  (không chọn được ảnh bìa tự động: {e})", flush=True)
+    if cfg.get("cover_image"):              # ảnh bìa thiết kế riêng (bộ giáo án Word không có slide)
+        import pick_cover
+        pick_cover.fit(Image.open(P(cfg["cover_image"])).convert("RGB")).save(out / "cover.webp", "WEBP", quality=82, method=6)
+        entry["coverFrom"] = "cover_image"
     db = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {"categories": [], "products": []}
     db["products"] = sorted([p for p in db["products"] if p["id"] != entry["id"]] + [entry], key=lambda p: (p.get("order", 99), p["id"]))
     db["updated"] = datetime.date.today().isoformat()

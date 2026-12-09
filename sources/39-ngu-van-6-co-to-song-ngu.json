@@ -1,0 +1,47 @@
+{
+ "id": "ngu-van-6-co-to-song-ngu",
+ "code": "NV6-COTO-SN",
+ "order": 39,
+ "title": "Cô Tô (tiết 1) – Hướng dẫn viên nhí song ngữ",
+ "concept": "Thuyết trình song ngữ Việt – Anh",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 6",
+ "lesson": "Bài 5, tiết 1",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ",
+  "Tích hợp tiếng Anh"
+ ],
+ "summary": "Giáo án Cô Tô tiết 1 có học sinh thuyết trình song ngữ: hai nhóm làm hướng dẫn viên nhí giới thiệu đảo Cô Tô bằng tiếng Việt và tiếng Anh, cả lớp tìm hiểu du kí và văn bản, chơi Vượt sóng về đảo rồi theo chân nhà văn.",
+ "highlights": [
+  "Mở đầu: hai nhóm thuyết trình song ngữ, mỗi nhóm không quá 2 phút",
+  "Phiếu Hồ sơ hướng dẫn viên giao trước tiết học",
+  "Trò chơi Vượt sóng về đảo",
+  "Vận dụng: hướng dẫn viên nhí theo chân nhà văn"
+ ],
+ "theme": {
+  "accent": "#0B7FA6",
+  "soft": "#E0F3FA"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-co-to.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c42-huong-dan-vien-nhi.png"
+ },
+ "parts": [
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-co-to-xu.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án chuẩn Công văn 5512, bảng 2 cột hoạt động",
+    "Phiếu học tập song ngữ",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "category": "giao-an",
+ "cover_image": "D:/GenVideoAI/_web_nhatnang/gen/bia/ngu-van-6-co-to-song-ngu.jpg",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

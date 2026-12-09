@@ -1,0 +1,57 @@
+{
+ "id": "ngu-van-6-cay-tre-viet-nam",
+ "code": "NV6-CAYTRE",
+ "category": "bai-day",
+ "order": 32,
+ "title": "Cây tre Việt Nam",
+ "concept": "Tre đi cùng một đời người",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 6",
+ "lesson": "Bài 4, văn bản 3",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "summary": "Tiết đọc hiểu Cây tre Việt Nam của Thép Mới: hành trình học đi từ khởi động, khám phá phẩm chất của tre, theo tre đi cùng một đời người Việt, đến luyện tập và vận dụng viết về loài cây gắn bó với em.",
+ "highlights": [
+  "Nền tre xanh, ảnh làng quê thật",
+  "Sơ đồ Tre đi cùng người Việt một đời",
+  "Nhiệm vụ cá nhân có đồng hồ đếm giờ",
+  "Giáo án chuẩn Công văn 5512"
+ ],
+ "theme": {
+  "accent": "#3F7D20",
+  "soft": "#EAF5E1"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-tre.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c41-cau-be-sao-truc.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-cay-tre-viet-nam.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-cay-tre-viet-nam_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Khám phá phẩm chất của tre, nghệ thuật nhân hóa",
+    "Luyện tập, vận dụng",
+    "Hiệu ứng, âm thanh",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-cay-tre.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án đủ bốn hoạt động, phiếu nhóm",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

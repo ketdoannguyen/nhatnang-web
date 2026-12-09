@@ -15,9 +15,10 @@
   "Thao giảng"
  ],
  "status": "Có sẵn",
- "summary": "Học sinh theo chân chú én nhỏ bay qua các lễ hội vùng Đồng bằng Bắc Bộ: hội Lim, hội Gióng, chùa Hương, Cổ Loa. Mỗi điểm dừng là một nét chính về thời gian, mục đích, trang phục và hoạt động của lễ hội.",
+ "summary": "Học sinh theo chân chú én nhỏ bay qua các lễ hội vùng Đồng bằng Bắc Bộ: hội Lim, hội Gióng, chùa Hương, Cổ Loa. Mỗi điểm dừng là một nét chính về thời gian, mục đích, trang phục và hoạt động của lễ hội; slide và giáo án đi theo đúng hành trình ấy.",
  "highlights": [
-  "Video AI kể chuyện chú én đi hội, dùng để khởi động",
+  "Video AI Én nhỏ đi hội xuân hơn 2 phút, dùng để khởi động",
+  "Slide lễ hội có ảnh thật, trò chơi và phiếu nhóm",
   "Giáo án 2 cột, có mục năng lực số theo Thông tư 02/2025",
   "Phiếu học tập lập bảng nét văn hoá làng quê Bắc Bộ"
  ],
@@ -27,28 +28,43 @@
   "soft": "#FFF0E0"
  },
  "hero": {
-  "bg_video": "G:/My Drive/GenVideoAI-Final/GenVideoAI-Final-dot2/LeHoi/LeHoi.mp4",
-  "bg_at": 40,
-  "bg_crop": [
-   0,
-   0,
-   0,
-   0.14
-  ]
+  "bg": "D:/GenVideoAI/TaiVe/web/heads/en-nho-f25.jpg",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c38-chim-en.png"
  },
  "parts": [
   {
    "type": "video",
-   "file": "G:/My Drive/GenVideoAI-Final/GenVideoAI-Final-dot2/LeHoi/LeHoi.mp4",
+   "file": "D:/GenVideoAI/TaiVe/web/heads/en-nho.mp4",
+   "duration": 127.67,
    "label": "Video: Én nhỏ đi hội xuân",
    "seconds": 30,
-   "poster_at": 40
+   "poster_at": 26,
+   "inside": [
+    "Video đầy đủ 2 phút 8 giây, 1080p",
+    "Không dấu chìm"
+   ]
+  },
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/lich-su-dia-li-4-le-hoi-dong-bang-bac-bo.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/lich-su-dia-li-4-le-hoi-dong-bang-bac-bo_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "35 slide: hành trình đi hội, ảnh lễ hội thật",
+    "Trò chơi và phiếu nhóm",
+    "Hiệu ứng, âm thanh",
+    "File .pptx chỉnh sửa được"
+   ]
   },
   {
    "type": "word",
-   "docx": "D:/GenVideoAI/LeHoi/KHBD_LSDL4_Bai10_Tiet2_Le_hoi_DBBB new.docx",
-   "shown": 3
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-le-hoi.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án 2 cột GV | HS, có phụ lục video",
+    "File .docx chỉnh sửa được"
+   ]
   }
  ],
- "cover_from": "trailer1@26"
+ "cover_from": "slide1-01"
 }

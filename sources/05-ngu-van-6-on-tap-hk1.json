@@ -7,17 +7,18 @@
  "concept": "Chiếc hộp kí ức",
  "subject": "Ngữ văn",
  "grade": "Lớp 6",
- "book": "",
+ "book": "Kết nối tri thức",
  "lesson": "Ôn tập",
  "duration": "1 tiết, 45 phút",
  "kinds": [
   "Thao giảng"
  ],
  "status": "Có sẵn",
- "summary": "Tiết ôn tập mở bằng chiếc hộp giấy Học kì I, lớp 6. Video hơn 1 phút rưỡi theo một bạn nhỏ mở hộp, mỗi đồ vật gợi lại một văn bản đã học.",
+ "summary": "Tiết ôn tập mở bằng Chiếc hộp kí ức: video theo một bạn nhỏ mở hộp, mỗi đồ vật gợi lại một văn bản đã học. Slide dẫn qua sơ đồ kiến thức, đề ôn theo ma trận và bài viết kể lại trải nghiệm.",
  "highlights": [
-  "Video hoạt hình 1 phút 35 giây, người kể xưng mình",
-  "Học sinh xem, ghi từ khoá rồi trao đổi cặp",
+  "Video hoạt hình Chiếc hộp kí ức, người kể xưng mình",
+  "Ba ngăn kí ức: truyện, thơ lục bát, trải nghiệm của em",
+  "Đề ôn tập theo ma trận, có kiểm chứng câu trả lời của AI",
   "Giáo án 2 cột, có dự kiến khó khăn và biện pháp hỗ trợ"
  ],
  "extras": [],
@@ -26,8 +27,8 @@
   "soft": "#FDECCF"
  },
  "hero": {
-  "bg_video": "D:/GenVideoAI/ThaoDinh/v1.mp4",
-  "bg_at": 76,
+  "bg_video": "D:/GenVideoAI/TaiVe/web/heads/thaodinh2.mp4",
+  "bg_at": 8,
   "bg_pos": "60% 40%",
   "char": "D:/GenVideoAI/_web_nhatnang/gen/on-tap-hk1.png",
   "char_key": true
@@ -35,20 +36,35 @@
  "parts": [
   {
    "type": "video",
-   "file": "D:/GenVideoAI/ThaoDinh/v1.mp4",
+   "file": "D:/GenVideoAI/TaiVe/web/heads/thaodinh2.mp4",
+   "duration": 95.0,
+   "label": "Video: Chiếc hộp kí ức",
    "seconds": 30,
-   "poster_at": 11,
+   "poster_at": 2,
    "inside": [
-    "Video đầy đủ 1 phút 35 giây, 1080p",
+    "Video đầy đủ 1 phút rưỡi, 1080p",
     "Không dấu chìm"
    ]
   },
   {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-on-tap-cuoi-hoc-ki-1.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-on-tap-cuoi-hoc-ki-1_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "52 slide: hộp kí ức, sơ đồ kiến thức, đề ôn tập",
+    "Phiếu nhóm ghép sơ đồ kí ức",
+    "Hiệu ứng, âm thanh, đồng hồ đếm giờ",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
    "type": "word",
-   "docx": "D:/GenVideoAI/ThaoDinh/KHBD Ngữ văn 6 - Ôn tập cuối học kì I.docx",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-on-tap.docx",
    "shown": 3,
    "inside": [
     "Giáo án 2 cột: hoạt động của GV và HS, dự kiến sản phẩm",
+    "Đề ôn tập và đáp án",
     "File .docx chỉnh sửa được"
    ],
    "redact": [
@@ -58,9 +74,8 @@
     ]
    ],
    "must_not_contain": [
-    "Kim Đồng"
+    "THCS Kim Đồng"
    ]
   }
- ],
- "cover_from": "trailer1@2"
+ ]
 }

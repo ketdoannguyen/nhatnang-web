@@ -1,0 +1,66 @@
+{
+ "id": "ngu-van-6-chum-ca-dao-que-huong-tiet-1",
+ "code": "NV6-CADAO1",
+ "category": "bai-day",
+ "order": 19,
+ "title": "Tri thức ngữ văn và Chùm ca dao về quê hương, đất nước (tiết 1)",
+ "concept": "Hành trình cánh cò",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 6",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 4, tiết 44",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Hội giảng"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết hội giảng mở Bài 4 Quê hương yêu dấu: vỗ tay theo nhịp để phát hiện thể lục bát, hoàn thành Sổ tay văn học, kiểm tra hai cặp thơ do AI làm, rồi giải mã địa danh và khám phá ba bài ca dao Thăng Long, xứ Lạng, xứ Huế. Luyện tập bằng trò Đua vịt về làng 6 câu.",
+ "highlights": [
+  "Thơ lục bát trực quan: số tiếng, vần, nhịp, thanh bằng trắc tô màu từng tiếng",
+  "Thực hành có AI: tìm lỗi vần trong thơ AI làm",
+  "Giải mã địa danh bằng ô số câu đố, đọc khám phá Think – Pair – Share",
+  "Trò chơi Đua vịt về làng 6 câu từ dễ đến khó"
+ ],
+ "extras": [
+  "Phiếu Sổ tay văn học – Thơ lục bát trên slide",
+  "Video và âm thanh gắn sẵn",
+  "Mục lục bấm quay về trên mọi slide"
+ ],
+ "theme": {
+  "accent": "#3F8F3A",
+  "soft": "#E7F4E3"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg19-dong-que.jpg",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c19-co-non-la.png",
+  "props": [
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p19-nha-tranh.png",
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p19-vit-boi.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/SlideThayCo/ngu-van-6-chum-ca-dao-que-huong-tiet-1_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Lục bát biến thể, thực hành AI, tổng kết tri thức",
+    "Giải mã địa danh, khám phá ba bài ca dao theo trạm",
+    "Đua vịt về làng 6 câu, vận dụng viết đoạn văn",
+    "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-ca-dao-3tiet.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án trọn văn bản 3 tiết, chuẩn Công văn 5512",
+    "Phiếu giao nhiệm vụ nhóm",
+    "File .docx chỉnh sửa được"
+   ],
+   "label": "Giáo án 3 tiết"
+  }
+ ],
+ "cover_from": "slide1-01"
+}

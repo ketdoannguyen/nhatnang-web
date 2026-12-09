@@ -1,0 +1,63 @@
+{
+ "id": "ngu-van-7-bai-6-bai-hoc-cuoc-song",
+ "code": "NV7-BAI6",
+ "order": 36,
+ "title": "Bài 6. Bài học cuộc sống (trọn bài 12 tiết)",
+ "concept": "Ngụ ngôn và tục ngữ",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 7",
+ "lesson": "Bài 6, tiết 73 đến 84",
+ "duration": "12 tiết",
+ "kinds": [
+  "Giáo án cả bài"
+ ],
+ "summary": "Kế hoạch bài dạy trọn Bài 6: Đẽo cày giữa đường, Ếch ngồi đáy giếng, Con mối và con kiến, thực hành tiếng Việt, tục ngữ, Con hổ có nghĩa, viết bài nghị luận tán thành và nói nghe. Mỗi tiết đủ bốn hoạt động, có phiếu học tập.",
+ "highlights": [
+  "12 tiết liền mạch từ tiết 73 đến 84",
+  "Mỗi tiết đủ mở đầu, hình thành kiến thức, luyện tập, vận dụng",
+  "Phiếu học tập và rubric cho phần viết, nói và nghe",
+  "Trình bày theo mẫu kế hoạch bài dạy của tổ chuyên môn"
+ ],
+ "theme": {
+  "accent": "#8B5E34",
+  "soft": "#F6EDE2"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-dong-cay.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c34-deo-cay.png"
+ },
+ "parts": [
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-bai6-van7.docx",
+   "shown": 3,
+   "inside": [
+    "Đủ 12 tiết của Bài 6",
+    "Phiếu học tập, bảng kiểm, rubric",
+    "File .docx chỉnh sửa được"
+   ],
+   "redact": [
+    [
+     "Nguyễn Thị Thu Liễu",
+     "……………………………"
+    ]
+   ],
+   "redact_regex": [
+    [
+     "\\b7A\\d\\b",
+     "7……"
+    ]
+   ],
+   "must_not_contain": [
+    "Thu Liễu",
+    "7A5",
+    "7A6"
+   ]
+  }
+ ],
+ "category": "giao-an",
+ "cover_image": "D:/GenVideoAI/_web_nhatnang/gen/bia/ngu-van-7-bai-6-bai-hoc-cuoc-song.jpg",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

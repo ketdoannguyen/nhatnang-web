@@ -10,13 +10,16 @@
  "book": "Kết nối tri thức",
  "lesson": "Bài 4, Viết, tiết 2",
  "duration": "1 tiết, 45 phút",
- "kinds": [],
+ "kinds": [
+  "Dự giờ"
+ ],
  "status": "Có sẵn",
- "summary": "Video gần 2 phút kể chuyện bạn An ngồi bên bụi tre, được ông gợi từng bước để ghi lại cảm xúc về một bài ca dao lục bát. Bộ slide đi tiếp theo đúng các bước ấy.",
+ "summary": "Video gần 2 phút kể chuyện bạn An ngồi bên bụi tre, được ông gợi từng bước để ghi lại cảm xúc về một bài ca dao lục bát. Bộ slide và giáo án đi tiếp theo đúng các bước ấy, cuối giờ có hoạt động AI có hiểu lòng em?",
  "highlights": [
   "Video hoạt hình gần 2 phút, có lời thoại và phụ đề",
-  "Các bước viết hiện ngay trên hình, bắt đầu từ bước tìm ý",
-  "Slide khớp với video để dừng hình và hỏi đáp"
+  "Bốn bước khắc nhập cảm xúc thành đoạn văn",
+  "Vận dụng AI có hiểu lòng em?: nhận xét đoạn văn do AI viết",
+  "Giáo án chuẩn Công văn 5512"
  ],
  "extras": [],
  "theme": {
@@ -24,14 +27,7 @@
   "soft": "#E4F5E1"
  },
  "hero": {
-  "bg_video": "D:/GenVideoAI/cay-tre-cam-xuc-cua-an-v1.mp4",
-  "bg_at": 95,
-  "bg_crop": [
-   0,
-   0,
-   0,
-   0.16
-  ],
+  "bg": "D:/GenVideoAI/_web_nhatnang/tmp/heads/cay-tre-bg.png",
   "bg_pos": "70% 40%",
   "char": "D:/GenVideoAI/_web_nhatnang/gen/cay-tre.png",
   "char_key": true
@@ -39,22 +35,35 @@
  "parts": [
   {
    "type": "video",
-   "file": "D:/GenVideoAI/cay-tre-cam-xuc-cua-an-v1.mp4",
+   "file": "D:/GenVideoAI/_web_nhatnang/tmp/heads/cay-tre.mp4",
+   "duration": 119.0,
+   "label": "Video: Cây tre và cảm xúc của An",
    "seconds": 30,
    "poster_at": 14,
    "inside": [
-    "Video đầy đủ gần 2 phút, 1080p",
+    "Video đầy đủ 1 phút 59 giây, 1080p",
     "Không dấu chìm"
    ]
   },
   {
    "type": "slide",
-   "pdf": "D:/GenVideoAI/AnhThu-MayNho/NguVan6 - Cam xuc tho luc bat - Tiet 2 - v1 (xem nhanh).pdf",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-cam-xuc-ve-bai-tho-luc-bat.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-cam-xuc-ve-bai-tho-luc-bat_xem nhanh.pdf",
    "shown": 8,
    "inside": [
     "Toàn bộ 33 slide của tiết viết",
+    "Bảng kiểm đoạn văn và hoạt động AI",
     "Hiệu ứng và âm thanh chèn sẵn",
     "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-luc-bat.docx",
+   "shown": 3,
+   "inside": [
+    "Đủ bốn hoạt động, có phiếu tìm ý và bảng kiểm",
+    "File .docx chỉnh sửa được"
    ]
   }
  ]

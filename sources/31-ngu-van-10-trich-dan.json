@@ -1,0 +1,59 @@
+{
+ "id": "ngu-van-10-trich-dan-cuoc-chu-tinh-luoc",
+ "code": "NV10-TRICHDAN",
+ "category": "bai-day",
+ "order": 31,
+ "title": "Trích dẫn, cước chú, tỉnh lược",
+ "concept": "Giải mã trang sách",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 10",
+ "lesson": "Bài 4, Thực hành tiếng Việt",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "summary": "Tiết thực hành tiếng Việt Bài 4 Sức sống của sử thi: học sinh giải mã ba dấu hiệu giữ lời người xưa trên trang sách, phân biệt trích dẫn trực tiếp, gián tiếp, cước chú và tỉnh lược, rồi phát hiện và sửa lỗi trích dẫn.",
+ "highlights": [
+  "Mở đầu: ba dấu hiệu bí ẩn trên trang sách",
+  "Ngữ liệu trích dẫn lời Bác Hồ, hai cách dẫn",
+  "Vận dụng: phát hiện, sửa lỗi trích dẫn ngoài SGK",
+  "Giáo án chuẩn Công văn 5512"
+ ],
+ "theme": {
+  "accent": "#1E5AA8",
+  "soft": "#E6EEF9"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-10-trich-dan-cuoc-chu-tinh-luoc.pptx",
+  "no_char": true,
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c31-tham-tu-nho.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-10-trich-dan-cuoc-chu-tinh-luoc.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-10-trich-dan-cuoc-chu-tinh-luoc_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Nhiệm vụ nhóm giải mã ba dấu hiệu",
+    "Bài tập SGK và bài tập sửa lỗi",
+    "Hiệu ứng, đồng hồ đếm giờ",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-trich-dan.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án đủ bốn hoạt động",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

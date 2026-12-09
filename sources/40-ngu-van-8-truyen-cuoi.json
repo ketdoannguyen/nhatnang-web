@@ -1,0 +1,46 @@
+{
+ "id": "ngu-van-8-chum-truyen-cuoi-dan-gian",
+ "code": "NV8-TRUYENCUOI",
+ "order": 40,
+ "title": "Chùm truyện cười dân gian Việt Nam (tiết 1)",
+ "concept": "Hội làng Cười",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 8",
+ "lesson": "Bài 5, tiết 1: Lợn cưới, áo mới; Treo biển",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Thi tuyển dụng"
+ ],
+ "summary": "Giáo án tiết 1 chùm truyện cười: video Hội làng Cười mở ra thói khoe khoang, học sinh phát hiện thói xấu bị phê phán và thủ pháp gây cười trong Lợn cưới, áo mới và Treo biển, chơi Giải mã tiếng cười rồi thiết kế lại tấm biển cho cửa hàng.",
+ "highlights": [
+  "Kịch bản video Hội làng Cười trong học liệu",
+  "Hai phiếu học tập theo cặp và nhóm",
+  "Trò chơi Giải mã tiếng cười, bảng Padlet của lớp",
+  "Vận dụng: thiết kế lại tấm biển cửa hàng"
+ ],
+ "theme": {
+  "accent": "#C0392B",
+  "soft": "#FCEAE6"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-dinh-lang.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c37-ao-moi.png"
+ },
+ "parts": [
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-truyen-cuoi.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án chuẩn Công văn 5512, bảng 2 cột hoạt động",
+    "Phiếu học tập, câu hỏi trò chơi",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "category": "giao-an",
+ "cover_image": "D:/GenVideoAI/_web_nhatnang/gen/bia/ngu-van-8-chum-truyen-cuoi-dan-gian.jpg",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

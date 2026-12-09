@@ -1,0 +1,63 @@
+{
+ "id": "ngu-van-7-gioi-thieu-bai-hoc-giai-dieu-dat-nuoc",
+ "code": "NV7-GIAIDIEU",
+ "category": "bai-day",
+ "order": 16,
+ "title": "Giới thiệu bài học và Tri thức ngữ văn – Giai điệu đất nước",
+ "concept": "Nghe giai điệu, đoán miền quê",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 7",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 4, tiết 44",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết mở đầu Bài 4: cả lớp nghe ba trích đoạn dân ca Bắc, Trung, Nam để đoán miền quê, lập bản đồ Bài 4 rồi thảo luận theo tổ để rút ra tri thức về tình cảm, hình ảnh và nhịp trong thơ. Phần luyện tập là hành trình ba trạm ca dao với vòng quay vịt chọn người trả lời.",
+ "highlights": [
+  "Khởi động bằng ba giai điệu dân ca, có nút loa bấm nghe trên slide",
+  "Thảo luận theo 4 tổ với hai ngữ liệu và câu hỏi định hướng",
+  "Luyện tập qua ba trạm Bắc Bộ – Trung Bộ – Nam Bộ, 6 câu và câu về đích",
+  "Vòng quay vịt chọn bạn trả lời"
+ ],
+ "extras": [
+  "Phiếu học tập Bản đồ Bài 4 trên slide",
+  "Âm thanh dân ca gắn sẵn"
+ ],
+ "theme": {
+  "accent": "#1E88C8",
+  "soft": "#E1F1FB"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg16-lang-que.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c16-vit-non-la.png",
+  "props": [
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p16-dan-bau.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/SlideThayCo/ngu-van-7-gioi-thieu-bai-hoc-giai-dieu-dat-nuoc_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Tri thức ngữ văn: tình cảm, hình ảnh, nhịp thơ và lưu ý khi đọc thơ",
+    "Luyện tập ba trạm ca dao với vòng quay vịt",
+    "Vận dụng viết đoạn văn 5 – 7 câu",
+    "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-giai-dieu.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án tiết 44 chuẩn Công văn 5512",
+    "Phiếu học tập và dự kiến sản phẩm",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01"
+}

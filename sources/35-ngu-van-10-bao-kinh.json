@@ -1,0 +1,58 @@
+{
+ "id": "ngu-van-10-bao-kinh-canh-gioi-43",
+ "code": "NV10-BAOKINH43",
+ "order": 35,
+ "title": "Bảo kính cảnh giới (bài 43)",
+ "concept": "Một chiều hè bên hiên Ức Trai",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 10",
+ "lesson": "Tiết 60, văn bản 3",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Nghiên cứu bài học",
+  "Hội giảng"
+ ],
+ "summary": "Giáo án tiết Bảo kính cảnh giới bài 43 của Nguyễn Trãi: cảm nhận một chiều hè bằng các giác quan, lập bản đồ giác quan, soi tranh AI vẽ sai bài thơ và viết bưu thiếp gửi Ức Trai. Kèm bản ý tưởng slide và video.",
+ "highlights": [
+  "Bản đồ giác quan: màu, âm, hương của ngày hè",
+  "Luyện tập Đàn ve gọi hè: soi tranh AI vẽ sai",
+  "Vận dụng viết bưu thiếp gửi Ức Trai",
+  "Có năng lực số và bản ý tưởng tiết dạy"
+ ],
+ "theme": {
+  "accent": "#B5472E",
+  "soft": "#FCEDE6"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-sen-he.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c33-nho-si.png"
+ },
+ "parts": [
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-bao-kinh.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án chuẩn Công văn 5512, bảng 2 cột hoạt động",
+    "Phiếu học tập, kịch bản video AI",
+    "File .docx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "pdf",
+   "pdf": "D:/GenVideoAI/TaiVe/web/y-tuong/p-bao-kinh-y-tuong.pdf",
+   "label": "Bản ý tưởng tiết dạy",
+   "tab": "Ý tưởng",
+   "shown": 2,
+   "inside": [
+    "Ý tưởng slide và video gửi duyệt",
+    "Ảnh minh họa bối cảnh, nhân vật"
+   ]
+  }
+ ],
+ "category": "giao-an",
+ "cover_image": "D:/GenVideoAI/_web_nhatnang/gen/bia/ngu-van-10-bao-kinh-canh-gioi-43.jpg",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

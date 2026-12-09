@@ -1,0 +1,56 @@
+{
+ "id": "tieng-viet-2-nan-do-choi",
+ "code": "TV2-B24",
+ "order": 41,
+ "title": "Bài 24: Nặn đồ chơi (đọc và viết)",
+ "concept": "Đồ chơi tuổi thơ",
+ "subject": "Tiếng Việt",
+ "grade": "Lớp 2",
+ "lesson": "Bài 24, tiết đọc và tiết viết",
+ "duration": "Đọc 2 tiết, viết 1 tiết",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "summary": "Hai kế hoạch bài dạy Tiếng Việt 2 bài Nặn đồ chơi: tiết đọc bài thơ của Nguyễn Ngọc Ký, trò chuyện về trò chơi tuổi thơ; tiết viết nghe – viết chính tả, phân biệt da/gia bằng thẻ đám mây và làm bài tập chính tả.",
+ "highlights": [
+  "Tiết đọc: luyện đọc, trao đổi nhóm đôi về trò chơi",
+  "Tiết viết: nghe – viết, thẻ đám mây da / gia",
+  "Bảng 2 cột hoạt động của giáo viên và học sinh",
+  "Đồ dùng dạy học ghi rõ cho từng bài tập"
+ ],
+ "theme": {
+  "accent": "#E0702A",
+  "soft": "#FFF1E4"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-ban-dat-nan.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c25-be-nan-do-choi.png"
+ },
+ "parts": [
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-tv2-doc.docx",
+   "shown": 3,
+   "inside": [
+    "Kế hoạch bài dạy tiết đọc, 2 cột GV | HS",
+    "File .docx chỉnh sửa được"
+   ],
+   "label": "Giáo án tiết đọc"
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-tv2-viet.docx",
+   "shown": 3,
+   "inside": [
+    "Kế hoạch bài dạy tiết viết, 2 cột GV | HS",
+    "File .docx chỉnh sửa được"
+   ],
+   "label": "Giáo án tiết viết"
+  }
+ ],
+ "category": "giao-an",
+ "cover_image": "D:/GenVideoAI/_web_nhatnang/gen/bia/tieng-viet-2-nan-do-choi.jpg",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

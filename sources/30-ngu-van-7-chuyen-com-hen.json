@@ -1,0 +1,59 @@
+{
+ "id": "ngu-van-7-chuyen-com-hen",
+ "code": "NV7-COMHEN",
+ "category": "slide",
+ "order": 30,
+ "title": "Chuyện cơm hến (tiết 1)",
+ "concept": "Hành trình vị giác về xứ Huế",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 7",
+ "lesson": "Bài 5, tiết 1 (tiết 60)",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Hội giảng"
+ ],
+ "summary": "Tiết hội giảng mở bằng trò Đoán tên đặc sản ba miền, rồi theo bé Hến về Huế đọc văn bản của Hoàng Phủ Ngọc Tường: giải nghĩa từ địa phương, hoàn thành sơ đồ thông tin về món cơm hến và vị cay đặc trưng.",
+ "highlights": [
+  "Linh vật bé Hến 3D và ảnh thật xứ Huế",
+  "Khởi động Đoán tên đặc sản, luyện tập Xứ Huế 3 câu, 15 giây mỗi câu",
+  "Giải nghĩa từ ngữ địa phương: cồn Hến, mắm ruốc, khế chua",
+  "Kèm bản ý tưởng tiết dạy"
+ ],
+ "theme": {
+  "accent": "#7B4FA0",
+  "soft": "#F1E9F8"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-hue.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c30-co-hue-com-hen.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-7-chuyen-com-hen.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-7-chuyen-com-hen_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Đọc và tìm hiểu chung, giải nghĩa từ địa phương",
+    "Sơ đồ thông tin Chuyện cơm hến",
+    "Âm thanh, hiệu ứng",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "pdf",
+   "pdf": "D:/GenVideoAI/TaiVe/web/y-tuong/p-com-hen-y-tuong.pdf",
+   "label": "Bản ý tưởng tiết dạy",
+   "tab": "Ý tưởng",
+   "shown": 2,
+   "inside": [
+    "Ý tưởng slide và video gửi duyệt",
+    "Ảnh minh họa linh vật, bối cảnh"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

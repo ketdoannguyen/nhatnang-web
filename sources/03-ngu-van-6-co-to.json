@@ -14,12 +14,12 @@
   "Dự giờ"
  ],
  "status": "Có sẵn",
- "summary": "Cả lớp lên tàu ra đảo theo một hải trình sáu điểm dừng: từ bến cảng, qua ba trạm khám phá thể loại du kí và văn bản, đến trò chơi Cập bến Cô Tô và trang du kí của riêng em.",
+ "summary": "Cả lớp lên tàu ra đảo theo một hải trình sáu điểm dừng: từ bến cảng, qua ba trạm khám phá thể loại du kí và văn bản, đến trò chơi Cập bến Cô Tô và trang du kí của riêng em. Kèm video AI Nhật kí Cô Tô 2 phút.",
  "highlights": [
+  "Video AI Nhật kí Cô Tô: theo chân nhà văn ra đảo, qua cơn bão đến bình minh",
   "Ba phiếu học tập: Hải đồ thể loại, Nhật kí hải trình, Trang du kí của em",
   "Trò chơi Cập bến Cô Tô với 7 câu hỏi",
-  "Hải đồ đi xuyên suốt, quay về được từ mọi slide",
-  "Giáo án có bản chuẩn Công văn 5512 và bản 2 cột"
+  "Giáo án chuẩn Công văn 5512, có bản 2 cột"
  ],
  "extras": [
   "3 phiếu học tập (PDF)",
@@ -32,12 +32,15 @@
   "soft": "#DFF4FB"
  },
  "hero": {
-  "pptx": "D:/GenVideoAI/CoTo_NgaLa/Ngu van 6_Co To tiet 1_Du gio_v1.pptx"
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-co-to.pptx",
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/u-co-to-ban-nho.png"
  },
  "parts": [
   {
    "type": "slide",
-   "pdf": "D:/GenVideoAI/CoTo_NgaLa/Ngu van 6_Co To tiet 1_xem nhanh.pdf",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-co-to.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-6-co-to_xem nhanh.pdf",
    "shown": 8,
    "inside": [
     "Trạm 2 Nghe sóng Cô Tô và Trạm 3 Nhật kí hải trình",
@@ -48,12 +51,24 @@
   },
   {
    "type": "word",
-   "docx": "D:/GenVideoAI/CoTo_NgaLa/KHBD Ngu van 6 - Co To tiet 1 - Chuan CV 5512.docx",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-co-to.docx",
    "shown": 3,
    "inside": [
     "Bản chuẩn Công văn 5512 và bản 2 cột",
-    "Có dự kiến khó khăn và biện pháp hỗ trợ",
+    "Phiếu học tập và dự kiến sản phẩm",
     "File .docx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "video",
+   "file": "D:/GenVideoAI/TaiVe/web/heads/co-to-nhatki.mp4",
+   "duration": 120.0,
+   "label": "Video: Nhật kí Cô Tô",
+   "seconds": 30,
+   "poster_at": 3,
+   "inside": [
+    "Video đầy đủ 2 phút, 1080p",
+    "Không dấu chìm"
    ]
   }
  ],

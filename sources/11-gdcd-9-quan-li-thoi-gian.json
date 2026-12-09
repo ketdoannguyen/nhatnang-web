@@ -1,24 +1,25 @@
 {
  "id": "gdcd-9-quan-li-thoi-gian-hieu-qua",
  "code": "GDCD9-THOIGIAN",
- "category": "video",
+ "category": "bai-day",
  "order": 11,
  "title": "Quản lí thời gian hiệu quả",
  "concept": "24 giờ như nhau",
  "subject": "GDCD",
  "grade": "Lớp 9",
- "book": "",
+ "book": "Kết nối tri thức",
  "lesson": "Bài 6, tiết 1",
- "duration": "Video 3 phút",
+ "duration": "1 tiết, 45 phút",
  "kinds": [
   "Dự giờ"
  ],
  "status": "Có sẵn",
- "summary": "Video 3 phút kể một ngày của hai bạn cùng lớp, cùng 24 giờ như nhau: đến mười giờ rưỡi tối, một bạn đã xong việc, một bạn mới bắt đầu. Cuối video hai bạn nói ra cách mình dùng thời gian.",
+ "summary": "Tiết 1 bài Quản lí thời gian hiệu quả: video 3 phút kể một ngày của hai bạn cùng lớp, cùng 24 giờ như nhau nhưng kết quả khác hẳn. Slide dẫn học sinh làm đồng hồ 24 giờ của lớp, thảo luận ba trường hợp và viết cam kết làm chủ thời gian mùa thi.",
  "highlights": [
-  "Hoạt hình có lời thoại và phụ đề, mốc giờ hiện trên hình",
-  "Hai nhân vật đối lập để học sinh so sánh",
-  "Dùng để đặt vấn đề cho cả tiết học"
+  "Video hoạt hình 3 phút, hai nhân vật đối lập để so sánh",
+  "Đồng hồ 24 giờ của lớp và ba nhóm thảo luận trường hợp",
+  "Vận dụng: cam kết làm chủ thời gian mùa thi",
+  "Giáo án chuẩn Công văn 5512, có tư liệu Bác Hồ"
  ],
  "extras": [],
  "theme": {
@@ -26,13 +27,12 @@
   "soft": "#E3ECFF"
  },
  "hero": {
-  "bg_video": "D:/GenVideoAI/GDCD9_24_Gio_Nhu_Nhau_FINAL.mp4",
-  "bg_at": 144,
+  "bg": "D:/GenVideoAI/_web_nhatnang/tmp/heads/gdcd9-bg.png",
   "bg_crop": [
    0,
    0,
    0,
-   0.18
+   0.2
   ],
   "char": "D:/GenVideoAI/_web_nhatnang/gen/gdcd9-24-gio.png",
   "char_key": true
@@ -40,14 +40,37 @@
  "parts": [
   {
    "type": "video",
-   "file": "D:/GenVideoAI/GDCD9_24_Gio_Nhu_Nhau_FINAL.mp4",
+   "file": "D:/GenVideoAI/_web_nhatnang/tmp/heads/gdcd9.mp4",
+   "duration": 180.0,
+   "label": "Video: 24 giờ như nhau",
    "seconds": 30,
    "poster_at": 21,
    "inside": [
     "Video đầy đủ 3 phút, 1080p",
     "Không dấu chìm"
    ]
+  },
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/gdcd-9-quan-li-thoi-gian-hieu-qua.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/gdcd-9-quan-li-thoi-gian-hieu-qua_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Ba nhóm thảo luận trường hợp, bảng tổng hợp",
+    "Luyện tập nhận xét quan điểm, tình huống",
+    "Đồng hồ đếm giờ, hiệu ứng",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-gdcd9.docx",
+   "shown": 3,
+   "inside": [
+    "Đủ bốn hoạt động, phiếu nhóm và tư liệu",
+    "File .docx chỉnh sửa được"
+   ]
   }
  ],
- "cover_from": "trailer1@2"
+ "cover_from": "slide1-01"
 }

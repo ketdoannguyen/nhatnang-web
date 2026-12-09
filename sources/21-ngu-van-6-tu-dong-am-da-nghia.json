@@ -1,0 +1,64 @@
+{
+ "id": "ngu-van-6-tu-dong-am-tu-da-nghia",
+ "code": "NV6-DONGAM",
+ "category": "bai-day",
+ "order": 21,
+ "title": "Từ đồng âm và từ đa nghĩa",
+ "concept": "Vịt con vượt suối",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 6",
+ "book": "Kết nối tri thức",
+ "lesson": "Bài 4, Thực hành tiếng Việt",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "status": "Có sẵn",
+ "summary": "Tiết thực hành tiếng Việt chia đúng 4 – 14 – 15 – 10 phút: nhìn hình đoán từ để nhận ra từ đồng âm, phân tích nghĩa gốc, nghĩa chuyển của chân, ăn, rồi làm các bài tập trong SGK và tra từ điển trực tuyến. Vận dụng bằng trò Vịt con vượt suối, kiểm chứng câu trả lời của AI và bài hát chốt kiến thức.",
+ "highlights": [
+  "Khởi động Nhìn hình đoán từ hai vòng (đường, bò)",
+  "Bài tập 5 tra cứu từ điển trực tuyến ngay trên lớp",
+  "Trò chơi Vịt con vượt suối 5 câu, 15 giây mỗi câu",
+  "Kiểm chứng thông tin AI về từ chân"
+ ],
+ "extras": [
+  "Khung chèn video bài hát chốt kiến thức",
+  "Âm thanh gắn sẵn"
+ ],
+ "theme": {
+  "accent": "#7B3FA0",
+  "soft": "#F1E8F8"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg21-duong-que.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c21-vit-tham-tu.png",
+  "props": [
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p21-con-bo.png",
+   "D:/GenVideoAI/_web_nhatnang/gen/nv3d/p21-thia-duong.png"
+  ]
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pdf": "D:/GenVideoAI/SlideThayCo/ngu-van-6-tu-dong-am-tu-da-nghia_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Từ đa nghĩa, phân biệt đồng âm và đa nghĩa",
+    "Bài tập 1 – 5, tra từ điển trực tuyến",
+    "Vịt con vượt suối, kiểm chứng AI, bài hát chốt",
+    "Âm thanh, hiệu ứng, file .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-dong-am-oanh.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án 1 tiết chuẩn Công văn 5512",
+    "Phiếu học tập, bảng đối chiếu hoạt động",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01"
+}

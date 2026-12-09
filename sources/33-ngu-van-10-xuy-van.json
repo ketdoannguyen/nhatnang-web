@@ -1,0 +1,73 @@
+{
+ "id": "ngu-van-10-xuy-van-gia-dai",
+ "code": "NV10-XUYVAN",
+ "category": "bai-day",
+ "order": 33,
+ "title": "Xuý Vân giả dại (tiết 1)",
+ "concept": "Ô chữ sân khấu chèo",
+ "subject": "Ngữ văn",
+ "grade": "Lớp 10",
+ "lesson": "Bài 5, tiết 1",
+ "duration": "1 tiết, 45 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "summary": "Tiết đầu của Bài 5 Tích trò sân khấu dân gian: khởi động bằng ô chữ Đi tìm từ khoá theo bốn dãy, rồi tìm hiểu tri thức về chèo và đoạn trích Xuý Vân giả dại trên sân khấu đỏ của chiếu chèo.",
+ "highlights": [
+  "Ô chữ bốn hàng ngang, mỗi hàng tách một slide",
+  "Tri thức về chèo: nhân vật, làn điệu, sân khấu",
+  "Câu hỏi Em có muốn xem chèo cổ? dẫn vào đoạn trích",
+  "Giáo án chuẩn Công văn 5512"
+ ],
+ "theme": {
+  "accent": "#A61B1B",
+  "soft": "#FBE7E3"
+ },
+ "hero": {
+  "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-10-xuy-van-gia-dai.pptx",
+  "no_char": true,
+  "no_props": true,
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c39-xuy-van.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-10-xuy-van-gia-dai.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/ngu-van-10-xuy-van-gia-dai_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Tri thức về chèo và tìm hiểu đoạn trích",
+    "Luyện tập, vận dụng",
+    "Âm thanh, hiệu ứng ô chữ",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-xuy-van.docx",
+   "shown": 3,
+   "inside": [
+    "Giáo án đủ bốn hoạt động",
+    "File .docx chỉnh sửa được"
+   ],
+   "redact": [
+    [
+     "THPT CHỢ GẠO",
+     "……………………………"
+    ],
+    [
+     "Nguyễn Hoàng Phương Chi",
+     "……………………………"
+    ]
+   ],
+   "must_not_contain": [
+    "Chợ Gạo",
+    "Phương Chi"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}

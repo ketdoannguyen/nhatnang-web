@@ -1,0 +1,57 @@
+{
+ "id": "tieng-anh-3-unit-8-my-school-things",
+ "code": "TA3-U8L1",
+ "category": "bai-day",
+ "order": 26,
+ "book": "Global Success",
+ "title": "Unit 8: My school things – Lesson 1",
+ "concept": "Lucky box và mô hình đồ dùng học tập",
+ "subject": "Tiếng Anh",
+ "grade": "Lớp 3",
+ "lesson": "Unit 8, Lesson 1, Period 2",
+ "duration": "1 tiết, 35 phút",
+ "kinds": [
+  "Sinh hoạt chuyên môn",
+  "Nghiên cứu bài học"
+ ],
+ "summary": "Tiết Tiếng Anh 3 cho sinh hoạt chuyên môn theo hướng nghiên cứu bài học, tích hợp năng lực số: khởi động bằng Lucky box, nghe và nhắc lại, chỉ tranh nói theo mô hình đồ dùng học tập, rồi hát bài School Things Song.",
+ "highlights": [
+  "Trò chơi Lucky box ôn Unit 7",
+  "Look, listen and repeat; Listen, point and say; Let’s talk",
+  "Hoạt động School Model với pen, ruler, book, school bag",
+  "Kế hoạch bài dạy tiếng Anh theo các bước"
+ ],
+ "theme": {
+  "accent": "#E2552B",
+  "soft": "#FFF1E2"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-lop-tieng-anh.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c24-be-trai-cap-sach.png"
+ },
+ "parts": [
+  {
+   "type": "slide",
+   "pptx": "D:/GenVideoAI/TaiVe/web/sach/tieng-anh-3-unit-8-my-school-things.pptx",
+   "pdf": "D:/GenVideoAI/TaiVe/web/sach/tieng-anh-3-unit-8-my-school-things_xem nhanh.pdf",
+   "shown": 8,
+   "inside": [
+    "Ba hoạt động sách giáo khoa và Fun corner",
+    "Trò chơi Lucky box",
+    "File .pptx chỉnh sửa được"
+   ]
+  },
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-anh3.docx",
+   "shown": 3,
+   "inside": [
+    "Kế hoạch bài dạy tiếng Anh, đủ các bước",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "cover_from": "slide1-01",
+ "status": "Có sẵn",
+ "extras": []
+}

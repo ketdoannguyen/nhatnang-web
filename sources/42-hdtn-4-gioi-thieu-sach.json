@@ -1,0 +1,46 @@
+{
+ "id": "hdtn-4-luyen-tap-gioi-thieu-sach",
+ "code": "HDTN4-T41",
+ "order": 42,
+ "title": "Luyện tập giới thiệu sách (tiết 41)",
+ "concept": "Cuốn sách bí ẩn",
+ "subject": "Hoạt động trải nghiệm",
+ "grade": "Lớp 4",
+ "lesson": "Chủ đề 4, tiết 41",
+ "duration": "1 tiết, 35 phút",
+ "kinds": [
+  "Dự giờ"
+ ],
+ "summary": "Kế hoạch bài dạy Hoạt động trải nghiệm 4: các nhóm báo cáo kế hoạch giới thiệu sách, luyện tập tiết mục, góp ý cho nhau rồi hoàn thiện. Có trò chơi Cuốn sách bí ẩn và mục năng lực số: làm trang chiếu, ghi nguồn ảnh bìa sách.",
+ "highlights": [
+  "Báo cáo – luyện tập – góp ý – hoàn thiện",
+  "Trò chơi khởi động Cuốn sách bí ẩn",
+  "Năng lực số: nêu đúng tên sách, tác giả, nguồn ảnh",
+  "Bảng 2 cột hoạt động của giáo viên và học sinh"
+ ],
+ "theme": {
+  "accent": "#2B7BB9",
+  "soft": "#E5F1FA"
+ },
+ "hero": {
+  "bg": "D:/GenVideoAI/_web_nhatnang/gen/nen/bg-thu-vien.png",
+  "char": "D:/GenVideoAI/_web_nhatnang/gen/nv3d/c26-be-trai-truyen-tranh.png"
+ },
+ "parts": [
+  {
+   "type": "word",
+   "docx": "D:/GenVideoAI/TaiVe/web/word/w-hdtn4.docx",
+   "shown": 3,
+   "inside": [
+    "Kế hoạch bài dạy 2 cột GV | HS",
+    "Phiếu kế hoạch nhóm và bảng góp ý",
+    "File .docx chỉnh sửa được"
+   ]
+  }
+ ],
+ "category": "giao-an",
+ "cover_image": "D:/GenVideoAI/_web_nhatnang/gen/bia/hdtn-4-luyen-tap-gioi-thieu-sach.jpg",
+ "status": "Có sẵn",
+ "book": "Kết nối tri thức",
+ "extras": []
+}
