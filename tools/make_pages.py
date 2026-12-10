@@ -7,8 +7,11 @@ dán link vào Zalo, Facebook hiện đúng ảnh bìa và tên bài. Người m
 site/sitemap.xml.
 Chạy:  python tools/make_pages.py   (build_product.py tự gọi sau mỗi lần dựng bài)
 """
+import datetime
+import hashlib
 import html
 import json
+import re
 from pathlib import Path
 
 from PIL import Image
@@ -48,6 +51,109 @@ def _img(src, alt):
     return f'<img src="{MEDIA}/{src}" alt="{_e(alt)}" loading="lazy"{wh}>'
 
 
+# ---- Tiêu đề và mô tả theo cách thầy cô hay gõ tìm: "giáo án <bài> <môn> <lớp> <bộ sách>" ----
+BOOK_SHORT = {"Kết nối tri thức": "KNTT", "Chân trời sáng tạo": "CTST", "Cánh diều": "Cánh diều"}
+STD_KINDS = ("Dự giờ", "Hội giảng", "Thao giảng")
+
+
+def _grade_n(p):
+    m = re.search(r"\d+", p.get("grade") or "")
+    return m.group(0) if m else ""
+
+
+def _has(p, *types):
+    return any(x.get("type") in types for x in p.get("parts", []))
+
+
+def clean_cut(text, limit):
+    """Cắt ở cuối câu hoặc ranh giới từ, không cắt giữa chữ."""
+    text = " ".join((text or "").split())
+    if len(text) <= limit:
+        return text
+    head = text[:limit]
+    end = max(head.rfind(". "), head.rfind("! "), head.rfind("? "))
+    if end >= limit * 0.6:
+        return head[:end + 1]
+    return head[:head.rfind(" ")].rstrip(",;:–- ") + "…"
+
+
+def seo_kinds(p):
+    ks = [k for k in (p.get("kinds") or []) if k][:2]
+    if not ks:
+        return ""
+    tiet = "tiết " if all(k in STD_KINDS for k in ks) else ""
+    return "cho " + tiet + ", ".join(k.lower() for k in ks)
+
+
+def _lead(p):
+    return "Giáo án" if _has(p, "word", "doc") else "Bài giảng điện tử" if _has(p, "slide") else "Video AI"
+
+
+def _have(p):
+    """Các phần có trong bài, trừ phần đã nằm sẵn trong tên loại ở đầu tiêu đề."""
+    lead = _lead(p)
+    items = [("Word", _has(p, "word", "doc")), ("slide", _has(p, "slide")), ("video AI", _has(p, "video"))]
+    return [n for n, ok in items if ok and not (lead == "Bài giảng điện tử" and n == "slide") and not (lead == "Video AI" and n == "video AI")]
+
+
+def seo_title(p):
+    """Mở đầu bằng loại tài liệu + tên bài + môn + lớp + bộ sách (đúng cụm tìm kiếm), kèm phần có trong bài và dịp dùng."""
+    book = BOOK_SHORT.get(p.get("book") or "", p.get("book") or "")
+    subj = " ".join(x for x in [p.get("subject") or "", _grade_n(p)] if x)
+    core = " ".join(x for x in [_lead(p), p["title"], subj, book] if x)
+    rest = ", ".join(_have(p))
+    kinds = seo_kinds(p)
+
+    def build(with_rest, with_kinds):
+        t = core
+        if with_rest and rest:
+            t += " – " + rest + (" " + kinds if with_kinds and kinds else "")
+        elif with_kinds and kinds:
+            t += " " + kinds
+        return t + " | Nhặt Nắng"
+
+    full = build(True, True)
+    if len(full) > 100:          # quá dài: bỏ "cho tiết ...", rồi bỏ cả phần có trong bài
+        full = build(True, False)
+    if len(full) > 100:
+        full = build(False, False)
+    return full
+
+
+def seo_desc(p):
+    """Câu mở đầu có đủ từ khóa (loại tài liệu + bài + môn + lớp + bộ sách), tiếp theo là phần tóm tắt hấp dẫn của bài."""
+    meta = _meta(p)
+    parts = [n for n, ok in (("slide", _has(p, "slide")), ("Word", _has(p, "word", "doc")), ("video AI", _has(p, "video"))) if ok]
+    lead = f"{_lead(p)} {p['title']}" + (f" – {meta}" if meta else "") + "."
+    if len(parts) > 1:
+        lead += " Gồm " + ", ".join(parts) + "."
+    return clean_cut(f"{lead} {p.get('summary') or ''}", 300)
+
+
+def lastmod_map(db, today=None):
+    """Ngày sửa của từng bài: chỉ đổi khi nội dung bài (hoặc tiêu đề, mô tả) đổi, để Google biết bài nào mới.
+    Lưu ở site/data/lastmod.json (công cụ tự ghi)."""
+    f = SITE / "data" / "lastmod.json"
+    old = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    today = today or datetime.date.today().isoformat()
+    new = {}
+    for p in db["products"]:
+        h = hashlib.sha1((json.dumps(p, sort_keys=True, ensure_ascii=False) + seo_title(p) + seo_desc(p)).encode("utf-8")).hexdigest()[:12]
+        prev = old.get(p["id"], {})
+        new[p["id"]] = {"hash": h, "date": prev["date"] if prev.get("hash") == h else today}
+    f.write_text(json.dumps(new, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return {k: v["date"] for k, v in new.items()}
+
+
+
+def anchor_li(p, prefix=""):
+    """Một dòng link nội bộ: chữ của link là cụm tìm kiếm ("Giáo án Cô Tô Ngữ văn 6"), phần sau là bộ sách và tiết."""
+    subj = " ".join(x for x in [p.get("subject") or "", _grade_n(p)] if x)
+    text = " ".join(x for x in [_lead(p), p["title"], subj] if x)
+    rest = ", ".join(x for x in [p.get("book"), p.get("lesson")] if x)
+    return f'<li><a href="{prefix}bai/{_e(p["id"])}/">{_e(text)}</a>{", " + _e(rest) if rest else ""}</li>'
+
+
 def seo_block(p, db):
     """Nội dung thật của một bài, viết sẵn trong HTML: tóm tắt, bộ sản phẩm, điểm nổi bật, vài ảnh xem thử, link bài khác.
     Máy tìm kiếm đọc được ngay; trên trình duyệt, app.js thay khối này bằng trang bài đầy đủ."""
@@ -79,7 +185,7 @@ def seo_block(p, db):
     {'<h2>Điểm nổi bật</h2><ul>' + ''.join(f'<li>{_e(h)}</li>' for h in p['highlights']) + '</ul>' if p.get('highlights') else ''}
     {'<h2>Xem thử</h2><div class="seo-imgs">' + ''.join(imgs) + '</div>' if imgs else ''}
     <h2>Bài khác của Nhặt Nắng</h2>
-    <ul class="seo-list">{''.join(f'<li><a href="/bai/{_e(o["id"])}/">{_e(o["title"])}</a>, {_e(_meta(o))}</li>' for o in others)}</ul>
+    <ul class="seo-list">{''.join(anchor_li(o, "/") for o in others)}</ul>
   </div></div>
 </article>"""
 
@@ -106,11 +212,10 @@ def lesson_page(tpl, p, db):
     url = f"{BASE}/bai/{pid}/"
     img = f"{MEDIA}/p/{pid}/og.jpg"
     meta = _meta(p)
-    has = lambda t: any(x.get("type") == t for x in p.get("parts", []))
-    what = ", ".join(k for k in ["giáo án Word" if has("word") else "", "bài giảng điện tử" if has("slide") else "", "video AI" if has("video") else ""] if k)
-    title = f"{p['title']} ({meta}): {what} | Nhặt Nắng" if meta else f"{p['title']}: {what} | Nhặt Nắng"
+    title = seo_title(p)
     ogtitle = p["title"] + (f" – {p['subject']} {p.get('grade', '').lower()}".rstrip() if p.get("subject") else "")
-    desc = (p.get("summary") or "")[:280]
+    desc = seo_desc(p)
+    ogdesc = clean_cut(p.get("summary") or "", 300)
     s = tpl
     sub = lambda pat, rep_: re.sub(pat, lambda m: rep_, s, count=1, flags=re.S)
     s = sub(r'<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="/">')
@@ -118,7 +223,7 @@ def lesson_page(tpl, p, db):
     s = sub(r'<meta name="claude:search"[^>]*>\n', "")
     s = sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{_e(desc)}">')
     s = sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:type" content="article">\n<meta property="og:site_name" content="Nhặt Nắng">\n<meta property="og:locale" content="vi_VN">\n<meta property="og:title" content="{_e(ogtitle)}">')
-    s = sub(r'<meta property="og:description"[^>]*>', f'<meta property="og:description" content="{_e(desc)}">')
+    s = sub(r'<meta property="og:description"[^>]*>', f'<meta property="og:description" content="{_e(ogdesc)}">')
     s = sub(r'<meta property="og:image"[^>]*>', f'<meta property="og:image" content="{img}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">')
     s = sub(r'<meta property="og:url"[^>]*>', f'<meta property="og:url" content="{url}">')
     s = sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="{url}">')
@@ -166,7 +271,7 @@ def stamp_assets(db=None):
         v = hashlib.sha1((SITE / rel).read_bytes()).hexdigest()[:10]
         s = re.sub(re.escape(rel) + r'(\?v=[0-9a-f]+)?"', f'{rel}?v={v}"', s)
     if db:   # danh sách link bài viết sẵn trong HTML (máy tìm kiếm lần theo; app.js thay bằng thẻ bài khi tải xong)
-        lst = '<ul class="seo-list">' + "".join(f'<li><a href="bai/{_e(p["id"])}/">{_e(p["title"])}</a>, {_e(_meta(p))}</li>' for p in db["products"]) + "</ul>"
+        lst = '<ul class="seo-list">' + "".join(anchor_li(p) for p in db["products"]) + "</ul>"
         s = re.sub(r"<!--bai-->.*?<!--/bai-->", lambda m: "<!--bai-->" + lst + "<!--/bai-->", s, count=1, flags=re.S)
     idx.write_text(s, encoding="utf-8")
 
@@ -176,6 +281,7 @@ def main():
     stamp_assets(db)
     tpl = (SITE / "index.html").read_text(encoding="utf-8")
     urls = [BASE + "/"]
+    lm = lastmod_map(db)
     for p in db["products"]:
         pid = p["id"]
         og_image(pid)
@@ -189,7 +295,8 @@ def main():
             print("  (thiếu thư viện qrcode: pip install qrcode)")
         urls.append(url)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sm += [f"  <url><loc>{u}</loc><lastmod>{db.get('updated', '')}</lastmod></url>" for u in urls]
+    sm.append(f"  <url><loc>{urls[0]}</loc><lastmod>{db.get('updated', '')}</lastmod></url>")
+    sm += [f"  <url><loc>{BASE}/bai/{p['id']}/</loc><lastmod>{lm[p['id']]}</lastmod></url>" for p in db["products"]]
     sm.append("</urlset>")
     (SITE / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
